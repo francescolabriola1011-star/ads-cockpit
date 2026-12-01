@@ -1,9 +1,8 @@
 {
- "generato": "30/11 04:05",
- "n_account_rossi": 5,
- "n_puliti": 10,
+ "generato": "01/12 04:05",
+ "n_account_rossi": 6,
+ "n_puliti": 9,
  "puliti": [
-  "AEA-HOUSE",
   "CF-CC",
   "CF-DDB",
   "CF-EM",
@@ -17,14 +16,20 @@
  "voci": [
   {
    "cliente": "B",
-   "tipo": "ANNUNCIO BLOCCATO",
-   "dettaglio": "Riccardo Pentassuglia - Lead CF · Fail to create Page Backed Instagram Profile",
+   "tipo": "SPESA SU POSIZIONAMENTO ESCLUSO",
+   "dettaglio": "facebook/feed · 0.79 € ieri · spegni \"consenti spesa limitata\" nel gruppo",
+   "gravita": 3
+  },
+  {
+   "cliente": "B",
+   "tipo": "SPESA SU POSIZIONAMENTO ESCLUSO",
+   "dettaglio": "instagram/feed · 1.85 € ieri · spegni \"consenti spesa limitata\" nel gruppo",
    "gravita": 3
   },
   {
    "cliente": "CF-MP",
    "tipo": "SPESA SU POSIZIONAMENTO ESCLUSO",
-   "dettaglio": "instagram/feed · 2.43 € ieri · spegni \"consenti spesa limitata\" nel gruppo",
+   "dettaglio": "instagram/feed · 1.98 € ieri · spegni \"consenti spesa limitata\" nel gruppo",
    "gravita": 3
   },
   {
@@ -44,6 +49,12 @@
    "tipo": "BUCO NELLA ZONA",
    "dettaglio": "esclusa Monopoli (BA), dentro la provincia del cliente · Gruppo Inserzioni Campagna",
    "gravita": 2
+  },
+  {
+   "cliente": "AEA-HOUSE",
+   "tipo": "FUORI REGOLA",
+   "dettaglio": "CF - Modulo 1 / Statica - moduli-immagine-copia (validata, ripresa 24/11) (mod 24-11) · 2 lead a CPL €31.45: oltre il tetto di allarme di €30 · da staccare",
+   "gravita": 1
   },
   {
    "cliente": "CF-MLC",
