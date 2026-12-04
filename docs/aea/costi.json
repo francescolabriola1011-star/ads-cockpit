@@ -1,6 +1,6 @@
 {
- "generato": "03/12/2026 08:11",
- "quota_mese": 10,
+ "generato": "04/12/2026 08:11",
+ "quota_mese": 13,
  "totale_corrente": 200,
  "totale_m1": 6188,
  "totale_m2": 17828,
@@ -9,71 +9,15 @@
    "voce": "Claude",
    "mese_corrente": 200,
    "media_precedenti": 204,
-   "atteso_a_oggi": 20,
-   "variazione": 913,
+   "atteso_a_oggi": 26,
+   "variazione": 660,
    "stato": "scappato"
-  },
-  {
-   "voce": "Cursor",
-   "mese_corrente": 0,
-   "media_precedenti": 20,
-   "atteso_a_oggi": 2,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Pagamento Spesa Francesco",
-   "mese_corrente": 0,
-   "media_precedenti": 480,
-   "atteso_a_oggi": 46,
-   "variazione": -100,
-   "stato": "sparito"
   },
   {
    "voce": "Cost Of Goods Sold",
    "mese_corrente": 0,
    "media_precedenti": 1960,
-   "atteso_a_oggi": 190,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Alessandro Cugini",
-   "mese_corrente": 0,
-   "media_precedenti": 1815,
-   "atteso_a_oggi": 176,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Chat Gpt",
-   "mese_corrente": 0,
-   "media_precedenti": 40,
-   "atteso_a_oggi": 4,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Michele De Sena",
-   "mese_corrente": 0,
-   "media_precedenti": 2140,
-   "atteso_a_oggi": 207,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Facebook",
-   "mese_corrente": 0,
-   "media_precedenti": 2308,
-   "atteso_a_oggi": 223,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Carlo Parodi",
-   "mese_corrente": 0,
-   "media_precedenti": 2755,
-   "atteso_a_oggi": 267,
+   "atteso_a_oggi": 253,
    "variazione": -100,
    "stato": "sparito"
   },
@@ -81,23 +25,31 @@
    "voce": "Stripe",
    "mese_corrente": 0,
    "media_precedenti": 50,
-   "atteso_a_oggi": 5,
+   "atteso_a_oggi": 6,
    "variazione": -100,
    "stato": "sparito"
   },
   {
-   "voce": "Grok",
+   "voce": "Facebook",
+   "mese_corrente": 0,
+   "media_precedenti": 2308,
+   "atteso_a_oggi": 298,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Michele De Sena",
+   "mese_corrente": 0,
+   "media_precedenti": 2140,
+   "atteso_a_oggi": 276,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Cursor",
    "mese_corrente": 0,
    "media_precedenti": 20,
-   "atteso_a_oggi": 2,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Go High Level",
-   "mese_corrente": 0,
-   "media_precedenti": 385,
-   "atteso_a_oggi": 37,
+   "atteso_a_oggi": 3,
    "variazione": -100,
    "stato": "sparito"
   },
@@ -105,7 +57,39 @@
    "voce": "Mytrip",
    "mese_corrente": 0,
    "media_precedenti": 319,
-   "atteso_a_oggi": 31,
+   "atteso_a_oggi": 41,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Pagamento Spesa Francesco",
+   "mese_corrente": 0,
+   "media_precedenti": 480,
+   "atteso_a_oggi": 62,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Chat Gpt",
+   "mese_corrente": 0,
+   "media_precedenti": 40,
+   "atteso_a_oggi": 5,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Carlo Parodi",
+   "mese_corrente": 0,
+   "media_precedenti": 2755,
+   "atteso_a_oggi": 355,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Go High Level",
+   "mese_corrente": 0,
+   "media_precedenti": 385,
+   "atteso_a_oggi": 50,
    "variazione": -100,
    "stato": "sparito"
   },
@@ -113,12 +97,28 @@
    "voce": "Francesco Labriola",
    "mese_corrente": 0,
    "media_precedenti": 3095,
-   "atteso_a_oggi": 300,
+   "atteso_a_oggi": 399,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Grok",
+   "mese_corrente": 0,
+   "media_precedenti": 20,
+   "atteso_a_oggi": 3,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Alessandro Cugini",
+   "mese_corrente": 0,
+   "media_precedenti": 1815,
+   "atteso_a_oggi": 234,
    "variazione": -100,
    "stato": "sparito"
   }
  ],
- "extra_del_mese": 180,
+ "extra_del_mese": 174,
  "n_scappati": 1,
  "n_nuovi": 0,
  "n_spariti": 13
