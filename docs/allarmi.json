@@ -1,6 +1,6 @@
 {
- "generato": "06/12 04:05",
- "n_account_rossi": 5,
+ "generato": "07/12 04:05",
+ "n_account_rossi": 7,
  "n_puliti": 10,
  "puliti": [
   "AEA-HOUSE",
@@ -15,6 +15,18 @@
   "ORO-AZ"
  ],
  "voci": [
+  {
+   "cliente": "URO",
+   "tipo": "NON CONSEGNA",
+   "dettaglio": "MM_LITE_DEFAULT_AD_CAMPAIGN_GROUP · ieri 0.00 €",
+   "gravita": 3
+  },
+  {
+   "cliente": "URO",
+   "tipo": "NON CONSEGNA",
+   "dettaglio": "Traffic Campaign · ieri 0.00 €",
+   "gravita": 3
+  },
   {
    "cliente": "CF-FR",
    "tipo": "BUCO NELLA ZONA",
@@ -31,6 +43,108 @@
    "cliente": "CF-RD",
    "tipo": "BUCO NELLA ZONA",
    "dettaglio": "esclusa Monopoli (BA), dentro la provincia del cliente · Gruppo Inserzioni Campagna",
+   "gravita": 2
+  },
+  {
+   "cliente": "URO",
+   "tipo": "CARTELLA DRIVE NON TROVATA",
+   "dettaglio": "attesa «Clienti10X - unknown (Read-Only)»",
+   "gravita": 2
+  },
+  {
+   "cliente": "URO",
+   "tipo": "LINGUA NON IMPOSTATA",
+   "dettaglio": "manca l'italiano · MM_LITE_DEFAULT_AD_CAMPAIGN",
+   "gravita": 2
+  },
+  {
+   "cliente": "URO",
+   "tipo": "LINGUA NON IMPOSTATA",
+   "dettaglio": "manca l'italiano · chiacchierata",
+   "gravita": 2
+  },
+  {
+   "cliente": "URO",
+   "tipo": "LINGUA NON IMPOSTATA",
+   "dettaglio": "manca l'italiano · chiusura",
+   "gravita": 2
+  },
+  {
+   "cliente": "URO",
+   "tipo": "LINGUA NON IMPOSTATA",
+   "dettaglio": "manca l'italiano · chiusura_10min",
+   "gravita": 2
+  },
+  {
+   "cliente": "URO",
+   "tipo": "LINGUA NON IMPOSTATA",
+   "dettaglio": "manca l'italiano · chiusura_modello",
+   "gravita": 2
+  },
+  {
+   "cliente": "URO",
+   "tipo": "LINGUA NON IMPOSTATA",
+   "dettaglio": "manca l'italiano · new_primo_messaggio",
+   "gravita": 2
+  },
+  {
+   "cliente": "URO",
+   "tipo": "LINGUA NON IMPOSTATA",
+   "dettaglio": "manca l'italiano · no_risposta",
+   "gravita": 2
+  },
+  {
+   "cliente": "URO",
+   "tipo": "LINGUA NON IMPOSTATA",
+   "dettaglio": "manca l'italiano · no_risposta_10min",
+   "gravita": 2
+  },
+  {
+   "cliente": "URO",
+   "tipo": "LINGUA NON IMPOSTATA",
+   "dettaglio": "manca l'italiano · primo_messaggio",
+   "gravita": 2
+  },
+  {
+   "cliente": "URO",
+   "tipo": "LINGUA NON IMPOSTATA",
+   "dettaglio": "manca l'italiano · primo_messaggio_costi",
+   "gravita": 2
+  },
+  {
+   "cliente": "URO",
+   "tipo": "LINGUA NON IMPOSTATA",
+   "dettaglio": "manca l'italiano · situazione",
+   "gravita": 2
+  },
+  {
+   "cliente": "URO",
+   "tipo": "LINGUA NON IMPOSTATA",
+   "dettaglio": "manca l'italiano · testimonianza_10min",
+   "gravita": 2
+  },
+  {
+   "cliente": "URO",
+   "tipo": "PIU' CAMPAGNE ATTIVE",
+   "dettaglio": "MM_LITE_DEFAULT_AD_CAMPAIGN_GROUP + Traffic Campaign",
+   "gravita": 2
+  },
+  {
+   "cliente": "URO",
+   "tipo": "PIU' CREATIVE ATTIVE",
+   "dettaglio": "10 annunci accesi · Default Ad + chiacchierata + chiusura + chiusura_modello + new_primo_messaggio + no_risposta + no_risposta_10min + primo_messaggio_costi + situazione + testimonianza_10min",
+   "gravita": 2
+  },
+  {
+   "cliente": "ZT",
+   "tipo": "CARTELLA DRIVE NON TROVATA",
+   "dettaglio": "attesa «Clienti10X - Zago TCM»",
+   "gravita": 2
+  },
+  {
+   "cliente": "ZT",
+   "tipo": "PIU' CREATIVE ATTIVE",
+   "dettaglio": "8 annunci accesi · ad cap + ad cap - Copia + ad prima dopo + ad prima dopo - Copia + ad rosso + ad rosso - Copia + ad sconto + ad sconto - Copia",
    "gravita": 2
   },
   {
@@ -85,6 +199,18 @@
    "cliente": "CF-MLC",
    "tipo": "POSSIBILE SCONFINO",
    "dettaglio": "pin 40.291,17.833 sta in provincia LE, l'esclusiva e' TA · Test pubblico nuovo: esclusi interazioni 90gg (16/11)",
+   "gravita": 1
+  },
+  {
+   "cliente": "URO",
+   "tipo": "BUDGET SCOPERTO",
+   "dettaglio": "0.00 €/g sotto i 15",
+   "gravita": 1
+  },
+  {
+   "cliente": "ZT",
+   "tipo": "BUDGET SCOPERTO",
+   "dettaglio": "7.51 €/g sotto i 15",
    "gravita": 1
   }
  ]
