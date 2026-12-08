@@ -1,6 +1,6 @@
 {
- "generato": "07/12 04:05",
- "n_account_rossi": 7,
+ "generato": "08/12 04:06",
+ "n_account_rossi": 6,
  "n_puliti": 10,
  "puliti": [
   "AEA-HOUSE",
@@ -15,6 +15,12 @@
   "ORO-AZ"
  ],
  "voci": [
+  {
+   "cliente": "B",
+   "tipo": "SPESA SU POSIZIONAMENTO ESCLUSO",
+   "dettaglio": "facebook/facebook_reels · 3.38 € ieri · spegni \"consenti spesa limitata\" nel gruppo",
+   "gravita": 3
+  },
   {
    "cliente": "URO",
    "tipo": "NON CONSEGNA",
@@ -136,18 +142,6 @@
    "gravita": 2
   },
   {
-   "cliente": "ZT",
-   "tipo": "CARTELLA DRIVE NON TROVATA",
-   "dettaglio": "attesa «Clienti10X - Zago TCM»",
-   "gravita": 2
-  },
-  {
-   "cliente": "ZT",
-   "tipo": "PIU' CREATIVE ATTIVE",
-   "dettaglio": "8 annunci accesi · ad cap + ad cap - Copia + ad prima dopo + ad prima dopo - Copia + ad rosso + ad rosso - Copia + ad sconto + ad sconto - Copia",
-   "gravita": 2
-  },
-  {
    "cliente": "B",
    "tipo": "POSSIBILE SCONFINO",
    "dettaglio": "pin 40.213,16.678 sta in provincia MT, l'esclusiva e' BR · Riccardo Pentassuglia - Brindisi 14km, San Vito dei Normanni 16km, Ostuni 15km, Torre Canne 9km",
@@ -205,12 +199,6 @@
    "cliente": "URO",
    "tipo": "BUDGET SCOPERTO",
    "dettaglio": "0.00 €/g sotto i 15",
-   "gravita": 1
-  },
-  {
-   "cliente": "ZT",
-   "tipo": "BUDGET SCOPERTO",
-   "dettaglio": "7.51 €/g sotto i 15",
    "gravita": 1
   }
  ]
