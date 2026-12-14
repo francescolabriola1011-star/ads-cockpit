@@ -1,6 +1,6 @@
 {
- "generato": "13/12/2026 08:17",
- "quota_mese": 42,
+ "generato": "14/12/2026 08:13",
+ "quota_mese": 45,
  "totale_corrente": 4148,
  "totale_m1": 6188,
  "totale_m2": 17828,
@@ -9,16 +9,16 @@
    "voce": "Francesco Labriola",
    "mese_corrente": 1820,
    "media_precedenti": 3095,
-   "atteso_a_oggi": 1298,
-   "variazione": 40,
+   "atteso_a_oggi": 1398,
+   "variazione": 30,
    "stato": "scappato"
   },
   {
    "voce": "Claude",
    "mese_corrente": 200,
    "media_precedenti": 204,
-   "atteso_a_oggi": 86,
-   "variazione": 134,
+   "atteso_a_oggi": 92,
+   "variazione": 117,
    "stato": "scappato"
   },
   {
@@ -38,74 +38,10 @@
    "stato": "nuovo"
   },
   {
-   "voce": "Pagamento Spesa Francesco",
-   "mese_corrente": 0,
-   "media_precedenti": 480,
-   "atteso_a_oggi": 201,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Grok",
-   "mese_corrente": 0,
-   "media_precedenti": 20,
-   "atteso_a_oggi": 8,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Cursor",
-   "mese_corrente": 0,
-   "media_precedenti": 20,
-   "atteso_a_oggi": 8,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Stripe",
-   "mese_corrente": 0,
-   "media_precedenti": 50,
-   "atteso_a_oggi": 21,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Facebook",
-   "mese_corrente": 0,
-   "media_precedenti": 2308,
-   "atteso_a_oggi": 968,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Alessandro Cugini",
-   "mese_corrente": 0,
-   "media_precedenti": 1815,
-   "atteso_a_oggi": 761,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Cost Of Goods Sold",
-   "mese_corrente": 0,
-   "media_precedenti": 1960,
-   "atteso_a_oggi": 822,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
    "voce": "Go High Level",
    "mese_corrente": 0,
    "media_precedenti": 385,
-   "atteso_a_oggi": 162,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Chat Gpt",
-   "mese_corrente": 0,
-   "media_precedenti": 40,
-   "atteso_a_oggi": 17,
+   "atteso_a_oggi": 174,
    "variazione": -100,
    "stato": "sparito"
   },
@@ -113,28 +49,92 @@
    "voce": "Mytrip",
    "mese_corrente": 0,
    "media_precedenti": 319,
-   "atteso_a_oggi": 134,
+   "atteso_a_oggi": 144,
    "variazione": -100,
    "stato": "sparito"
   },
   {
-   "voce": "Michele De Sena",
-   "mese_corrente": 595,
-   "media_precedenti": 2140,
-   "atteso_a_oggi": 897,
-   "variazione": -34,
-   "stato": "stabile"
+   "voce": "Grok",
+   "mese_corrente": 0,
+   "media_precedenti": 20,
+   "atteso_a_oggi": 9,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Pagamento Spesa Francesco",
+   "mese_corrente": 0,
+   "media_precedenti": 480,
+   "atteso_a_oggi": 217,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Cursor",
+   "mese_corrente": 0,
+   "media_precedenti": 20,
+   "atteso_a_oggi": 9,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Cost Of Goods Sold",
+   "mese_corrente": 0,
+   "media_precedenti": 1960,
+   "atteso_a_oggi": 885,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Alessandro Cugini",
+   "mese_corrente": 0,
+   "media_precedenti": 1815,
+   "atteso_a_oggi": 820,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Chat Gpt",
+   "mese_corrente": 0,
+   "media_precedenti": 40,
+   "atteso_a_oggi": 18,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Facebook",
+   "mese_corrente": 0,
+   "media_precedenti": 2308,
+   "atteso_a_oggi": 1042,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Stripe",
+   "mese_corrente": 0,
+   "media_precedenti": 50,
+   "atteso_a_oggi": 22,
+   "variazione": -100,
+   "stato": "sparito"
   },
   {
    "voce": "Carlo Parodi",
    "mese_corrente": 595,
    "media_precedenti": 2755,
-   "atteso_a_oggi": 1155,
-   "variazione": -48,
+   "atteso_a_oggi": 1244,
+   "variazione": -52,
+   "stato": "stabile"
+  },
+  {
+   "voce": "Michele De Sena",
+   "mese_corrente": 595,
+   "media_precedenti": 2140,
+   "atteso_a_oggi": 966,
+   "variazione": -38,
    "stato": "stabile"
   }
  ],
- "extra_del_mese": 636,
+ "extra_del_mese": 530,
  "n_scappati": 2,
  "n_nuovi": 2,
  "n_spariti": 10
