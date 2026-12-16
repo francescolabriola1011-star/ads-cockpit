@@ -1,11 +1,11 @@
 {
  "titolo": "Checklist MB",
  "sottotitolo": "tutti gli account",
- "generato": "2026-12-15T08:06:20+01:00",
+ "generato": "2026-12-16T08:04:55+01:00",
  "periodo": {
   "da": "2026-01-01",
-  "a": "2026-12-15",
-  "giorni": 348,
+  "a": "2026-12-16",
+  "giorni": 349,
   "finestra_recente_giorni": 7
  },
  "regole": {
@@ -29,17 +29,17 @@
   "cvr_min_clicks": 30
  },
  "totali": {
-  "spesa": 17201.35,
-  "lead": 664.0,
-  "cpl": 25.91,
+  "spesa": 17442.42,
+  "lead": 674.0,
+  "cpl": 25.88,
   "sprecato": 0.0,
   "quota_sprecata": 0.0,
   "sprecato_al_mese": 0.0,
   "brucia_oggi": 0,
   "da_staccare_ora": 0,
-  "clicks": 29980.0,
-  "link_clicks": 14610.0,
-  "cvr": 4.54,
+  "clicks": 30511.0,
+  "link_clicks": 14877.0,
+  "cvr": 4.53,
   "clienti": 16,
   "campagne": 61
  },
@@ -71,11 +71,6 @@
    },
    "andamento": {
     "serie": [
-     {
-      "g": "2026-11-16",
-      "s": 11.59,
-      "l": 0
-     },
      {
       "g": "2026-11-17",
       "s": 16.97,
@@ -220,6 +215,11 @@
       "g": "2026-12-15",
       "s": 0.0,
       "l": 0
+     },
+     {
+      "g": "2026-12-16",
+      "s": 0.0,
+      "l": 0
      }
     ],
     "ultimi7": {
@@ -233,10 +233,10 @@
      "cpl": null
     },
     "ultimo_lead": "2026-11-24",
-    "giorni_da_ultimo_lead": 21
+    "giorni_da_ultimo_lead": 22
    },
    "posizionamenti": {
-    "dal": "2023-12-11",
+    "dal": "2023-12-12",
     "periodo": "durata massima",
     "voci": [],
     "n_da_staccare": 0
@@ -1336,7 +1336,7 @@
      "apt3": 0,
      "chiusi": 0
     },
-    "letto": "2026-12-15T08:06:09"
+    "letto": "2026-12-16T08:04:44"
    },
    "nome_breve": "Flavio B."
   },
@@ -1346,40 +1346,35 @@
    "dal": "2026-01-01",
    "solo_nostre_dal": null,
    "currency": "EUR",
-   "spend": 1080.37,
-   "leads": 56.0,
-   "cpl": 19.29,
+   "spend": 1097.87,
+   "leads": 58.0,
+   "cpl": 18.93,
    "sprecato": 0.0,
    "quota_sprecata": 0.0,
-   "impressions": 54850.0,
-   "clicks": 1774.0,
-   "link_clicks": 586.0,
-   "cvr": 9.56,
+   "impressions": 56103.0,
+   "clicks": 1825.0,
+   "link_clicks": 602.0,
+   "cvr": 9.63,
    "n_campagne": 1,
    "n_kill": 0,
    "n_kill_ancora_accese": 0,
    "brucia_oggi": 0,
    "vivo": {
-    "spend": 841.57,
-    "leads": 49.0,
-    "cpl": 17.17,
-    "cvr": 10.7,
-    "link_clicks": 458.0,
-    "recent_cpl": 25.79,
+    "spend": 859.07,
+    "leads": 51.0,
+    "cpl": 16.84,
+    "cvr": 10.76,
+    "link_clicks": 474.0,
+    "recent_cpl": 17.25,
     "n_creative": 1
    },
    "dopo_ultimo_lead": {
-    "spesa_dopo": 3.06,
-    "ultimo_lead": "2026-12-14",
-    "lead_finestra": 51.0
+    "spesa_dopo": 0,
+    "ultimo_lead": "2026-12-16",
+    "lead_finestra": 52.0
    },
    "andamento": {
     "serie": [
-     {
-      "g": "2026-11-16",
-      "s": 15.35,
-      "l": 1
-     },
      {
       "g": "2026-11-17",
       "s": 13.51,
@@ -1517,30 +1512,35 @@
      },
      {
       "g": "2026-12-14",
-      "s": 9.79,
+      "s": 10.05,
       "l": 1
      },
      {
       "g": "2026-12-15",
-      "s": 3.06,
-      "l": 0
+      "s": 17.7,
+      "l": 1
+     },
+     {
+      "g": "2026-12-16",
+      "s": 2.6,
+      "l": 1
      }
     ],
     "ultimi7": {
-     "spesa": 85.99,
-     "lead": 4,
-     "cpl": 21.5
+     "spesa": 91.08,
+     "lead": 5,
+     "cpl": 18.22
     },
     "prima7": {
-     "spesa": 100.59,
+     "spesa": 98.62,
      "lead": 7,
-     "cpl": 14.37
+     "cpl": 14.09
     },
-    "ultimo_lead": "2026-12-14",
-    "giorni_da_ultimo_lead": 1
+    "ultimo_lead": "2026-12-16",
+    "giorni_da_ultimo_lead": 0
    },
    "posizionamenti": {
-    "dal": "2023-12-11",
+    "dal": "2023-12-12",
     "periodo": "durata massima",
     "voci": [
      {
@@ -1548,19 +1548,19 @@
       "posto": "FB feed",
       "piatt": "facebook",
       "pos": "feed",
-      "spend_tot": 646.09,
+      "spend_tot": 659.58,
       "leads_tot": 40.0,
       "ritest_dal": null,
       "adset_id": "52545072602571",
       "adset": "AI Elite Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Moduli Campagna Attiva",
-      "spend": 646.09,
+      "spend": 659.58,
       "leads": 40.0,
-      "cpl": 16.15,
-      "cvr": 11.56,
-      "spend_7g": 76.29,
+      "cpl": 16.49,
+      "cvr": 11.24,
+      "spend_7g": 77.89,
       "status": "ok",
-      "reason": "40 lead a CPL €16.15: dentro il limite posizionamenti di €45",
+      "reason": "40 lead a CPL €16.49: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -1570,19 +1570,19 @@
       "posto": "IG Storie",
       "piatt": "instagram",
       "pos": "instagram_stories",
-      "spend_tot": 131.74,
-      "leads_tot": 4.0,
+      "spend_tot": 133.92,
+      "leads_tot": 6.0,
       "ritest_dal": null,
       "adset_id": "52545072602571",
       "adset": "AI Elite Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Moduli Campagna Attiva",
-      "spend": 131.74,
-      "leads": 4.0,
-      "cpl": 32.93,
-      "cvr": 7.02,
-      "spend_7g": 9.16,
+      "spend": 133.92,
+      "leads": 6.0,
+      "cpl": 22.32,
+      "cvr": 9.68,
+      "spend_7g": 9.7,
       "status": "ok",
-      "reason": "4 lead a CPL €32.93: dentro il limite posizionamenti di €45",
+      "reason": "6 lead a CPL €22.32: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -1592,19 +1592,19 @@
       "posto": "FB Storie",
       "piatt": "facebook",
       "pos": "facebook_stories",
-      "spend_tot": 111.52,
+      "spend_tot": 112.36,
       "leads_tot": 8.0,
       "ritest_dal": null,
       "adset_id": "52545072602571",
       "adset": "AI Elite Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Moduli Campagna Attiva",
-      "spend": 111.52,
+      "spend": 112.36,
       "leads": 8.0,
-      "cpl": 13.94,
-      "cvr": 9.76,
-      "spend_7g": 7.88,
+      "cpl": 14.05,
+      "cvr": 9.64,
+      "spend_7g": 6.9,
       "status": "ok",
-      "reason": "8 lead a CPL €13.94: dentro il limite posizionamenti di €45",
+      "reason": "8 lead a CPL €14.05: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -1614,19 +1614,19 @@
       "posto": "IG Reels",
       "piatt": "instagram",
       "pos": "instagram_reels",
-      "spend_tot": 109.24,
+      "spend_tot": 110.17,
       "leads_tot": 4.0,
       "ritest_dal": "2026-11-03",
       "adset_id": "52545072602571",
       "adset": "AI Elite Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Moduli Campagna Attiva",
-      "spend": 83.93,
+      "spend": 84.86,
       "leads": 4.0,
-      "cpl": 20.98,
+      "cpl": 21.22,
       "cvr": 5.19,
-      "spend_7g": 9.75,
+      "spend_7g": 8.92,
       "status": "ok",
-      "reason": "4 lead a CPL €20.98: dentro il limite posizionamenti di €45",
+      "reason": "4 lead a CPL €21.22: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -1636,22 +1636,22 @@
       "posto": "IG feed",
       "piatt": "instagram",
       "pos": "feed",
-      "spend_tot": 51.6,
+      "spend_tot": 51.61,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "52545072602571",
       "adset": "AI Elite Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Moduli Campagna Attiva",
-      "spend": 51.6,
+      "spend": 51.61,
       "leads": 0.0,
       "cpl": null,
       "cvr": 0.0,
       "spend_7g": 0.0,
       "status": "kill",
-      "reason": "€51.60 spesi e 0 lead: oltre il limite posizionamenti di €45",
+      "reason": "€51.61 spesi e 0 lead: oltre il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
-      "sprecato": 21.6
+      "sprecato": 21.61
      },
      {
       "nome": "AI Elite Gruppo Inserzioni Campagna Attiva · FB Reels",
@@ -1702,19 +1702,19 @@
       "posto": "FB profilo",
       "piatt": "facebook",
       "pos": "facebook_profile_feed",
-      "spend_tot": 1.84,
+      "spend_tot": 1.88,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "52545072602571",
       "adset": "AI Elite Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Moduli Campagna Attiva",
-      "spend": 1.84,
+      "spend": 1.88,
       "leads": 0.0,
       "cpl": null,
       "cvr": null,
-      "spend_7g": 0.06,
+      "spend_7g": 0.09,
       "status": "watch",
-      "reason": "€1.84 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€1.88 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
       "sprecato": 0.0
@@ -1772,17 +1772,17 @@
     {
      "id": "52545072602371",
      "name": "AI Elite - Moduli Campagna Attiva",
-     "spend": 1080.37,
-     "leads": 56.0,
-     "cpl": 19.29,
-     "impressions": 54850.0,
-     "clicks": 1774.0,
-     "link_clicks": 586.0,
-     "cvr": 9.56,
-     "ctr": 3.234275,
-     "cpm": 19.696809,
-     "reach": 17634.0,
-     "frequency": 3.110468,
+     "spend": 1097.87,
+     "leads": 58.0,
+     "cpl": 18.93,
+     "impressions": 56103.0,
+     "clicks": 1825.0,
+     "link_clicks": 602.0,
+     "cvr": 9.63,
+     "ctr": 3.252945,
+     "cpm": 19.568829,
+     "reach": 18277.0,
+     "frequency": 3.069596,
      "attiva": true,
      "effective_status": "ACTIVE",
      "daily_budget": 15.0,
@@ -1792,36 +1792,36 @@
        "name": "Statica - Dispongo di 100.000€",
        "campaign_id": "52545072602371",
        "campaign_name": "AI Elite - Moduli Campagna Attiva",
-       "spend": 841.57,
-       "leads": 49.0,
-       "cpl": 17.17,
-       "impressions": 39360.0,
-       "clicks": 1497.0,
-       "link_clicks": 458.0,
-       "cvr": 10.7,
-       "ctr": 3.803354,
-       "cpm": 21.381352,
-       "reach": 14519.0,
-       "frequency": 2.710931,
+       "spend": 859.07,
+       "leads": 51.0,
+       "cpl": 16.84,
+       "impressions": 40613.0,
+       "clicks": 1548.0,
+       "link_clicks": 474.0,
+       "cvr": 10.76,
+       "ctr": 3.811587,
+       "cpm": 21.152587,
+       "reach": 15234.0,
+       "frequency": 2.665945,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 3.06,
-        "ultimo_lead": "2026-12-14",
-        "lead_finestra": 49.0
+        "spesa_dopo": 0,
+        "ultimo_lead": "2026-12-16",
+        "lead_finestra": 51.0
        },
        "status": "ok",
-       "reason": "CPL €17.17: dentro i parametri",
+       "reason": "CPL €16.84: dentro i parametri",
        "sprecato": 0.0,
        "flags": [
         "frequenza 2.7: pubblico bruciato, cambia audience"
        ],
        "recent": {
-        "spend": 103.15,
-        "leads": 4.0,
-        "cpl": 25.79
+        "spend": 103.49,
+        "leads": 6.0,
+        "cpl": 17.25
        },
-       "trend": 8.62
+       "trend": 0.41
       },
       {
        "id": "52546459705371",
@@ -1844,7 +1844,7 @@
        "dopo_lead": {
         "spesa_dopo": 39.29,
         "ultimo_lead": "2026-10-17",
-        "lead_finestra": 2.0
+        "lead_finestra": 1.0
        },
        "status": "ok",
        "reason": "4 lead a CPL €27.45: sotto i 6 lead si lascia girare fino a €35 di CPL",
@@ -1907,17 +1907,17 @@
       }
      ],
      "vivo": {
-      "spend": 841.57,
-      "leads": 49.0,
-      "clicks": 1497.0,
-      "link_clicks": 458.0,
-      "impressions": 39360.0,
-      "cpl": 17.17,
-      "cvr": 10.7,
-      "ctr": 3.8,
-      "recent_cpl": 25.79,
-      "recent_spend": 103.15,
-      "recent_leads": 4.0
+      "spend": 859.07,
+      "leads": 51.0,
+      "clicks": 1548.0,
+      "link_clicks": 474.0,
+      "impressions": 40613.0,
+      "cpl": 16.84,
+      "cvr": 10.76,
+      "ctr": 3.81,
+      "recent_cpl": 17.25,
+      "recent_spend": 103.49,
+      "recent_leads": 6.0
      },
      "n_ads": 4,
      "n_ads_attivi": 1,
@@ -1928,11 +1928,11 @@
       "frequenza 3.1: pubblico bruciato, cambia audience"
      ],
      "recent": {
-      "spend": 103.15,
-      "leads": 4.0,
-      "cpl": 25.79
+      "spend": 103.49,
+      "leads": 6.0,
+      "cpl": 17.25
      },
-     "trend": 6.5
+     "trend": -1.68
     }
    ],
    "hiring": {
@@ -1947,23 +1947,23 @@
       "ad_id": "52546295999771",
       "nome": "Statica - Dispongo di 100.000€",
       "campagna": "AI Elite - Moduli Campagna Attiva",
-      "lead": 49,
+      "lead": 51,
       "apt1": 13,
       "apt2": 2,
       "apt3": 0,
       "chiusi": 0,
       "k100": 1,
-      "spesa": 841.57,
+      "spesa": 859.07,
       "fonti_clienti": [],
       "apt_piattaforme": {
        "ig": 1,
        "fb": 1
       },
       "attiva": true,
-      "costo_apt": 420.79,
+      "costo_apt": 429.54,
       "costo_cliente": null,
       "diffusione": {
-       "lead": 49,
+       "lead": 51,
        "apt2": 2,
        "k100": 1,
        "chiusi": 0,
@@ -2042,13 +2042,13 @@
     ],
     "altre_con_esiti": 0,
     "totale_creative": {
-     "lead": 56,
+     "lead": 58,
      "apt1": 19,
      "apt2": 3,
      "apt3": 0,
      "chiusi": 0,
      "k100": 1,
-     "spesa": 1049.5900000000001
+     "spesa": 1067.0900000000001
     },
     "senza_creativa": {
      "lead": 0,
@@ -2058,7 +2058,7 @@
      "apt3": 0,
      "chiusi": 0
     },
-    "letto": "2026-12-15T08:06:09"
+    "letto": "2026-12-16T08:04:44"
    },
    "nome_breve": "Giovanni C."
   },
@@ -2068,40 +2068,35 @@
    "dal": "2026-01-01",
    "solo_nostre_dal": null,
    "currency": "EUR",
-   "spend": 1965.64,
-   "leads": 66.0,
-   "cpl": 29.78,
+   "spend": 1986.86,
+   "leads": 68.0,
+   "cpl": 29.22,
    "sprecato": 0.0,
    "quota_sprecata": 0.0,
-   "impressions": 194432.0,
-   "clicks": 3801.0,
-   "link_clicks": 2093.0,
-   "cvr": 3.15,
+   "impressions": 195532.0,
+   "clicks": 3849.0,
+   "link_clicks": 2109.0,
+   "cvr": 3.22,
    "n_campagne": 14,
    "n_kill": 0,
    "n_kill_ancora_accese": 0,
    "brucia_oggi": 0,
    "vivo": {
-    "spend": 12.97,
-    "leads": 0.0,
-    "cpl": null,
-    "cvr": 0.0,
-    "link_clicks": 3.0,
-    "recent_cpl": null,
+    "spend": 21.0,
+    "leads": 2.0,
+    "cpl": 10.5,
+    "cvr": 12.5,
+    "link_clicks": 16.0,
+    "recent_cpl": 10.5,
     "n_creative": 1
    },
    "dopo_ultimo_lead": {
-    "spesa_dopo": 54.26,
-    "ultimo_lead": "2026-12-10",
-    "lead_finestra": 33.0
+    "spesa_dopo": 4.37,
+    "ultimo_lead": "2026-12-15",
+    "lead_finestra": 35.0
    },
    "andamento": {
     "serie": [
-     {
-      "g": "2026-11-16",
-      "s": 9.41,
-      "l": 0
-     },
      {
       "g": "2026-11-17",
       "s": 18.97,
@@ -2239,30 +2234,35 @@
      },
      {
       "g": "2026-12-14",
-      "s": 14.22,
+      "s": 14.28,
       "l": 0
      },
      {
       "g": "2026-12-15",
-      "s": 0.88,
+      "s": 17.67,
+      "l": 2
+     },
+     {
+      "g": "2026-12-16",
+      "s": 4.37,
       "l": 0
      }
     ],
     "ultimi7": {
-     "spesa": 80.09,
-     "lead": 1,
-     "cpl": 80.09
+     "spesa": 87.37,
+     "lead": 3,
+     "cpl": 29.12
     },
     "prima7": {
-     "spesa": 105.56,
+     "spesa": 105.15,
      "lead": 3,
-     "cpl": 35.19
+     "cpl": 35.05
     },
-    "ultimo_lead": "2026-12-10",
-    "giorni_da_ultimo_lead": 5
+    "ultimo_lead": "2026-12-15",
+    "giorni_da_ultimo_lead": 1
    },
    "posizionamenti": {
-    "dal": "2023-12-11",
+    "dal": "2023-12-12",
     "periodo": "durata massima",
     "voci": [
      {
@@ -2270,19 +2270,19 @@
       "posto": "FB feed",
       "piatt": "facebook",
       "pos": "feed",
-      "spend_tot": 853.42,
-      "leads_tot": 31.0,
+      "spend_tot": 868.32,
+      "leads_tot": 33.0,
       "ritest_dal": null,
       "adset_id": "52616908898747",
       "adset": "Gruppo Inserzioni Campagna Attiva",
       "campagna": "Moduli - Campagna Attiva",
-      "spend": 853.42,
-      "leads": 31.0,
-      "cpl": 27.53,
-      "cvr": 4.79,
-      "spend_7g": 74.11,
+      "spend": 868.32,
+      "leads": 33.0,
+      "cpl": 26.31,
+      "cvr": 5.02,
+      "spend_7g": 73.08,
       "status": "ok",
-      "reason": "31 lead a CPL €27.53: dentro il limite posizionamenti di €45",
+      "reason": "33 lead a CPL €26.31: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -2292,35 +2292,35 @@
       "posto": "IG Reels",
       "piatt": "instagram",
       "pos": "instagram_reels",
-      "spend_tot": 350.56,
+      "spend_tot": 354.72,
       "leads_tot": 9.0,
       "ritest_dal": null,
       "adset_id": "52616908898747",
       "adset": "Gruppo Inserzioni Campagna Attiva",
       "campagna": "Moduli - Campagna Attiva",
-      "spend": 350.56,
+      "spend": 354.72,
       "leads": 9.0,
-      "cpl": 38.95,
-      "cvr": 1.61,
-      "spend_7g": 11.91,
+      "cpl": 39.41,
+      "cvr": 1.6,
+      "spend_7g": 14.61,
       "status": "ok",
-      "reason": "9 lead a CPL €38.95: dentro il limite posizionamenti di €45",
+      "reason": "9 lead a CPL €39.41: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
-      "sprecato": 98.56
+      "sprecato": 102.72
      },
      {
       "nome": "Gruppo Inserzioni Campagna Attiva · IG feed",
       "posto": "IG feed",
       "piatt": "instagram",
       "pos": "feed",
-      "spend_tot": 240.47,
+      "spend_tot": 240.48,
       "leads_tot": 4.0,
       "ritest_dal": null,
       "adset_id": "52616908898747",
       "adset": "Gruppo Inserzioni Campagna Attiva",
       "campagna": "Moduli - Campagna Attiva",
-      "spend": 240.47,
+      "spend": 240.48,
       "leads": 4.0,
       "cpl": 60.12,
       "cvr": 1.36,
@@ -2329,7 +2329,7 @@
       "reason": "4 lead a CPL €60.12: oltre il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
-      "sprecato": 100.47
+      "sprecato": 100.48
      },
      {
       "nome": "Gruppo Inserzioni Campagna Attiva · FB Reels",
@@ -2358,19 +2358,19 @@
       "posto": "IG Storie",
       "piatt": "instagram",
       "pos": "instagram_stories",
-      "spend_tot": 78.42,
+      "spend_tot": 80.14,
       "leads_tot": 5.0,
       "ritest_dal": "2026-11-02",
       "adset_id": "52616908898747",
       "adset": "Gruppo Inserzioni Campagna Attiva",
       "campagna": "Moduli - Campagna Attiva",
-      "spend": 60.0,
+      "spend": 61.72,
       "leads": 5.0,
-      "cpl": 12.0,
-      "cvr": 16.13,
-      "spend_7g": 4.96,
+      "cpl": 12.34,
+      "cvr": 14.71,
+      "spend_7g": 5.81,
       "status": "ok",
-      "reason": "5 lead a CPL €12.00: dentro il limite posizionamenti di €45",
+      "reason": "5 lead a CPL €12.34: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -2380,19 +2380,19 @@
       "posto": "FB Storie",
       "piatt": "facebook",
       "pos": "facebook_stories",
-      "spend_tot": 51.93,
+      "spend_tot": 52.29,
       "leads_tot": 3.0,
       "ritest_dal": "2026-11-02",
       "adset_id": "52616908898747",
       "adset": "Gruppo Inserzioni Campagna Attiva",
       "campagna": "Moduli - Campagna Attiva",
-      "spend": 44.78,
+      "spend": 45.14,
       "leads": 3.0,
-      "cpl": 14.93,
-      "cvr": 10.34,
-      "spend_7g": 8.32,
+      "cpl": 15.05,
+      "cvr": 10.0,
+      "spend_7g": 7.59,
       "status": "ok",
-      "reason": "3 lead a CPL €14.93: dentro il limite posizionamenti di €45",
+      "reason": "3 lead a CPL €15.05: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -2424,19 +2424,19 @@
       "posto": "FB profilo",
       "piatt": "facebook",
       "pos": "facebook_profile_feed",
-      "spend_tot": 5.46,
+      "spend_tot": 5.52,
       "leads_tot": 1.0,
       "ritest_dal": null,
       "adset_id": "52616908898747",
       "adset": "Gruppo Inserzioni Campagna Attiva",
       "campagna": "Moduli - Campagna Attiva",
-      "spend": 5.46,
+      "spend": 5.52,
       "leads": 1.0,
-      "cpl": 5.46,
+      "cpl": 5.52,
       "cvr": 14.29,
-      "spend_7g": 0.17,
+      "spend_7g": 0.22,
       "status": "ok",
-      "reason": "1 lead a CPL €5.46: dentro il limite posizionamenti di €45",
+      "reason": "1 lead a CPL €5.52: dentro il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
       "sprecato": 0.0
@@ -2494,54 +2494,54 @@
     {
      "id": "52616908898947",
      "name": "Moduli - Campagna Attiva",
-     "spend": 1677.24,
-     "leads": 55.0,
-     "cpl": 30.5,
-     "impressions": 152145.0,
-     "clicks": 3118.0,
-     "link_clicks": 1632.0,
-     "cvr": 3.37,
-     "ctr": 2.049361,
-     "cpm": 11.023957,
-     "reach": 43221.0,
-     "frequency": 3.520164,
+     "spend": 1698.46,
+     "leads": 57.0,
+     "cpl": 29.8,
+     "impressions": 153245.0,
+     "clicks": 3166.0,
+     "link_clicks": 1648.0,
+     "cvr": 3.46,
+     "ctr": 2.065973,
+     "cpm": 11.083298,
+     "reach": 43386.0,
+     "frequency": 3.53213,
      "attiva": true,
      "effective_status": "ACTIVE",
      "daily_budget": 15.0,
      "ads": [
       {
-       "id": "52648773939347",
-       "name": "Statica - 00_guida-alla-pensione-sostenibile",
+       "id": "52648926937147",
+       "name": "Statica - 18_capitale-milione-8-contro-15",
        "campaign_id": "52616908898947",
        "campaign_name": "Moduli - Campagna Attiva",
-       "spend": 12.97,
-       "leads": 0.0,
-       "cpl": null,
-       "impressions": 732.0,
-       "clicks": 9.0,
-       "link_clicks": 3.0,
-       "cvr": 0.0,
-       "ctr": 1.229508,
-       "cpm": 17.718579,
-       "reach": 584.0,
-       "frequency": 1.253425,
+       "spend": 21.0,
+       "leads": 2.0,
+       "cpl": 10.5,
+       "impressions": 1082.0,
+       "clicks": 48.0,
+       "link_clicks": 16.0,
+       "cvr": 12.5,
+       "ctr": 4.436229,
+       "cpm": 19.408503,
+       "reach": 776.0,
+       "frequency": 1.39433,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 12.97,
-        "ultimo_lead": null,
-        "lead_finestra": 0.0
+        "spesa_dopo": 4.37,
+        "ultimo_lead": "2026-12-15",
+        "lead_finestra": 2.0
        },
-       "status": "early",
-       "reason": "3 click al link con €12.97 spesi e 0 lead: sotto i 15 click non si giudica",
+       "status": "ok",
+       "reason": "2 lead a CPL €10.50: sotto i 6 lead si lascia girare fino a €35 di CPL",
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 12.97,
-        "leads": 0.0,
-        "cpl": null
+        "spend": 21.0,
+        "leads": 2.0,
+        "cpl": 10.5
        },
-       "trend": null
+       "trend": 0.0
       },
       {
        "id": "52637654963747",
@@ -2573,7 +2573,7 @@
         "frequenza 2.8: pubblico bruciato, cambia audience"
        ],
        "recent": {
-        "spend": 2.72,
+        "spend": 0.0,
         "leads": 0.0,
         "cpl": null
        },
@@ -2686,7 +2686,7 @@
        "attiva": false,
        "effective_status": "PAUSED",
        "dopo_lead": {
-        "spesa_dopo": 22.64,
+        "spesa_dopo": 8.83,
         "ultimo_lead": null,
         "lead_finestra": 0.0
        },
@@ -2727,11 +2727,11 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 61.94,
-        "leads": 2.0,
-        "cpl": 30.97
+        "spend": 45.27,
+        "leads": 1.0,
+        "cpl": 45.27
        },
-       "trend": 0.0
+       "trend": 14.3
       },
       {
        "id": "52628247263947",
@@ -3316,30 +3316,30 @@
        "name": "Statica - guida-ai-risparmi-sotto-il-materasso",
        "campaign_id": "52616908898947",
        "campaign_name": "Moduli - Campagna Attiva",
-       "spend": 21.85,
+       "spend": 21.88,
        "leads": 0.0,
        "cpl": null,
-       "impressions": 1195.0,
+       "impressions": 1196.0,
        "clicks": 26.0,
        "link_clicks": 11.0,
        "cvr": 0.0,
-       "ctr": 2.175732,
-       "cpm": 18.284519,
+       "ctr": 2.173913,
+       "cpm": 18.294314,
        "reach": 816.0,
-       "frequency": 1.464461,
+       "frequency": 1.465686,
        "attiva": false,
        "effective_status": "PAUSED",
        "dopo_lead": {
-        "spesa_dopo": 21.85,
+        "spesa_dopo": 21.88,
         "ultimo_lead": null,
         "lead_finestra": 0.0
        },
        "status": "early",
-       "reason": "11 click al link con €21.85 spesi e 0 lead: sotto i 15 click non si giudica",
+       "reason": "11 click al link con €21.88 spesi e 0 lead: sotto i 15 click non si giudica",
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 21.85,
+        "spend": 21.88,
         "leads": 0.0,
         "cpl": null
        },
@@ -3402,6 +3402,40 @@
        "trend": null
       },
       {
+       "id": "52648773939347",
+       "name": "Statica - 00_guida-alla-pensione-sostenibile",
+       "campaign_id": "52616908898947",
+       "campaign_name": "Moduli - Campagna Attiva",
+       "spend": 13.16,
+       "leads": 0.0,
+       "cpl": null,
+       "impressions": 749.0,
+       "clicks": 9.0,
+       "link_clicks": 3.0,
+       "cvr": 0.0,
+       "ctr": 1.201602,
+       "cpm": 17.570093,
+       "reach": 591.0,
+       "frequency": 1.267343,
+       "attiva": false,
+       "effective_status": "PAUSED",
+       "dopo_lead": {
+        "spesa_dopo": 13.16,
+        "ultimo_lead": null,
+        "lead_finestra": 0.0
+       },
+       "status": "early",
+       "reason": "3 click al link con €13.16 spesi e 0 lead: sotto i 15 click non si giudica",
+       "sprecato": 0.0,
+       "flags": [],
+       "recent": {
+        "spend": 13.16,
+        "leads": 0.0,
+        "cpl": null
+       },
+       "trend": null
+      },
+      {
        "id": "52637321501547",
        "name": "Statica - professionisti",
        "campaign_id": "52616908898947",
@@ -3461,33 +3495,33 @@
       }
      ],
      "vivo": {
-      "spend": 12.97,
-      "leads": 0.0,
-      "clicks": 9.0,
-      "link_clicks": 3.0,
-      "impressions": 732.0,
-      "cpl": null,
-      "cvr": 0.0,
-      "ctr": 1.23,
-      "recent_cpl": null,
-      "recent_spend": 12.97,
-      "recent_leads": 0.0
+      "spend": 21.0,
+      "leads": 2.0,
+      "clicks": 48.0,
+      "link_clicks": 16.0,
+      "impressions": 1082.0,
+      "cpl": 10.5,
+      "cvr": 12.5,
+      "ctr": 4.44,
+      "recent_cpl": 10.5,
+      "recent_spend": 21.0,
+      "recent_leads": 2.0
      },
-     "n_ads": 32,
+     "n_ads": 33,
      "n_ads_attivi": 1,
      "sprecato": 0.0,
      "status": "ok",
      "reason": "inserzioni accese dentro i parametri",
      "flags": [
       "frequenza 3.5: pubblico bruciato, cambia audience",
-      "solo 3.4% dei click al link diventa lead: modulo o landing da rivedere"
+      "solo 3.5% dei click al link diventa lead: modulo o landing da rivedere"
      ],
      "recent": {
-      "spend": 99.48,
-      "leads": 2.0,
-      "cpl": 49.74
+      "spend": 101.31,
+      "leads": 3.0,
+      "cpl": 33.77
      },
-     "trend": 19.24
+     "trend": 3.97
     },
     {
      "id": "52605999729747",
@@ -4337,13 +4371,13 @@
     ],
     "altre_con_esiti": 0,
     "totale_creative": {
-     "lead": 65,
-     "apt1": 43,
+     "lead": 67,
+     "apt1": 44,
      "apt2": 2,
      "apt3": 1,
      "chiusi": 1,
      "k100": 1,
-     "spesa": 1389.91
+     "spesa": 1410.91
     },
     "senza_creativa": {
      "lead": 0,
@@ -4353,7 +4387,7 @@
      "apt3": 0,
      "chiusi": 0
     },
-    "letto": "2026-12-15T08:06:09"
+    "letto": "2026-12-16T08:04:44"
    },
    "nome_breve": "Luigi M."
   },
@@ -4363,40 +4397,35 @@
    "dal": "2026-01-01",
    "solo_nostre_dal": null,
    "currency": "EUR",
-   "spend": 1318.58,
+   "spend": 1332.94,
    "leads": 68.0,
-   "cpl": 19.39,
+   "cpl": 19.6,
    "sprecato": 0.0,
    "quota_sprecata": 0.0,
-   "impressions": 99387.0,
-   "clicks": 2286.0,
-   "link_clicks": 1280.0,
-   "cvr": 5.31,
+   "impressions": 101500.0,
+   "clicks": 2345.0,
+   "link_clicks": 1322.0,
+   "cvr": 5.14,
    "n_campagne": 1,
    "n_kill": 0,
    "n_kill_ancora_accese": 0,
    "brucia_oggi": 0,
    "vivo": {
-    "spend": 236.36,
+    "spend": 250.72,
     "leads": 18.0,
-    "cpl": 13.13,
-    "cvr": 3.91,
-    "link_clicks": 460.0,
-    "recent_cpl": 9.09,
+    "cpl": 13.93,
+    "cvr": 3.59,
+    "link_clicks": 502.0,
+    "recent_cpl": 11.53,
     "n_creative": 1
    },
    "dopo_ultimo_lead": {
-    "spesa_dopo": 1.49,
+    "spesa_dopo": 15.72,
     "ultimo_lead": "2026-12-14",
-    "lead_finestra": 41.0
+    "lead_finestra": 40.0
    },
    "andamento": {
     "serie": [
-     {
-      "g": "2026-11-16",
-      "s": 12.63,
-      "l": 0
-     },
      {
       "g": "2026-11-17",
       "s": 20.24,
@@ -4529,35 +4558,40 @@
      },
      {
       "g": "2026-12-13",
-      "s": 18.33,
+      "s": 18.34,
       "l": 2
      },
      {
       "g": "2026-12-14",
-      "s": 16.1,
+      "s": 16.22,
       "l": 1
      },
      {
       "g": "2026-12-15",
-      "s": 1.49,
+      "s": 14.21,
+      "l": 0
+     },
+     {
+      "g": "2026-12-16",
+      "s": 1.51,
       "l": 0
      }
     ],
     "ultimi7": {
-     "spesa": 89.39,
-     "lead": 9,
-     "cpl": 9.93
+     "spesa": 88.94,
+     "lead": 8,
+     "cpl": 11.12
     },
     "prima7": {
-     "spesa": 99.64,
-     "lead": 7,
-     "cpl": 14.23
+     "spesa": 102.0,
+     "lead": 8,
+     "cpl": 12.75
     },
     "ultimo_lead": "2026-12-14",
-    "giorni_da_ultimo_lead": 1
+    "giorni_da_ultimo_lead": 2
    },
    "posizionamenti": {
-    "dal": "2023-12-11",
+    "dal": "2023-12-12",
     "periodo": "durata massima",
     "voci": [
      {
@@ -4565,19 +4599,19 @@
       "posto": "FB feed",
       "piatt": "facebook",
       "pos": "feed",
-      "spend_tot": 444.03,
+      "spend_tot": 448.84,
       "leads_tot": 17.0,
       "ritest_dal": null,
       "adset_id": "52607805236416",
       "adset": "Gruppo Inserzioni Campagna AI Elite",
       "campagna": "Moduli AI Elite - Campagna Attiva",
-      "spend": 444.03,
+      "spend": 448.84,
       "leads": 17.0,
-      "cpl": 26.12,
-      "cvr": 3.31,
-      "spend_7g": 48.38,
+      "cpl": 26.4,
+      "cvr": 3.21,
+      "spend_7g": 42.75,
       "status": "ok",
-      "reason": "17 lead a CPL €26.12: dentro il limite posizionamenti di €45",
+      "reason": "17 lead a CPL €26.40: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -4587,19 +4621,19 @@
       "posto": "FB Reels",
       "piatt": "facebook",
       "pos": "facebook_reels",
-      "spend_tot": 285.9,
+      "spend_tot": 290.69,
       "leads_tot": 18.0,
       "ritest_dal": null,
       "adset_id": "52607805236416",
       "adset": "Gruppo Inserzioni Campagna AI Elite",
       "campagna": "Moduli AI Elite - Campagna Attiva",
-      "spend": 285.9,
+      "spend": 290.69,
       "leads": 18.0,
-      "cpl": 15.88,
-      "cvr": 8.82,
-      "spend_7g": 28.28,
+      "cpl": 16.15,
+      "cvr": 8.49,
+      "spend_7g": 29.1,
       "status": "ok",
-      "reason": "18 lead a CPL €15.88: dentro il limite posizionamenti di €45",
+      "reason": "18 lead a CPL €16.15: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -4609,19 +4643,19 @@
       "posto": "IG Storie",
       "piatt": "instagram",
       "pos": "instagram_stories",
-      "spend_tot": 236.82,
+      "spend_tot": 237.17,
       "leads_tot": 14.0,
       "ritest_dal": null,
       "adset_id": "52607805236416",
       "adset": "Gruppo Inserzioni Campagna AI Elite",
       "campagna": "Moduli AI Elite - Campagna Attiva",
-      "spend": 236.82,
+      "spend": 237.17,
       "leads": 14.0,
-      "cpl": 16.92,
+      "cpl": 16.94,
       "cvr": 9.93,
-      "spend_7g": 3.04,
+      "spend_7g": 2.51,
       "status": "ok",
-      "reason": "14 lead a CPL €16.92: dentro il limite posizionamenti di €45",
+      "reason": "14 lead a CPL €16.94: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -4653,19 +4687,19 @@
       "posto": "FB Storie",
       "piatt": "facebook",
       "pos": "facebook_stories",
-      "spend_tot": 135.47,
+      "spend_tot": 139.81,
       "leads_tot": 11.0,
       "ritest_dal": null,
       "adset_id": "52607805236416",
       "adset": "Gruppo Inserzioni Campagna AI Elite",
       "campagna": "Moduli AI Elite - Campagna Attiva",
-      "spend": 135.47,
+      "spend": 139.81,
       "leads": 11.0,
-      "cpl": 12.32,
-      "cvr": 4.33,
-      "spend_7g": 29.31,
+      "cpl": 12.71,
+      "cvr": 4.03,
+      "spend_7g": 29.29,
       "status": "ok",
-      "reason": "11 lead a CPL €12.32: dentro il limite posizionamenti di €45",
+      "reason": "11 lead a CPL €12.71: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -4719,19 +4753,19 @@
       "posto": "FB profilo",
       "piatt": "facebook",
       "pos": "facebook_profile_feed",
-      "spend_tot": 1.88,
+      "spend_tot": 1.94,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "52607805236416",
       "adset": "Gruppo Inserzioni Campagna AI Elite",
       "campagna": "Moduli AI Elite - Campagna Attiva",
-      "spend": 1.88,
+      "spend": 1.94,
       "leads": 0.0,
       "cpl": null,
       "cvr": 0.0,
-      "spend_7g": 0.12,
+      "spend_7g": 0.09,
       "status": "watch",
-      "reason": "€1.88 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€1.94 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
       "sprecato": 0.0
@@ -4767,17 +4801,17 @@
     {
      "id": "52607805236816",
      "name": "Moduli AI Elite - Campagna Attiva",
-     "spend": 1318.58,
+     "spend": 1332.94,
      "leads": 68.0,
-     "cpl": 19.39,
-     "impressions": 99387.0,
-     "clicks": 2286.0,
-     "link_clicks": 1280.0,
-     "cvr": 5.31,
-     "ctr": 2.3001,
-     "cpm": 13.267127,
-     "reach": 25400.0,
-     "frequency": 3.912874,
+     "cpl": 19.6,
+     "impressions": 101500.0,
+     "clicks": 2345.0,
+     "link_clicks": 1322.0,
+     "cvr": 5.14,
+     "ctr": 2.310345,
+     "cpm": 13.132414,
+     "reach": 25641.0,
+     "frequency": 3.958504,
      "attiva": true,
      "effective_status": "ACTIVE",
      "daily_budget": 15.0,
@@ -4787,37 +4821,37 @@
        "name": "Statica - Dispongo di € 100.000 per la pensione senza domande AF1 (29/11)",
        "campaign_id": "52607805236816",
        "campaign_name": "Moduli AI Elite - Campagna Attiva",
-       "spend": 236.36,
+       "spend": 250.72,
        "leads": 18.0,
-       "cpl": 13.13,
-       "impressions": 30101.0,
-       "clicks": 746.0,
-       "link_clicks": 460.0,
-       "cvr": 3.91,
-       "ctr": 2.478323,
-       "cpm": 7.852231,
-       "reach": 8567.0,
-       "frequency": 3.513599,
+       "cpl": 13.93,
+       "impressions": 32214.0,
+       "clicks": 805.0,
+       "link_clicks": 502.0,
+       "cvr": 3.59,
+       "ctr": 2.498914,
+       "cpm": 7.782952,
+       "reach": 8887.0,
+       "frequency": 3.624845,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 1.49,
+        "spesa_dopo": 15.72,
         "ultimo_lead": "2026-12-14",
         "lead_finestra": 18.0
        },
        "status": "ok",
-       "reason": "CPL €13.13: dentro i parametri",
+       "reason": "CPL €13.93: dentro i parametri",
        "sprecato": 0.0,
        "flags": [
-        "frequenza 3.5: pubblico bruciato, cambia audience",
-        "solo 3.9% dei click al link diventa lead: modulo o landing da rivedere"
+        "frequenza 3.6: pubblico bruciato, cambia audience",
+        "solo 3.6% dei click al link diventa lead: modulo o landing da rivedere"
        ],
        "recent": {
-        "spend": 109.12,
-        "leads": 12.0,
-        "cpl": 9.09
+        "spend": 103.75,
+        "leads": 9.0,
+        "cpl": 11.53
        },
-       "trend": -4.04
+       "trend": -2.4
       },
       {
        "id": "52607811116416",
@@ -4840,7 +4874,7 @@
        "dopo_lead": {
         "spesa_dopo": 28.46,
         "ultimo_lead": "2026-11-26",
-        "lead_finestra": 23.0
+        "lead_finestra": 22.0
        },
        "status": "ok",
        "reason": "CPL €22.89: dentro i parametri",
@@ -5023,17 +5057,17 @@
       }
      ],
      "vivo": {
-      "spend": 236.36,
+      "spend": 250.72,
       "leads": 18.0,
-      "clicks": 746.0,
-      "link_clicks": 460.0,
-      "impressions": 30101.0,
-      "cpl": 13.13,
-      "cvr": 3.91,
-      "ctr": 2.48,
-      "recent_cpl": 9.09,
-      "recent_spend": 109.12,
-      "recent_leads": 12.0
+      "clicks": 805.0,
+      "link_clicks": 502.0,
+      "impressions": 32214.0,
+      "cpl": 13.93,
+      "cvr": 3.59,
+      "ctr": 2.5,
+      "recent_cpl": 11.53,
+      "recent_spend": 103.75,
+      "recent_leads": 9.0
      },
      "n_ads": 8,
      "n_ads_attivi": 1,
@@ -5041,14 +5075,14 @@
      "status": "ok",
      "reason": "inserzioni accese dentro i parametri",
      "flags": [
-      "frequenza 3.9: pubblico bruciato, cambia audience"
+      "frequenza 4.0: pubblico bruciato, cambia audience"
      ],
      "recent": {
-      "spend": 109.12,
-      "leads": 12.0,
-      "cpl": 9.09
+      "spend": 103.75,
+      "leads": 9.0,
+      "cpl": 11.53
      },
-     "trend": -10.3
+     "trend": -8.07
     }
    ],
    "hiring": {
@@ -5120,7 +5154,7 @@
      "apt3": 0,
      "chiusi": 0,
      "k100": 0,
-     "spesa": 1284.2400000000002
+     "spesa": 1298.6000000000001
     },
     "senza_creativa": {
      "lead": 1,
@@ -5130,7 +5164,7 @@
      "apt3": 0,
      "chiusi": 0
     },
-    "letto": "2026-12-15T08:06:09"
+    "letto": "2026-12-16T08:04:44"
    },
    "nome_breve": "Marcello D.G."
   },
@@ -5140,40 +5174,35 @@
    "dal": "2026-09-17",
    "solo_nostre_dal": "2026-09-17",
    "currency": "EUR",
-   "spend": 1337.45,
+   "spend": 1353.81,
    "leads": 39.0,
-   "cpl": 34.29,
+   "cpl": 34.71,
    "sprecato": 0.0,
    "quota_sprecata": 0.0,
-   "impressions": 110312.0,
-   "clicks": 1628.0,
-   "link_clicks": 833.0,
-   "cvr": 4.68,
+   "impressions": 112805.0,
+   "clicks": 1655.0,
+   "link_clicks": 853.0,
+   "cvr": 4.57,
    "n_campagne": 1,
    "n_kill": 0,
    "n_kill_ancora_accese": 0,
    "brucia_oggi": 0,
    "vivo": {
-    "spend": 53.36,
-    "leads": 2.0,
-    "cpl": 26.68,
-    "cvr": 3.51,
-    "link_clicks": 57.0,
-    "recent_cpl": 26.68,
+    "spend": 0.51,
+    "leads": 0.0,
+    "cpl": null,
+    "cvr": null,
+    "link_clicks": 0.0,
+    "recent_cpl": null,
     "n_creative": 1
    },
    "dopo_ultimo_lead": {
-    "spesa_dopo": 11.39,
+    "spesa_dopo": 27.75,
     "ultimo_lead": "2026-12-13",
-    "lead_finestra": 23.0
+    "lead_finestra": 22.0
    },
    "andamento": {
     "serie": [
-     {
-      "g": "2026-11-16",
-      "s": 17.34,
-      "l": 1
-     },
      {
       "g": "2026-11-17",
       "s": 12.95,
@@ -5311,27 +5340,32 @@
      },
      {
       "g": "2026-12-14",
-      "s": 9.14,
+      "s": 9.16,
       "l": 0
      },
      {
       "g": "2026-12-15",
-      "s": 2.25,
+      "s": 15.68,
+      "l": 0
+     },
+     {
+      "g": "2026-12-16",
+      "s": 2.91,
       "l": 0
      }
     ],
     "ultimi7": {
-     "spesa": 84.25,
+     "spesa": 86.86,
      "lead": 2,
-     "cpl": 42.12
+     "cpl": 43.43
     },
     "prima7": {
-     "spesa": 101.31,
+     "spesa": 98.11,
      "lead": 2,
-     "cpl": 50.66
+     "cpl": 49.05
     },
     "ultimo_lead": "2026-12-13",
-    "giorni_da_ultimo_lead": 2
+    "giorni_da_ultimo_lead": 3
    },
    "posizionamenti": {
     "dal": "2026-09-17",
@@ -5342,41 +5376,41 @@
       "posto": "FB feed",
       "piatt": "facebook",
       "pos": "feed",
-      "spend_tot": 737.18,
+      "spend_tot": 737.17,
       "leads_tot": 23.0,
       "ritest_dal": null,
       "adset_id": "120247578608840476",
       "adset": "Gruppo Inserzioni AI ELITE - Campagna Attiva",
       "campagna": "Moduli AI ELITE - Campagna Attiva",
-      "spend": 737.18,
+      "spend": 737.17,
       "leads": 23.0,
       "cpl": 32.05,
       "cvr": 5.45,
-      "spend_7g": 11.48,
+      "spend_7g": 5.09,
       "status": "ok",
       "reason": "23 lead a CPL €32.05: dentro il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
-      "sprecato": 93.18
+      "sprecato": 93.17
      },
      {
       "nome": "Gruppo Inserzioni AI ELITE - Campagna Attiva · IG Reels",
       "posto": "IG Reels",
       "piatt": "instagram",
       "pos": "instagram_reels",
-      "spend_tot": 133.11,
+      "spend_tot": 140.83,
       "leads_tot": 5.0,
       "ritest_dal": null,
       "adset_id": "120247578608840476",
       "adset": "Gruppo Inserzioni AI ELITE - Campagna Attiva",
       "campagna": "Moduli AI ELITE - Campagna Attiva",
-      "spend": 133.11,
+      "spend": 140.83,
       "leads": 5.0,
-      "cpl": 26.62,
-      "cvr": 3.47,
-      "spend_7g": 24.83,
+      "cpl": 28.17,
+      "cvr": 3.21,
+      "spend_7g": 30.01,
       "status": "ok",
-      "reason": "5 lead a CPL €26.62: dentro il limite posizionamenti di €45",
+      "reason": "5 lead a CPL €28.17: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -5386,19 +5420,19 @@
       "posto": "IG feed",
       "piatt": "instagram",
       "pos": "feed",
-      "spend_tot": 221.27,
+      "spend_tot": 229.92,
       "leads_tot": 7.0,
       "ritest_dal": "2026-11-02",
       "adset_id": "120247578608840476",
       "adset": "Gruppo Inserzioni AI ELITE - Campagna Attiva",
       "campagna": "Moduli AI ELITE - Campagna Attiva",
-      "spend": 120.62,
+      "spend": 129.27,
       "leads": 5.0,
-      "cpl": 24.12,
-      "cvr": 4.76,
-      "spend_7g": 23.52,
+      "cpl": 25.85,
+      "cvr": 4.42,
+      "spend_7g": 29.03,
       "status": "ok",
-      "reason": "5 lead a CPL €24.12: dentro il limite posizionamenti di €45",
+      "reason": "5 lead a CPL €25.85: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -5418,7 +5452,7 @@
       "leads": 1.0,
       "cpl": 86.99,
       "cvr": 2.38,
-      "spend_7g": 10.41,
+      "spend_7g": 9.49,
       "status": "kill",
       "reason": "1 lead a CPL €86.99: oltre il limite posizionamenti di €45",
       "escluso": true,
@@ -5440,7 +5474,7 @@
       "leads": 1.0,
       "cpl": 73.2,
       "cvr": 2.33,
-      "spend_7g": 3.02,
+      "spend_7g": 0.6,
       "status": "kill",
       "reason": "1 lead a CPL €73.20: oltre il limite posizionamenti di €45",
       "escluso": true,
@@ -5462,7 +5496,7 @@
       "leads": 2.0,
       "cpl": 36.22,
       "cvr": 2.78,
-      "spend_7g": 26.39,
+      "spend_7g": 26.38,
       "status": "ok",
       "reason": "2 lead a CPL €36.22: dentro il limite posizionamenti di €45",
       "escluso": true,
@@ -5544,56 +5578,54 @@
     {
      "id": "120247578608830476",
      "name": "Moduli AI ELITE - Campagna Attiva",
-     "spend": 1337.45,
+     "spend": 1353.81,
      "leads": 39.0,
-     "cpl": 34.29,
-     "impressions": 110312.0,
-     "clicks": 1628.0,
-     "link_clicks": 833.0,
-     "cvr": 4.68,
-     "ctr": 1.475814,
-     "cpm": 12.124248,
-     "reach": 23464.0,
-     "frequency": 4.70133,
+     "cpl": 34.71,
+     "impressions": 112805.0,
+     "clicks": 1655.0,
+     "link_clicks": 853.0,
+     "cvr": 4.57,
+     "ctr": 1.467134,
+     "cpm": 12.00133,
+     "reach": 24372.0,
+     "frequency": 4.628467,
      "attiva": true,
      "effective_status": "ACTIVE",
      "daily_budget": 15.0,
      "ads": [
       {
-       "id": "120248877870260476",
-       "name": "Statica - 14_ultimi-5-anni-177-in-oro",
+       "id": "120248943474180476",
+       "name": "Statica - 18_oro-e-guida-gratuita-prospettive-2050",
        "campaign_id": "120247578608830476",
        "campaign_name": "Moduli AI ELITE - Campagna Attiva",
-       "spend": 53.36,
-       "leads": 2.0,
-       "cpl": 26.68,
-       "impressions": 5722.0,
-       "clicks": 73.0,
-       "link_clicks": 57.0,
-       "cvr": 3.51,
-       "ctr": 1.275778,
-       "cpm": 9.325411,
-       "reach": 3351.0,
-       "frequency": 1.70755,
+       "spend": 0.51,
+       "leads": 0.0,
+       "cpl": null,
+       "impressions": 54.0,
+       "clicks": 0.0,
+       "link_clicks": 0.0,
+       "cvr": null,
+       "ctr": 0.0,
+       "cpm": 9.444444,
+       "reach": 35.0,
+       "frequency": 1.542857,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 11.39,
-        "ultimo_lead": "2026-12-13",
-        "lead_finestra": 2.0
+        "spesa_dopo": 0.51,
+        "ultimo_lead": null,
+        "lead_finestra": 0.0
        },
-       "status": "ok",
-       "reason": "2 lead a CPL €26.68: sotto i 6 lead si lascia girare fino a €35 di CPL",
+       "status": "early",
+       "reason": "0 click al link con €0.51 spesi e 0 lead: sotto i 15 click non si giudica",
        "sprecato": 0.0,
-       "flags": [
-        "solo 3.5% dei click al link diventa lead: modulo o landing da rivedere"
-       ],
+       "flags": [],
        "recent": {
-        "spend": 53.36,
-        "leads": 2.0,
-        "cpl": 26.68
+        "spend": 0.51,
+        "leads": 0.0,
+        "cpl": null
        },
-       "trend": 0.0
+       "trend": null
       },
       {
        "id": "120247595112620476",
@@ -5613,11 +5645,7 @@
        "frequency": 2.596325,
        "attiva": false,
        "effective_status": "PAUSED",
-       "dopo_lead": {
-        "spesa_dopo": 4.06,
-        "ultimo_lead": null,
-        "lead_finestra": 0.0
-       },
+       "dopo_lead": null,
        "status": "ok",
        "reason": "CPL €23.77: dentro i parametri",
        "sprecato": 0.0,
@@ -5716,6 +5744,42 @@
        "trend": null
       },
       {
+       "id": "120248877870260476",
+       "name": "Statica - 14_ultimi-5-anni-177-in-oro",
+       "campaign_id": "120247578608830476",
+       "campaign_name": "Moduli AI ELITE - Campagna Attiva",
+       "spend": 69.21,
+       "leads": 2.0,
+       "cpl": 34.6,
+       "impressions": 8161.0,
+       "clicks": 100.0,
+       "link_clicks": 77.0,
+       "cvr": 2.6,
+       "ctr": 1.22534,
+       "cpm": 8.480578,
+       "reach": 4471.0,
+       "frequency": 1.825319,
+       "attiva": false,
+       "effective_status": "PAUSED",
+       "dopo_lead": {
+        "spesa_dopo": 27.24,
+        "ultimo_lead": "2026-12-13",
+        "lead_finestra": 2.0
+       },
+       "status": "ok",
+       "reason": "2 lead a CPL €34.60: sotto i 6 lead si lascia girare fino a €35 di CPL",
+       "sprecato": 0.0,
+       "flags": [
+        "solo 2.6% dei click al link diventa lead: modulo o landing da rivedere"
+       ],
+       "recent": {
+        "spend": 69.21,
+        "leads": 2.0,
+        "cpl": 34.6
+       },
+       "trend": 0.0
+      },
+      {
        "id": "120248755487870476",
        "name": "Statica - zg_liquidita-ferma",
        "campaign_id": "120247578608830476",
@@ -5744,11 +5808,7 @@
        "flags": [
         "solo 3.8% dei click al link diventa lead: modulo o landing da rivedere"
        ],
-       "recent": {
-        "spend": 2.42,
-        "leads": 0.0,
-        "cpl": null
-       },
+       "recent": null,
        "trend": null
       },
       {
@@ -5947,8 +6007,8 @@
        "effective_status": "PAUSED",
        "dopo_lead": {
         "spesa_dopo": 26.83,
-        "ultimo_lead": "2026-10-16",
-        "lead_finestra": 1.0
+        "ultimo_lead": null,
+        "lead_finestra": 0.0
        },
        "status": "early",
        "reason": "1 lead a €42.01: si lascia girare, ma entro €50 (mancano €7.99) deve arrivare il 2° lead, cioe' CPL sotto €25",
@@ -6287,7 +6347,7 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 14.17,
+        "spend": 1.19,
         "leads": 0.0,
         "cpl": null
        },
@@ -6535,32 +6595,32 @@
       }
      ],
      "vivo": {
-      "spend": 53.36,
-      "leads": 2.0,
-      "clicks": 73.0,
-      "link_clicks": 57.0,
-      "impressions": 5722.0,
-      "cpl": 26.68,
-      "cvr": 3.51,
-      "ctr": 1.28,
-      "recent_cpl": 26.68,
-      "recent_spend": 53.36,
-      "recent_leads": 2.0
+      "spend": 0.51,
+      "leads": 0.0,
+      "clicks": 0.0,
+      "link_clicks": 0.0,
+      "impressions": 54.0,
+      "cpl": null,
+      "cvr": null,
+      "ctr": 0.0,
+      "recent_cpl": null,
+      "recent_spend": 0.51,
+      "recent_leads": 0.0
      },
-     "n_ads": 32,
+     "n_ads": 33,
      "n_ads_attivi": 1,
      "sprecato": 0.0,
      "status": "ok",
      "reason": "inserzioni accese dentro i parametri",
      "flags": [
-      "frequenza 4.7: pubblico bruciato, cambia audience"
+      "frequenza 4.6: pubblico bruciato, cambia audience"
      ],
      "recent": {
-      "spend": 99.65,
+      "spend": 100.61,
       "leads": 2.0,
-      "cpl": 49.83
+      "cpl": 50.3
      },
-     "trend": 15.54
+     "trend": 15.59
     }
    ],
    "hiring": {
@@ -6613,7 +6673,7 @@
      "apt3": 0,
      "chiusi": 0,
      "k100": 0,
-     "spesa": 716.37
+     "spesa": 732.22
     },
     "senza_creativa": {
      "lead": 17,
@@ -6623,7 +6683,7 @@
      "apt3": 0,
      "chiusi": 0
     },
-    "letto": "2026-12-15T08:06:09"
+    "letto": "2026-12-16T08:04:44"
    },
    "nome_breve": "Alessandro Z. (oro)"
   },
@@ -6633,40 +6693,35 @@
    "dal": "2026-01-01",
    "solo_nostre_dal": null,
    "currency": "EUR",
-   "spend": 1660.38,
-   "leads": 68.0,
-   "cpl": 24.42,
+   "spend": 1680.27,
+   "leads": 70.0,
+   "cpl": 24.0,
    "sprecato": 0.0,
    "quota_sprecata": 0.0,
-   "impressions": 183584.0,
-   "clicks": 3950.0,
-   "link_clicks": 1690.0,
-   "cvr": 4.02,
+   "impressions": 185633.0,
+   "clicks": 4021.0,
+   "link_clicks": 1712.0,
+   "cvr": 4.09,
    "n_campagne": 1,
    "n_kill": 0,
    "n_kill_ancora_accese": 0,
    "brucia_oggi": 0,
    "vivo": {
-    "spend": 69.21,
+    "spend": 19.41,
     "leads": 2.0,
-    "cpl": 34.6,
-    "cvr": 2.94,
-    "link_clicks": 68.0,
-    "recent_cpl": 34.6,
+    "cpl": 9.71,
+    "cvr": 10.0,
+    "link_clicks": 20.0,
+    "recent_cpl": 9.71,
     "n_creative": 1
    },
    "dopo_ultimo_lead": {
-    "spesa_dopo": 42.35,
-    "ultimo_lead": "2026-12-11",
-    "lead_finestra": 43.0
+    "spesa_dopo": 3.88,
+    "ultimo_lead": "2026-12-15",
+    "lead_finestra": 45.0
    },
    "andamento": {
     "serie": [
-     {
-      "g": "2026-11-16",
-      "s": 14.91,
-      "l": 0
-     },
      {
       "g": "2026-11-17",
       "s": 14.7,
@@ -6799,35 +6854,40 @@
      },
      {
       "g": "2026-12-13",
-      "s": 16.33,
+      "s": 16.34,
       "l": 0
      },
      {
       "g": "2026-12-14",
-      "s": 11.42,
+      "s": 11.48,
       "l": 0
      },
      {
       "g": "2026-12-15",
-      "s": 1.71,
+      "s": 17.65,
+      "l": 2
+     },
+     {
+      "g": "2026-12-16",
+      "s": 3.88,
       "l": 0
      }
     ],
     "ultimi7": {
-     "spesa": 84.67,
-     "lead": 2,
-     "cpl": 42.34
+     "spesa": 90.43,
+     "lead": 4,
+     "cpl": 22.61
     },
     "prima7": {
-     "spesa": 100.17,
-     "lead": 2,
-     "cpl": 50.09
+     "spesa": 100.92,
+     "lead": 1,
+     "cpl": 100.92
     },
-    "ultimo_lead": "2026-12-11",
-    "giorni_da_ultimo_lead": 4
+    "ultimo_lead": "2026-12-15",
+    "giorni_da_ultimo_lead": 1
    },
    "posizionamenti": {
-    "dal": "2023-12-11",
+    "dal": "2023-12-12",
     "periodo": "durata massima",
     "voci": [
      {
@@ -6835,19 +6895,19 @@
       "posto": "FB feed",
       "piatt": "facebook",
       "pos": "feed",
-      "spend_tot": 851.77,
-      "leads_tot": 32.0,
+      "spend_tot": 865.77,
+      "leads_tot": 34.0,
       "ritest_dal": null,
       "adset_id": "120255864019130012",
       "adset": "Gruppo Inserzioni Campagna",
       "campagna": "Moduli - Campagna Principale Attiva",
-      "spend": 851.77,
-      "leads": 32.0,
-      "cpl": 26.62,
-      "cvr": 3.64,
-      "spend_7g": 44.91,
+      "spend": 865.77,
+      "leads": 34.0,
+      "cpl": 25.46,
+      "cvr": 3.8,
+      "spend_7g": 51.36,
       "status": "ok",
-      "reason": "32 lead a CPL €26.62: dentro il limite posizionamenti di €45",
+      "reason": "34 lead a CPL €25.46: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -6857,19 +6917,19 @@
       "posto": "FB Reels",
       "piatt": "facebook",
       "pos": "facebook_reels",
-      "spend_tot": 357.0,
+      "spend_tot": 359.87,
       "leads_tot": 22.0,
       "ritest_dal": null,
       "adset_id": "120255864019130012",
       "adset": "Gruppo Inserzioni Campagna",
       "campagna": "Moduli - Campagna Principale Attiva",
-      "spend": 357.0,
+      "spend": 359.87,
       "leads": 22.0,
-      "cpl": 16.23,
-      "cvr": 5.91,
-      "spend_7g": 33.69,
+      "cpl": 16.36,
+      "cvr": 5.87,
+      "spend_7g": 32.29,
       "status": "ok",
-      "reason": "22 lead a CPL €16.23: dentro il limite posizionamenti di €45",
+      "reason": "22 lead a CPL €16.36: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -6879,22 +6939,22 @@
       "posto": "IG feed",
       "piatt": "instagram",
       "pos": "feed",
-      "spend_tot": 267.1,
+      "spend_tot": 268.87,
       "leads_tot": 8.0,
       "ritest_dal": null,
       "adset_id": "120255864019130012",
       "adset": "Gruppo Inserzioni Campagna",
       "campagna": "Moduli - Campagna Principale Attiva",
-      "spend": 267.1,
+      "spend": 268.87,
       "leads": 8.0,
-      "cpl": 33.39,
+      "cpl": 33.61,
       "cvr": 5.33,
-      "spend_7g": 10.84,
+      "spend_7g": 10.87,
       "status": "ok",
-      "reason": "8 lead a CPL €33.39: dentro il limite posizionamenti di €45",
+      "reason": "8 lead a CPL €33.61: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
-      "sprecato": 43.1
+      "sprecato": 44.87
      },
      {
       "nome": "Gruppo Inserzioni Campagna · IG Reels",
@@ -6923,19 +6983,19 @@
       "posto": "FB Storie",
       "piatt": "facebook",
       "pos": "facebook_stories",
-      "spend_tot": 72.67,
+      "spend_tot": 73.89,
       "leads_tot": 4.0,
       "ritest_dal": "2026-11-03",
       "adset_id": "120255864019130012",
       "adset": "Gruppo Inserzioni Campagna",
       "campagna": "Moduli - Campagna Principale Attiva",
-      "spend": 72.64,
+      "spend": 73.86,
       "leads": 4.0,
-      "cpl": 18.16,
-      "cvr": 2.86,
-      "spend_7g": 11.06,
+      "cpl": 18.46,
+      "cvr": 2.8,
+      "spend_7g": 9.8,
       "status": "ok",
-      "reason": "4 lead a CPL €18.16: dentro il limite posizionamenti di €45",
+      "reason": "4 lead a CPL €18.46: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -6967,19 +7027,19 @@
       "posto": "FB profilo",
       "piatt": "facebook",
       "pos": "facebook_profile_feed",
-      "spend_tot": 1.38,
+      "spend_tot": 1.4,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120255864019130012",
       "adset": "Gruppo Inserzioni Campagna",
       "campagna": "Moduli - Campagna Principale Attiva",
-      "spend": 1.38,
+      "spend": 1.4,
       "leads": 0.0,
       "cpl": null,
       "cvr": null,
-      "spend_7g": 0.21,
+      "spend_7g": 0.23,
       "status": "watch",
-      "reason": "€1.38 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€1.40 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
       "sprecato": 0.0
@@ -7051,7 +7111,7 @@
    ],
    "riallocazione": {
     "budget_da_spostare": 0,
-    "cpl_vincente": null,
+    "cpl_vincente": 24.0,
     "lead_prudente": 0,
     "lead_ottimistico": 0
    },
@@ -7059,54 +7119,52 @@
     {
      "id": "120255864019140012",
      "name": "Moduli - Campagna Principale Attiva",
-     "spend": 1660.38,
-     "leads": 68.0,
-     "cpl": 24.42,
-     "impressions": 183584.0,
-     "clicks": 3950.0,
-     "link_clicks": 1690.0,
-     "cvr": 4.02,
-     "ctr": 2.151604,
-     "cpm": 9.044252,
-     "reach": 36902.0,
-     "frequency": 4.974907,
+     "spend": 1680.27,
+     "leads": 70.0,
+     "cpl": 24.0,
+     "impressions": 185633.0,
+     "clicks": 4021.0,
+     "link_clicks": 1712.0,
+     "cvr": 4.09,
+     "ctr": 2.166102,
+     "cpm": 9.051569,
+     "reach": 37176.0,
+     "frequency": 4.993356,
      "attiva": true,
      "effective_status": "ACTIVE",
      "daily_budget": 15.0,
      "ads": [
       {
-       "id": "120257944690790012",
-       "name": "Statica - risparmi-in-calo-pensione-a-rischio",
+       "id": "120258023524200012",
+       "name": "Statica - 18_capitale-milione-8-contro-15",
        "campaign_id": "120255864019140012",
        "campaign_name": "Moduli - Campagna Principale Attiva",
-       "spend": 69.21,
+       "spend": 19.41,
        "leads": 2.0,
-       "cpl": 34.6,
-       "impressions": 9002.0,
-       "clicks": 139.0,
-       "link_clicks": 68.0,
-       "cvr": 2.94,
-       "ctr": 1.544101,
-       "cpm": 7.688291,
-       "reach": 3809.0,
-       "frequency": 2.36335,
+       "cpl": 9.71,
+       "impressions": 1998.0,
+       "clicks": 67.0,
+       "link_clicks": 20.0,
+       "cvr": 10.0,
+       "ctr": 3.353353,
+       "cpm": 9.714715,
+       "reach": 1328.0,
+       "frequency": 1.504518,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 42.35,
-        "ultimo_lead": "2026-12-11",
+        "spesa_dopo": 3.88,
+        "ultimo_lead": "2026-12-15",
         "lead_finestra": 2.0
        },
-       "status": "ok",
-       "reason": "2 lead a CPL €34.60: sotto i 6 lead si lascia girare fino a €35 di CPL",
+       "status": "winner",
+       "reason": "CPL €9.71: sotto €10, ci si mette budget",
        "sprecato": 0.0,
-       "flags": [
-        "solo 2.9% dei click al link diventa lead: modulo o landing da rivedere"
-       ],
+       "flags": [],
        "recent": {
-        "spend": 69.21,
+        "spend": 19.41,
         "leads": 2.0,
-        "cpl": 34.6
+        "cpl": 9.71
        },
        "trend": 0.0
       },
@@ -7172,11 +7230,47 @@
         "frequenza 3.1: pubblico bruciato, cambia audience"
        ],
        "recent": {
-        "spend": 15.85,
+        "spend": 13.21,
         "leads": 0.0,
         "cpl": null
        },
        "trend": null
+      },
+      {
+       "id": "120257944690790012",
+       "name": "Statica - risparmi-in-calo-pensione-a-rischio",
+       "campaign_id": "120255864019140012",
+       "campaign_name": "Moduli - Campagna Principale Attiva",
+       "spend": 69.69,
+       "leads": 2.0,
+       "cpl": 34.84,
+       "impressions": 9053.0,
+       "clicks": 143.0,
+       "link_clicks": 70.0,
+       "cvr": 2.86,
+       "ctr": 1.579587,
+       "cpm": 7.698001,
+       "reach": 3813.0,
+       "frequency": 2.374246,
+       "attiva": false,
+       "effective_status": "PAUSED",
+       "dopo_lead": {
+        "spesa_dopo": 42.83,
+        "ultimo_lead": "2026-12-11",
+        "lead_finestra": 2.0
+       },
+       "status": "ok",
+       "reason": "2 lead a CPL €34.84: sotto i 6 lead si lascia girare fino a €35 di CPL",
+       "sprecato": 0.0,
+       "flags": [
+        "solo 2.9% dei click al link diventa lead: modulo o landing da rivedere"
+       ],
+       "recent": {
+        "spend": 69.69,
+        "leads": 2.0,
+        "cpl": 34.84
+       },
+       "trend": 0.0
       },
       {
        "id": "120255864019150012",
@@ -7614,7 +7708,7 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 15.65,
+        "spend": 2.25,
         "leads": 0.0,
         "cpl": null
        },
@@ -7740,32 +7834,32 @@
       }
      ],
      "vivo": {
-      "spend": 69.21,
+      "spend": 19.41,
       "leads": 2.0,
-      "clicks": 139.0,
-      "link_clicks": 68.0,
-      "impressions": 9002.0,
-      "cpl": 34.6,
-      "cvr": 2.94,
-      "ctr": 1.54,
-      "recent_cpl": 34.6,
-      "recent_spend": 69.21,
+      "clicks": 67.0,
+      "link_clicks": 20.0,
+      "impressions": 1998.0,
+      "cpl": 9.71,
+      "cvr": 10.0,
+      "ctr": 3.35,
+      "recent_cpl": 9.71,
+      "recent_spend": 19.41,
       "recent_leads": 2.0
      },
-     "n_ads": 23,
+     "n_ads": 24,
      "n_ads_attivi": 1,
      "sprecato": 0.0,
-     "status": "ok",
-     "reason": "inserzioni accese dentro i parametri",
+     "status": "winner",
+     "reason": "1 inserzione/i vincente/i ancora accesa/e",
      "flags": [
       "frequenza 5.0: pubblico bruciato, cambia audience"
      ],
      "recent": {
-      "spend": 100.71,
-      "leads": 2.0,
-      "cpl": 50.35
+      "spend": 104.56,
+      "leads": 4.0,
+      "cpl": 26.14
      },
-     "trend": 25.93
+     "trend": 2.14
     }
    ],
    "hiring": {
@@ -7798,13 +7892,13 @@
     ],
     "altre_con_esiti": 0,
     "totale_creative": {
-     "lead": 67,
+     "lead": 69,
      "apt1": 5,
      "apt2": 1,
      "apt3": 0,
      "chiusi": 0,
      "k100": 0,
-     "spesa": 1445.7100000000003
+     "spesa": 1465.6000000000004
     },
     "senza_creativa": {
      "lead": 1,
@@ -7814,7 +7908,7 @@
      "apt3": 0,
      "chiusi": 0
     },
-    "letto": "2026-12-15T08:06:09"
+    "letto": "2026-12-16T08:04:44"
    },
    "nome_breve": "Raffaele D.L."
   },
@@ -7824,40 +7918,35 @@
    "dal": "2026-01-01",
    "solo_nostre_dal": null,
    "currency": "EUR",
-   "spend": 1069.07,
-   "leads": 48.0,
-   "cpl": 22.27,
+   "spend": 1085.12,
+   "leads": 49.0,
+   "cpl": 22.15,
    "sprecato": 0.0,
    "quota_sprecata": 0.0,
-   "impressions": 86301.0,
-   "clicks": 1713.0,
-   "link_clicks": 888.0,
-   "cvr": 5.41,
+   "impressions": 87551.0,
+   "clicks": 1742.0,
+   "link_clicks": 902.0,
+   "cvr": 5.43,
    "n_campagne": 1,
    "n_kill": 0,
    "n_kill_ancora_accese": 0,
    "brucia_oggi": 0,
    "vivo": {
-    "spend": 46.72,
-    "leads": 5.0,
-    "cpl": 9.34,
-    "cvr": 9.8,
-    "link_clicks": 51.0,
-    "recent_cpl": 9.34,
+    "spend": 62.77,
+    "leads": 6.0,
+    "cpl": 10.46,
+    "cvr": 9.23,
+    "link_clicks": 65.0,
+    "recent_cpl": 10.46,
     "n_creative": 1
    },
    "dopo_ultimo_lead": {
-    "spesa_dopo": 0,
+    "spesa_dopo": 2.19,
     "ultimo_lead": "2026-12-15",
     "lead_finestra": 37.0
    },
    "andamento": {
     "serie": [
-     {
-      "g": "2026-11-16",
-      "s": 14.39,
-      "l": 1
-     },
      {
       "g": "2026-11-17",
       "s": 14.88,
@@ -7995,30 +8084,35 @@
      },
      {
       "g": "2026-12-14",
-      "s": 12.39,
+      "s": 12.43,
       "l": 1
      },
      {
       "g": "2026-12-15",
-      "s": 2.34,
-      "l": 1
+      "s": 16.16,
+      "l": 2
+     },
+     {
+      "g": "2026-12-16",
+      "s": 2.19,
+      "l": 0
      }
     ],
     "ultimi7": {
-     "spesa": 84.81,
+     "spesa": 87.23,
      "lead": 7,
-     "cpl": 12.12
+     "cpl": 12.46
     },
     "prima7": {
-     "spesa": 103.27,
+     "spesa": 103.62,
      "lead": 5,
-     "cpl": 20.65
+     "cpl": 20.72
     },
     "ultimo_lead": "2026-12-15",
-    "giorni_da_ultimo_lead": 0
+    "giorni_da_ultimo_lead": 1
    },
    "posizionamenti": {
-    "dal": "2023-12-11",
+    "dal": "2023-12-12",
     "periodo": "durata massima",
     "voci": [
      {
@@ -8026,19 +8120,19 @@
       "posto": "FB feed",
       "piatt": "facebook",
       "pos": "feed",
-      "spend_tot": 450.02,
-      "leads_tot": 19.0,
+      "spend_tot": 457.62,
+      "leads_tot": 20.0,
       "ritest_dal": null,
       "adset_id": "120250104054820497",
       "adset": "Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Moduli - Campagna Attiva",
-      "spend": 450.02,
-      "leads": 19.0,
-      "cpl": 23.69,
-      "cvr": 5.4,
-      "spend_7g": 49.88,
+      "spend": 457.62,
+      "leads": 20.0,
+      "cpl": 22.88,
+      "cvr": 5.63,
+      "spend_7g": 53.23,
       "status": "ok",
-      "reason": "19 lead a CPL €23.69: dentro il limite posizionamenti di €45",
+      "reason": "20 lead a CPL €22.88: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -8048,19 +8142,19 @@
       "posto": "IG feed",
       "piatt": "instagram",
       "pos": "feed",
-      "spend_tot": 225.14,
+      "spend_tot": 230.1,
       "leads_tot": 13.0,
       "ritest_dal": null,
       "adset_id": "120250104054820497",
       "adset": "Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Moduli - Campagna Attiva",
-      "spend": 225.14,
+      "spend": 230.1,
       "leads": 13.0,
-      "cpl": 17.32,
-      "cvr": 10.83,
-      "spend_7g": 15.08,
+      "cpl": 17.7,
+      "cvr": 10.48,
+      "spend_7g": 17.61,
       "status": "ok",
-      "reason": "13 lead a CPL €17.32: dentro il limite posizionamenti di €45",
+      "reason": "13 lead a CPL €17.70: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -8070,20 +8164,20 @@
       "posto": "FB Reels",
       "piatt": "facebook",
       "pos": "facebook_reels",
-      "spend_tot": 217.84,
+      "spend_tot": 220.13,
       "leads_tot": 9.0,
       "ritest_dal": null,
       "adset_id": "120250104054820497",
       "adset": "Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Moduli - Campagna Attiva",
-      "spend": 217.84,
+      "spend": 220.13,
       "leads": 9.0,
-      "cpl": 24.2,
-      "cvr": 6.72,
-      "spend_7g": 21.65,
+      "cpl": 24.46,
+      "cvr": 6.62,
+      "spend_7g": 19.59,
       "status": "ok",
-      "reason": "9 lead a CPL €24.20: dentro il limite posizionamenti di €45",
-      "escluso": false,
+      "reason": "9 lead a CPL €24.46: dentro il limite posizionamenti di €45",
+      "escluso": true,
       "da_staccare": false,
       "sprecato": 0.0
      },
@@ -8092,19 +8186,19 @@
       "posto": "IG Reels",
       "piatt": "instagram",
       "pos": "instagram_reels",
-      "spend_tot": 44.19,
+      "spend_tot": 44.18,
       "leads_tot": 1.0,
       "ritest_dal": null,
       "adset_id": "120250104054820497",
       "adset": "Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Moduli - Campagna Attiva",
-      "spend": 44.19,
+      "spend": 44.18,
       "leads": 1.0,
-      "cpl": 44.19,
+      "cpl": 44.18,
       "cvr": 1.72,
       "spend_7g": 0.0,
       "status": "ok",
-      "reason": "1 lead a CPL €44.19: dentro il limite posizionamenti di €45",
+      "reason": "1 lead a CPL €44.18: dentro il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
       "sprecato": 0.0
@@ -8116,7 +8210,7 @@
       "pos": "instagram_stories",
       "spend_tot": 22.65,
       "leads_tot": 1.0,
-      "ritest_dal": null,
+      "ritest_dal": "2026-12-16",
       "adset_id": "120250104054820497",
       "adset": "Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Moduli - Campagna Attiva",
@@ -8127,7 +8221,7 @@
       "spend_7g": 0.0,
       "status": "ok",
       "reason": "1 lead a CPL €22.65: dentro il limite posizionamenti di €45",
-      "escluso": true,
+      "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
      },
@@ -8136,19 +8230,19 @@
       "posto": "FB Storie",
       "piatt": "facebook",
       "pos": "facebook_stories",
-      "spend_tot": 108.62,
+      "spend_tot": 109.82,
       "leads_tot": 5.0,
       "ritest_dal": "2026-12-11",
       "adset_id": "120250104054820497",
       "adset": "Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Moduli - Campagna Attiva",
-      "spend": 3.42,
+      "spend": 4.62,
       "leads": 0.0,
       "cpl": null,
       "cvr": 0.0,
-      "spend_7g": 13.13,
+      "spend_7g": 10.38,
       "status": "watch",
-      "reason": "€3.42 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€4.62 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -8158,19 +8252,19 @@
       "posto": "FB profilo",
       "piatt": "facebook",
       "pos": "facebook_profile_feed",
-      "spend_tot": 0.61,
+      "spend_tot": 0.62,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120250104054820497",
       "adset": "Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Moduli - Campagna Attiva",
-      "spend": 0.61,
+      "spend": 0.62,
       "leads": 0.0,
       "cpl": null,
       "cvr": null,
       "spend_7g": 0.06,
       "status": "watch",
-      "reason": "€0.61 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€0.62 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
       "sprecato": 0.0
@@ -8191,14 +8285,12 @@
      "geo_larga": [],
      "automatici": false,
      "audience_network": false,
-     "reels": [
-      "facebook_reels"
-     ]
+     "reels": []
     }
    ],
    "riallocazione": {
     "budget_da_spostare": 0,
-    "cpl_vincente": 22.27,
+    "cpl_vincente": null,
     "lead_prudente": 0,
     "lead_ottimistico": 0
    },
@@ -8206,17 +8298,17 @@
     {
      "id": "120250104054800497",
      "name": "AI Elite - Moduli - Campagna Attiva",
-     "spend": 1069.07,
-     "leads": 48.0,
-     "cpl": 22.27,
-     "impressions": 86301.0,
-     "clicks": 1713.0,
-     "link_clicks": 888.0,
-     "cvr": 5.41,
-     "ctr": 1.984913,
-     "cpm": 12.38769,
-     "reach": 23402.0,
-     "frequency": 3.687762,
+     "spend": 1085.12,
+     "leads": 49.0,
+     "cpl": 22.15,
+     "impressions": 87551.0,
+     "clicks": 1742.0,
+     "link_clicks": 902.0,
+     "cvr": 5.43,
+     "ctr": 1.989697,
+     "cpm": 12.394147,
+     "reach": 23591.0,
+     "frequency": 3.711203,
      "attiva": true,
      "effective_status": "ACTIVE",
      "daily_budget": 15.0,
@@ -8226,32 +8318,32 @@
        "name": "Statica - 08_100k-alle-poste fascia AF1 (11/12)",
        "campaign_id": "120250104054800497",
        "campaign_name": "AI Elite - Moduli - Campagna Attiva",
-       "spend": 46.72,
-       "leads": 5.0,
-       "cpl": 9.34,
-       "impressions": 3820.0,
-       "clicks": 135.0,
-       "link_clicks": 51.0,
-       "cvr": 9.8,
-       "ctr": 3.534031,
-       "cpm": 12.230366,
-       "reach": 1958.0,
-       "frequency": 1.95097,
+       "spend": 62.77,
+       "leads": 6.0,
+       "cpl": 10.46,
+       "impressions": 5070.0,
+       "clicks": 164.0,
+       "link_clicks": 65.0,
+       "cvr": 9.23,
+       "ctr": 3.234714,
+       "cpm": 12.380671,
+       "reach": 2453.0,
+       "frequency": 2.066857,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 0,
+        "spesa_dopo": 2.19,
         "ultimo_lead": "2026-12-15",
-        "lead_finestra": 5.0
+        "lead_finestra": 6.0
        },
-       "status": "winner",
-       "reason": "CPL €9.34: sotto €10, ci si mette budget",
+       "status": "ok",
+       "reason": "CPL €10.46: dentro i parametri",
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 46.72,
-        "leads": 5.0,
-        "cpl": 9.34
+        "spend": 62.77,
+        "leads": 6.0,
+        "cpl": 10.46
        },
        "trend": 0.0
       },
@@ -8276,7 +8368,7 @@
        "dopo_lead": {
         "spesa_dopo": 70.3,
         "ultimo_lead": "2026-11-21",
-        "lead_finestra": 21.0
+        "lead_finestra": 20.0
        },
        "status": "ok",
        "reason": "CPL €24.78: dentro i parametri",
@@ -8317,11 +8409,7 @@
         "frequenza 3.2: pubblico bruciato, cambia audience",
         "solo 3.6% dei click al link diventa lead: modulo o landing da rivedere"
        ],
-       "recent": {
-        "spend": 2.85,
-        "leads": 0.0,
-        "cpl": null
-       },
+       "recent": null,
        "trend": null
       },
       {
@@ -8420,11 +8508,11 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 13.33,
+        "spend": 1.19,
         "leads": 1.0,
-        "cpl": 13.33
+        "cpl": 1.19
        },
-       "trend": 0.0
+       "trend": -12.14
       },
       {
        "id": "120251274335950497",
@@ -8462,32 +8550,32 @@
       }
      ],
      "vivo": {
-      "spend": 46.72,
-      "leads": 5.0,
-      "clicks": 135.0,
-      "link_clicks": 51.0,
-      "impressions": 3820.0,
-      "cpl": 9.34,
-      "cvr": 9.8,
-      "ctr": 3.53,
-      "recent_cpl": 9.34,
-      "recent_spend": 46.72,
-      "recent_leads": 5.0
+      "spend": 62.77,
+      "leads": 6.0,
+      "clicks": 164.0,
+      "link_clicks": 65.0,
+      "impressions": 5070.0,
+      "cpl": 10.46,
+      "cvr": 9.23,
+      "ctr": 3.23,
+      "recent_cpl": 10.46,
+      "recent_spend": 62.77,
+      "recent_leads": 6.0
      },
      "n_ads": 7,
      "n_ads_attivi": 1,
      "sprecato": 0.0,
-     "status": "winner",
-     "reason": "1 inserzione/i vincente/i ancora accesa/e",
+     "status": "ok",
+     "reason": "inserzioni accese dentro i parametri",
      "flags": [
       "frequenza 3.7: pubblico bruciato, cambia audience"
      ],
      "recent": {
-      "spend": 99.8,
-      "leads": 7.0,
-      "cpl": 14.26
+      "spend": 100.86,
+      "leads": 8.0,
+      "cpl": 12.61
      },
-     "trend": -8.01
+     "trend": -9.54
     }
    ],
    "hiring": {
@@ -8587,13 +8675,13 @@
     ],
     "altre_con_esiti": 0,
     "totale_creative": {
-     "lead": 48,
-     "apt1": 33,
+     "lead": 49,
+     "apt1": 34,
      "apt2": 4,
      "apt3": 4,
      "chiusi": 0,
      "k100": 1,
-     "spesa": 1048.04
+     "spesa": 1064.09
     },
     "senza_creativa": {
      "lead": 0,
@@ -8603,7 +8691,7 @@
      "apt3": 0,
      "chiusi": 0
     },
-    "letto": "2026-12-15T08:06:09"
+    "letto": "2026-12-16T08:04:44"
    },
    "nome_breve": "Cosimo C."
   },
@@ -8613,40 +8701,35 @@
    "dal": "2026-01-01",
    "solo_nostre_dal": null,
    "currency": "EUR",
-   "spend": 2038.06,
-   "leads": 70.0,
-   "cpl": 29.12,
+   "spend": 2056.33,
+   "leads": 71.0,
+   "cpl": 28.96,
    "sprecato": 0.0,
    "quota_sprecata": 0.0,
-   "impressions": 224821.0,
-   "clicks": 3946.0,
-   "link_clicks": 2144.0,
-   "cvr": 3.26,
+   "impressions": 226033.0,
+   "clicks": 3974.0,
+   "link_clicks": 2166.0,
+   "cvr": 3.28,
    "n_campagne": 20,
    "n_kill": 0,
    "n_kill_ancora_accese": 0,
    "brucia_oggi": 0,
    "vivo": {
-    "spend": 98.02,
-    "leads": 5.0,
-    "cpl": 19.6,
-    "cvr": 3.68,
-    "link_clicks": 136.0,
-    "recent_cpl": 19.6,
+    "spend": 116.29,
+    "leads": 6.0,
+    "cpl": 19.38,
+    "cvr": 3.8,
+    "link_clicks": 158.0,
+    "recent_cpl": 19.69,
     "n_creative": 1
    },
    "dopo_ultimo_lead": {
-    "spesa_dopo": 15.32,
-    "ultimo_lead": "2026-12-13",
-    "lead_finestra": 26.0
+    "spesa_dopo": 1.93,
+    "ultimo_lead": "2026-12-15",
+    "lead_finestra": 27.0
    },
    "andamento": {
     "serie": [
-     {
-      "g": "2026-11-16",
-      "s": 12.91,
-      "l": 0
-     },
      {
       "g": "2026-11-17",
       "s": 22.8,
@@ -8779,35 +8862,40 @@
      },
      {
       "g": "2026-12-13",
-      "s": 20.52,
+      "s": 20.54,
       "l": 1
      },
      {
       "g": "2026-12-14",
-      "s": 12.84,
+      "s": 12.99,
       "l": 0
      },
      {
       "g": "2026-12-15",
-      "s": 2.48,
+      "s": 18.65,
+      "l": 1
+     },
+     {
+      "g": "2026-12-16",
+      "s": 1.93,
       "l": 0
      }
     ],
     "ultimi7": {
-     "spesa": 80.16,
-     "lead": 4,
-     "cpl": 20.04
+     "spesa": 85.66,
+     "lead": 3,
+     "cpl": 28.55
     },
     "prima7": {
-     "spesa": 111.56,
-     "lead": 7,
-     "cpl": 15.94
+     "spesa": 107.47,
+     "lead": 9,
+     "cpl": 11.94
     },
-    "ultimo_lead": "2026-12-13",
-    "giorni_da_ultimo_lead": 2
+    "ultimo_lead": "2026-12-15",
+    "giorni_da_ultimo_lead": 1
    },
    "posizionamenti": {
-    "dal": "2023-12-11",
+    "dal": "2023-12-12",
     "periodo": "durata massima",
     "voci": [
      {
@@ -8815,19 +8903,19 @@
       "posto": "FB Reels",
       "piatt": "facebook",
       "pos": "facebook_reels",
-      "spend_tot": 180.99,
+      "spend_tot": 186.26,
       "leads_tot": 7.0,
       "ritest_dal": null,
       "adset_id": "120252424122160566",
       "adset": "Gruppo Inserzioni Campagna Attiva (rilancio 7/11)",
       "campagna": "Moduli - Campagna Attiva",
-      "spend": 180.99,
+      "spend": 186.26,
       "leads": 7.0,
-      "cpl": 25.86,
-      "cvr": 5.98,
-      "spend_7g": 44.92,
+      "cpl": 26.61,
+      "cvr": 5.65,
+      "spend_7g": 41.1,
       "status": "ok",
-      "reason": "7 lead a CPL €25.86: dentro il limite posizionamenti di €45",
+      "reason": "7 lead a CPL €26.61: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -8859,19 +8947,19 @@
       "posto": "IG Reels",
       "piatt": "instagram",
       "pos": "instagram_reels",
-      "spend_tot": 115.71,
+      "spend_tot": 121.02,
       "leads_tot": 5.0,
       "ritest_dal": null,
       "adset_id": "120252424122160566",
       "adset": "Gruppo Inserzioni Campagna Attiva (rilancio 7/11)",
       "campagna": "Moduli - Campagna Attiva",
-      "spend": 115.71,
+      "spend": 121.02,
       "leads": 5.0,
-      "cpl": 23.14,
-      "cvr": 4.17,
-      "spend_7g": 18.43,
+      "cpl": 24.2,
+      "cvr": 4.03,
+      "spend_7g": 18.49,
       "status": "ok",
-      "reason": "5 lead a CPL €23.14: dentro il limite posizionamenti di €45",
+      "reason": "5 lead a CPL €24.20: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -8903,19 +8991,19 @@
       "posto": "FB Storie",
       "piatt": "facebook",
       "pos": "facebook_stories",
-      "spend_tot": 54.04,
-      "leads_tot": 6.0,
+      "spend_tot": 60.17,
+      "leads_tot": 7.0,
       "ritest_dal": "2026-12-03",
       "adset_id": "120252424122160566",
       "adset": "Gruppo Inserzioni Campagna Attiva (rilancio 7/11)",
       "campagna": "Moduli - Campagna Attiva",
-      "spend": 54.04,
-      "leads": 6.0,
-      "cpl": 9.01,
-      "cvr": 4.96,
-      "spend_7g": 34.34,
+      "spend": 60.17,
+      "leads": 7.0,
+      "cpl": 8.6,
+      "cvr": 5.34,
+      "spend_7g": 33.58,
       "status": "ok",
-      "reason": "6 lead a CPL €9.01: dentro il limite posizionamenti di €45",
+      "reason": "7 lead a CPL €8.60: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -8925,19 +9013,19 @@
       "posto": "IG Storie",
       "piatt": "instagram",
       "pos": "instagram_stories",
-      "spend_tot": 27.6,
+      "spend_tot": 29.16,
       "leads_tot": 0.0,
       "ritest_dal": "2026-11-12",
       "adset_id": "120252424122160566",
       "adset": "Gruppo Inserzioni Campagna Attiva (rilancio 7/11)",
       "campagna": "Moduli - Campagna Attiva",
-      "spend": 27.6,
+      "spend": 29.16,
       "leads": 0.0,
       "cpl": null,
       "cvr": 0.0,
-      "spend_7g": 4.12,
+      "spend_7g": 5.26,
       "status": "watch",
-      "reason": "€27.60 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€29.16 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -8996,17 +9084,17 @@
     {
      "id": "120251346937780566",
      "name": "Moduli - Campagna Attiva",
-     "spend": 1668.44,
-     "leads": 60.0,
-     "cpl": 27.81,
-     "impressions": 171818.0,
-     "clicks": 3085.0,
-     "link_clicks": 1676.0,
-     "cvr": 3.58,
-     "ctr": 1.795505,
-     "cpm": 9.710508,
-     "reach": 47474.0,
-     "frequency": 3.619202,
+     "spend": 1686.71,
+     "leads": 61.0,
+     "cpl": 27.65,
+     "impressions": 173030.0,
+     "clicks": 3113.0,
+     "link_clicks": 1698.0,
+     "cvr": 3.59,
+     "ctr": 1.79911,
+     "cpm": 9.748078,
+     "reach": 47564.0,
+     "frequency": 3.637835,
      "attiva": true,
      "effective_status": "ACTIVE",
      "daily_budget": 15.0,
@@ -9016,36 +9104,36 @@
        "name": "Statica - lc_dispongo-100k",
        "campaign_id": "120251346937780566",
        "campaign_name": "Moduli - Campagna Attiva",
-       "spend": 98.02,
-       "leads": 5.0,
-       "cpl": 19.6,
-       "impressions": 8363.0,
-       "clicks": 158.0,
-       "link_clicks": 136.0,
-       "cvr": 3.68,
-       "ctr": 1.889274,
-       "cpm": 11.720674,
-       "reach": 3768.0,
-       "frequency": 2.21948,
+       "spend": 116.29,
+       "leads": 6.0,
+       "cpl": 19.38,
+       "impressions": 9575.0,
+       "clicks": 186.0,
+       "link_clicks": 158.0,
+       "cvr": 3.8,
+       "ctr": 1.942559,
+       "cpm": 12.14517,
+       "reach": 4152.0,
+       "frequency": 2.306118,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 15.32,
-        "ultimo_lead": "2026-12-13",
-        "lead_finestra": 5.0
+        "spesa_dopo": 1.93,
+        "ultimo_lead": "2026-12-15",
+        "lead_finestra": 6.0
        },
        "status": "ok",
-       "reason": "5 lead a CPL €19.60: sotto i 6 lead si lascia girare fino a €35 di CPL",
+       "reason": "CPL €19.38: dentro i parametri",
        "sprecato": 0.0,
        "flags": [
-        "solo 3.7% dei click al link diventa lead: modulo o landing da rivedere"
+        "solo 3.8% dei click al link diventa lead: modulo o landing da rivedere"
        ],
        "recent": {
-        "spend": 98.02,
+        "spend": 98.43,
         "leads": 5.0,
-        "cpl": 19.6
+        "cpl": 19.69
        },
-       "trend": 0.0
+       "trend": 0.31
       },
       {
        "id": "120251661178760566",
@@ -9066,7 +9154,7 @@
        "attiva": false,
        "effective_status": "PAUSED",
        "dopo_lead": {
-        "spesa_dopo": 88.34,
+        "spesa_dopo": 73.14,
         "ultimo_lead": null,
         "lead_finestra": 0.0
        },
@@ -9253,11 +9341,7 @@
        "reason": "CPL €11.77: dentro i parametri",
        "sprecato": 0.0,
        "flags": [],
-       "recent": {
-        "spend": 3.79,
-        "leads": 0.0,
-        "cpl": null
-       },
+       "recent": null,
        "trend": null
       },
       {
@@ -10064,16 +10148,16 @@
       }
      ],
      "vivo": {
-      "spend": 98.02,
-      "leads": 5.0,
-      "clicks": 158.0,
-      "link_clicks": 136.0,
-      "impressions": 8363.0,
-      "cpl": 19.6,
-      "cvr": 3.68,
-      "ctr": 1.89,
-      "recent_cpl": 19.6,
-      "recent_spend": 98.02,
+      "spend": 116.29,
+      "leads": 6.0,
+      "clicks": 186.0,
+      "link_clicks": 158.0,
+      "impressions": 9575.0,
+      "cpl": 19.38,
+      "cvr": 3.8,
+      "ctr": 1.94,
+      "recent_cpl": 19.69,
+      "recent_spend": 98.43,
       "recent_leads": 5.0
      },
      "n_ads": 35,
@@ -10086,11 +10170,11 @@
       "solo 3.6% dei click al link diventa lead: modulo o landing da rivedere"
      ],
      "recent": {
-      "spend": 101.81,
+      "spend": 98.43,
       "leads": 5.0,
-      "cpl": 20.36
+      "cpl": 19.69
      },
-     "trend": -7.45
+     "trend": -7.96
     },
     {
      "id": "120251031963370566",
@@ -11316,13 +11400,13 @@
     ],
     "altre_con_esiti": 0,
     "totale_creative": {
-     "lead": 67,
+     "lead": 68,
      "apt1": 60,
      "apt2": 4,
      "apt3": 5,
      "chiusi": 3,
      "k100": 1,
-     "spesa": 1585.1499999999996
+     "spesa": 1603.4199999999996
     },
     "senza_creativa": {
      "lead": 0,
@@ -11332,7 +11416,7 @@
      "apt3": 0,
      "chiusi": 0
     },
-    "letto": "2026-12-15T08:06:09"
+    "letto": "2026-12-16T08:04:44"
    },
    "nome_breve": "Marco L.C."
   },
@@ -11342,40 +11426,35 @@
    "dal": "2026-01-01",
    "solo_nostre_dal": null,
    "currency": "EUR",
-   "spend": 950.04,
+   "spend": 961.93,
    "leads": 30.0,
-   "cpl": 31.67,
+   "cpl": 32.06,
    "sprecato": 0.0,
    "quota_sprecata": 0.0,
-   "impressions": 89123.0,
-   "clicks": 1394.0,
-   "link_clicks": 834.0,
-   "cvr": 3.6,
+   "impressions": 90316.0,
+   "clicks": 1401.0,
+   "link_clicks": 840.0,
+   "cvr": 3.57,
    "n_campagne": 1,
    "n_kill": 0,
    "n_kill_ancora_accese": 0,
    "brucia_oggi": 0,
    "vivo": {
-    "spend": 98.8,
+    "spend": 110.69,
     "leads": 5.0,
-    "cpl": 19.76,
-    "cvr": 3.42,
-    "link_clicks": 146.0,
-    "recent_cpl": 19.76,
+    "cpl": 22.14,
+    "cvr": 3.29,
+    "link_clicks": 152.0,
+    "recent_cpl": 32.5,
     "n_creative": 1
    },
    "dopo_ultimo_lead": {
-    "spesa_dopo": 13.83,
+    "spesa_dopo": 25.72,
     "ultimo_lead": "2026-12-13",
-    "lead_finestra": 29.0
+    "lead_finestra": 28.0
    },
    "andamento": {
     "serie": [
-     {
-      "g": "2026-11-16",
-      "s": 16.93,
-      "l": 1
-     },
      {
       "g": "2026-11-17",
       "s": 18.45,
@@ -11513,30 +11592,35 @@
      },
      {
       "g": "2026-12-14",
-      "s": 11.71,
+      "s": 11.72,
       "l": 0
      },
      {
       "g": "2026-12-15",
-      "s": 2.12,
+      "s": 12.14,
+      "l": 0
+     },
+     {
+      "g": "2026-12-16",
+      "s": 1.86,
       "l": 0
      }
     ],
     "ultimi7": {
-     "spesa": 85.62,
+     "spesa": 83.1,
      "lead": 3,
-     "cpl": 28.54
+     "cpl": 27.7
     },
     "prima7": {
-     "spesa": 109.34,
-     "lead": 8,
-     "cpl": 13.67
+     "spesa": 110.7,
+     "lead": 7,
+     "cpl": 15.81
     },
     "ultimo_lead": "2026-12-13",
-    "giorni_da_ultimo_lead": 2
+    "giorni_da_ultimo_lead": 3
    },
    "posizionamenti": {
-    "dal": "2023-12-11",
+    "dal": "2023-12-12",
     "periodo": "durata massima",
     "voci": [
      {
@@ -11544,13 +11628,13 @@
       "posto": "FB feed",
       "piatt": "facebook",
       "pos": "feed",
-      "spend_tot": 385.55,
+      "spend_tot": 385.48,
       "leads_tot": 8.0,
       "ritest_dal": null,
       "adset_id": "120250688764530607",
       "adset": "AI Elite - Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Campagna Attiva",
-      "spend": 385.55,
+      "spend": 385.48,
       "leads": 8.0,
       "cpl": 48.19,
       "cvr": 3.32,
@@ -11559,26 +11643,26 @@
       "reason": "8 lead a CPL €48.19: oltre il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
-      "sprecato": 161.55
+      "sprecato": 161.48
      },
      {
       "nome": "AI Elite - Gruppo Inserzioni Campagna Attiva · IG Reels",
       "posto": "IG Reels",
       "piatt": "instagram",
       "pos": "instagram_reels",
-      "spend_tot": 178.22,
+      "spend_tot": 182.85,
       "leads_tot": 8.0,
       "ritest_dal": "2026-11-03",
       "adset_id": "120250688764530607",
       "adset": "AI Elite - Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Campagna Attiva",
-      "spend": 168.77,
+      "spend": 173.4,
       "leads": 8.0,
-      "cpl": 21.1,
-      "cvr": 3.23,
-      "spend_7g": 41.1,
+      "cpl": 21.67,
+      "cvr": 3.17,
+      "spend_7g": 42.72,
       "status": "ok",
-      "reason": "8 lead a CPL €21.10: dentro il limite posizionamenti di €45",
+      "reason": "8 lead a CPL €21.67: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -11588,19 +11672,19 @@
       "posto": "IG Storie",
       "piatt": "instagram",
       "pos": "instagram_stories",
-      "spend_tot": 102.54,
+      "spend_tot": 105.08,
       "leads_tot": 4.0,
       "ritest_dal": null,
       "adset_id": "120250688764530607",
       "adset": "AI Elite - Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Campagna Attiva",
-      "spend": 102.54,
+      "spend": 105.08,
       "leads": 4.0,
-      "cpl": 25.63,
-      "cvr": 3.64,
-      "spend_7g": 20.52,
+      "cpl": 26.27,
+      "cvr": 3.57,
+      "spend_7g": 21.96,
       "status": "ok",
-      "reason": "4 lead a CPL €25.63: dentro il limite posizionamenti di €45",
+      "reason": "4 lead a CPL €26.27: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -11610,17 +11694,17 @@
       "posto": "FB Reels",
       "piatt": "facebook",
       "pos": "facebook_reels",
-      "spend_tot": 103.06,
+      "spend_tot": 103.04,
       "leads_tot": 7.0,
       "ritest_dal": "2026-11-20",
       "adset_id": "120250688764530607",
       "adset": "AI Elite - Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Campagna Attiva",
-      "spend": 84.37,
+      "spend": 84.35,
       "leads": 7.0,
       "cpl": 12.05,
       "cvr": 8.43,
-      "spend_7g": 8.54,
+      "spend_7g": 0.74,
       "status": "ok",
       "reason": "7 lead a CPL €12.05: dentro il limite posizionamenti di €45",
       "escluso": true,
@@ -11632,44 +11716,44 @@
       "posto": "IG feed",
       "piatt": "instagram",
       "pos": "feed",
-      "spend_tot": 120.73,
+      "spend_tot": 125.54,
       "leads_tot": 3.0,
       "ritest_dal": "2026-11-24",
       "adset_id": "120250688764530607",
       "adset": "AI Elite - Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Campagna Attiva",
-      "spend": 74.51,
+      "spend": 79.32,
       "leads": 2.0,
-      "cpl": 37.25,
+      "cpl": 39.66,
       "cvr": 2.44,
-      "spend_7g": 31.31,
+      "spend_7g": 32.09,
       "status": "ok",
-      "reason": "2 lead a CPL €37.25: dentro il limite posizionamenti di €45",
+      "reason": "2 lead a CPL €39.66: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
-      "sprecato": 4.51
+      "sprecato": 9.32
      },
      {
       "nome": "AI Elite - Gruppo Inserzioni Campagna Attiva · FB Storie",
       "posto": "FB Storie",
       "piatt": "facebook",
       "pos": "facebook_stories",
-      "spend_tot": 57.59,
+      "spend_tot": 57.58,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120250688764530607",
       "adset": "AI Elite - Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Campagna Attiva",
-      "spend": 57.59,
+      "spend": 57.58,
       "leads": 0.0,
       "cpl": null,
       "cvr": 0.0,
       "spend_7g": 0.0,
       "status": "kill",
-      "reason": "€57.59 spesi e 0 lead: oltre il limite posizionamenti di €45",
+      "reason": "€57.58 spesi e 0 lead: oltre il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
-      "sprecato": 27.59
+      "sprecato": 27.58
      },
      {
       "nome": "AI Elite - Gruppo Inserzioni Campagna Attiva · FB profilo",
@@ -11746,17 +11830,17 @@
     {
      "id": "120250688764520607",
      "name": "AI Elite - Campagna Attiva",
-     "spend": 950.04,
+     "spend": 961.93,
      "leads": 30.0,
-     "cpl": 31.67,
-     "impressions": 89123.0,
-     "clicks": 1394.0,
-     "link_clicks": 834.0,
-     "cvr": 3.6,
-     "ctr": 1.56413,
-     "cpm": 10.659875,
-     "reach": 21373.0,
-     "frequency": 4.169887,
+     "cpl": 32.06,
+     "impressions": 90316.0,
+     "clicks": 1401.0,
+     "link_clicks": 840.0,
+     "cvr": 3.57,
+     "ctr": 1.55122,
+     "cpm": 10.650715,
+     "reach": 21512.0,
+     "frequency": 4.198401,
      "attiva": true,
      "effective_status": "ACTIVE",
      "daily_budget": 15.0,
@@ -11766,37 +11850,37 @@
        "name": "Statica - capitale-milione-8-contro-15 senza domande (22/11) · 00_dispongo-100k",
        "campaign_id": "120250688764520607",
        "campaign_name": "AI Elite - Campagna Attiva",
-       "spend": 98.8,
+       "spend": 110.69,
        "leads": 5.0,
-       "cpl": 19.76,
-       "impressions": 15069.0,
-       "clicks": 165.0,
-       "link_clicks": 146.0,
-       "cvr": 3.42,
-       "ctr": 1.094963,
-       "cpm": 6.556507,
-       "reach": 5049.0,
-       "frequency": 2.984551,
+       "cpl": 22.14,
+       "impressions": 16262.0,
+       "clicks": 172.0,
+       "link_clicks": 152.0,
+       "cvr": 3.29,
+       "ctr": 1.05768,
+       "cpm": 6.806666,
+       "reach": 5343.0,
+       "frequency": 3.043608,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 13.83,
+        "spesa_dopo": 25.72,
         "ultimo_lead": "2026-12-13",
         "lead_finestra": 5.0
        },
        "status": "ok",
-       "reason": "5 lead a CPL €19.76: sotto i 6 lead si lascia girare fino a €35 di CPL",
+       "reason": "5 lead a CPL €22.14: sotto i 6 lead si lascia girare fino a €35 di CPL",
        "sprecato": 0.0,
        "flags": [
         "frequenza 3.0: pubblico bruciato, cambia audience",
-        "solo 3.4% dei click al link diventa lead: modulo o landing da rivedere"
+        "solo 3.3% dei click al link diventa lead: modulo o landing da rivedere"
        ],
        "recent": {
-        "spend": 98.8,
-        "leads": 5.0,
-        "cpl": 19.76
+        "spend": 97.51,
+        "leads": 3.0,
+        "cpl": 32.5
        },
-       "trend": 0.0
+       "trend": 10.36
       },
       {
        "id": "120251568258830607",
@@ -11827,11 +11911,7 @@
        "flags": [
         "frequenza 3.4: pubblico bruciato, cambia audience"
        ],
-       "recent": {
-        "spend": 2.68,
-        "leads": 0.0,
-        "cpl": null
-       },
+       "recent": null,
        "trend": null
       },
       {
@@ -11946,11 +12026,7 @@
        "frequency": 2.000634,
        "attiva": false,
        "effective_status": "PAUSED",
-       "dopo_lead": {
-        "spesa_dopo": 0,
-        "ultimo_lead": "2026-10-16",
-        "lead_finestra": 1.0
-       },
+       "dopo_lead": null,
        "status": "ok",
        "reason": "2 lead a CPL €27.26: sotto i 6 lead si lascia girare fino a €35 di CPL",
        "sprecato": 0.0,
@@ -12362,17 +12438,17 @@
       }
      ],
      "vivo": {
-      "spend": 98.8,
+      "spend": 110.69,
       "leads": 5.0,
-      "clicks": 165.0,
-      "link_clicks": 146.0,
-      "impressions": 15069.0,
-      "cpl": 19.76,
-      "cvr": 3.42,
-      "ctr": 1.09,
-      "recent_cpl": 19.76,
-      "recent_spend": 98.8,
-      "recent_leads": 5.0
+      "clicks": 172.0,
+      "link_clicks": 152.0,
+      "impressions": 16262.0,
+      "cpl": 22.14,
+      "cvr": 3.29,
+      "ctr": 1.06,
+      "recent_cpl": 32.5,
+      "recent_spend": 97.51,
+      "recent_leads": 3.0
      },
      "n_ads": 19,
      "n_ads_attivi": 1,
@@ -12384,11 +12460,11 @@
       "solo 3.6% dei click al link diventa lead: modulo o landing da rivedere"
      ],
      "recent": {
-      "spend": 101.48,
-      "leads": 5.0,
-      "cpl": 20.3
+      "spend": 97.51,
+      "leads": 3.0,
+      "cpl": 32.5
      },
-     "trend": -11.37
+     "trend": 0.44
     }
    ],
    "hiring": {
@@ -12407,7 +12483,7 @@
      "apt3": 0,
      "chiusi": 0,
      "k100": 0,
-     "spesa": 801.7400000000001
+     "spesa": 813.6300000000001
     },
     "senza_creativa": {
      "lead": 0,
@@ -12417,7 +12493,7 @@
      "apt3": 0,
      "chiusi": 0
     },
-    "letto": "2026-12-15T08:06:09"
+    "letto": "2026-12-16T08:04:44"
    },
    "nome_breve": "Marco P."
   },
@@ -12427,40 +12503,35 @@
    "dal": "2026-01-01",
    "solo_nostre_dal": null,
    "currency": "EUR",
-   "spend": 1046.29,
+   "spend": 1062.43,
    "leads": 32.0,
-   "cpl": 32.7,
+   "cpl": 33.2,
    "sprecato": 0.0,
    "quota_sprecata": 0.0,
-   "impressions": 96352.0,
-   "clicks": 1881.0,
-   "link_clicks": 949.0,
-   "cvr": 3.37,
+   "impressions": 97776.0,
+   "clicks": 1903.0,
+   "link_clicks": 964.0,
+   "cvr": 3.32,
    "n_campagne": 1,
    "n_kill": 0,
    "n_kill_ancora_accese": 0,
    "brucia_oggi": 0,
    "vivo": {
-    "spend": 113.72,
-    "leads": 4.0,
-    "cpl": 28.43,
-    "cvr": 2.37,
-    "link_clicks": 169.0,
-    "recent_cpl": 24.58,
+    "spend": 2.57,
+    "leads": 0.0,
+    "cpl": null,
+    "cvr": 0.0,
+    "link_clicks": 2.0,
+    "recent_cpl": null,
     "n_creative": 1
    },
    "dopo_ultimo_lead": {
-    "spesa_dopo": 33.91,
+    "spesa_dopo": 50.05,
     "ultimo_lead": "2026-12-12",
     "lead_finestra": 26.0
    },
    "andamento": {
     "serie": [
-     {
-      "g": "2026-11-16",
-      "s": 13.61,
-      "l": 0
-     },
      {
       "g": "2026-11-17",
       "s": 16.75,
@@ -12598,30 +12669,35 @@
      },
      {
       "g": "2026-12-14",
-      "s": 11.5,
+      "s": 11.55,
       "l": 0
      },
      {
       "g": "2026-12-15",
-      "s": 1.81,
+      "s": 13.66,
+      "l": 0
+     },
+     {
+      "g": "2026-12-16",
+      "s": 4.24,
       "l": 0
      }
     ],
     "ultimi7": {
-     "spesa": 92.07,
+     "spesa": 96.75,
      "lead": 1,
-     "cpl": 92.07
+     "cpl": 96.75
     },
     "prima7": {
-     "spesa": 100.93,
+     "spesa": 94.96,
      "lead": 4,
-     "cpl": 25.23
+     "cpl": 23.74
     },
     "ultimo_lead": "2026-12-12",
-    "giorni_da_ultimo_lead": 3
+    "giorni_da_ultimo_lead": 4
    },
    "posizionamenti": {
-    "dal": "2023-12-11",
+    "dal": "2023-12-12",
     "periodo": "durata massima",
     "voci": [
      {
@@ -12629,63 +12705,63 @@
       "posto": "FB feed",
       "piatt": "facebook",
       "pos": "feed",
-      "spend_tot": 599.05,
+      "spend_tot": 609.56,
       "leads_tot": 19.0,
       "ritest_dal": null,
       "adset_id": "120251373326500263",
       "adset": "AI Elite - Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Campagna Attiva",
-      "spend": 599.05,
+      "spend": 609.56,
       "leads": 19.0,
-      "cpl": 31.53,
-      "cvr": 3.82,
-      "spend_7g": 46.33,
+      "cpl": 32.08,
+      "cvr": 3.75,
+      "spend_7g": 50.13,
       "status": "ok",
-      "reason": "19 lead a CPL €31.53: dentro il limite posizionamenti di €45",
+      "reason": "19 lead a CPL €32.08: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
-      "sprecato": 67.05
+      "sprecato": 77.56
      },
      {
       "nome": "AI Elite - Gruppo Inserzioni Campagna Attiva · FB Storie",
       "posto": "FB Storie",
       "piatt": "facebook",
       "pos": "facebook_stories",
-      "spend_tot": 98.83,
+      "spend_tot": 98.84,
       "leads_tot": 2.0,
       "ritest_dal": null,
       "adset_id": "120251373326500263",
       "adset": "AI Elite - Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Campagna Attiva",
-      "spend": 98.83,
+      "spend": 98.84,
       "leads": 2.0,
       "cpl": 49.42,
       "cvr": 1.14,
-      "spend_7g": 5.8,
+      "spend_7g": 1.65,
       "status": "kill",
       "reason": "2 lead a CPL €49.42: oltre il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
-      "sprecato": 28.83
+      "sprecato": 28.84
      },
      {
       "nome": "AI Elite - Gruppo Inserzioni Campagna Attiva · IG Storie",
       "posto": "IG Storie",
       "piatt": "instagram",
       "pos": "instagram_stories",
-      "spend_tot": 85.54,
+      "spend_tot": 86.1,
       "leads_tot": 4.0,
       "ritest_dal": null,
       "adset_id": "120251373326500263",
       "adset": "AI Elite - Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Campagna Attiva",
-      "spend": 85.54,
+      "spend": 86.1,
       "leads": 4.0,
-      "cpl": 21.38,
+      "cpl": 21.53,
       "cvr": 6.9,
-      "spend_7g": 6.83,
+      "spend_7g": 6.58,
       "status": "ok",
-      "reason": "4 lead a CPL €21.38: dentro il limite posizionamenti di €45",
+      "reason": "4 lead a CPL €21.53: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -12695,41 +12771,41 @@
       "posto": "IG feed",
       "piatt": "instagram",
       "pos": "feed",
-      "spend_tot": 69.16,
+      "spend_tot": 71.12,
       "leads_tot": 2.0,
       "ritest_dal": null,
       "adset_id": "120251373326500263",
       "adset": "AI Elite - Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Campagna Attiva",
-      "spend": 69.16,
+      "spend": 71.12,
       "leads": 2.0,
-      "cpl": 34.58,
-      "cvr": 6.06,
-      "spend_7g": 17.8,
+      "cpl": 35.56,
+      "cvr": 5.88,
+      "spend_7g": 19.77,
       "status": "ok",
-      "reason": "2 lead a CPL €34.58: dentro il limite posizionamenti di €45",
+      "reason": "2 lead a CPL €35.56: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
-      "sprecato": 0.0
+      "sprecato": 1.12
      },
      {
       "nome": "AI Elite - Gruppo Inserzioni Campagna Attiva · IG Reels",
       "posto": "IG Reels",
       "piatt": "instagram",
       "pos": "instagram_reels",
-      "spend_tot": 156.99,
+      "spend_tot": 159.9,
       "leads_tot": 5.0,
       "ritest_dal": "2026-12-01",
       "adset_id": "120251373326500263",
       "adset": "AI Elite - Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Campagna Attiva",
-      "spend": 56.99,
+      "spend": 59.9,
       "leads": 2.0,
-      "cpl": 28.49,
-      "cvr": 1.16,
-      "spend_7g": 31.32,
+      "cpl": 29.95,
+      "cvr": 1.14,
+      "spend_7g": 29.86,
       "status": "ok",
-      "reason": "2 lead a CPL €28.49: dentro il limite posizionamenti di €45",
+      "reason": "2 lead a CPL €29.95: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -12761,19 +12837,19 @@
       "posto": "FB profilo",
       "piatt": "facebook",
       "pos": "facebook_profile_feed",
-      "spend_tot": 1.15,
+      "spend_tot": 1.34,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120251373326500263",
       "adset": "AI Elite - Gruppo Inserzioni Campagna Attiva",
       "campagna": "AI Elite - Campagna Attiva",
-      "spend": 1.15,
+      "spend": 1.34,
       "leads": 0.0,
       "cpl": null,
       "cvr": null,
-      "spend_7g": 0.05,
+      "spend_7g": 0.22,
       "status": "watch",
-      "reason": "€1.15 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€1.34 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
       "sprecato": 0.0
@@ -12790,8 +12866,10 @@
       63
      ],
      "advantage": false,
-     "raggio_max_km": 40,
-     "geo_larga": [],
+     "raggio_max_km": null,
+     "geo_larga": [
+      "regions"
+     ],
      "automatici": false,
      "audience_network": false,
      "reels": [
@@ -12809,57 +12887,54 @@
     {
      "id": "120251373326490263",
      "name": "AI Elite - Campagna Attiva",
-     "spend": 1046.29,
+     "spend": 1062.43,
      "leads": 32.0,
-     "cpl": 32.7,
-     "impressions": 96352.0,
-     "clicks": 1881.0,
-     "link_clicks": 949.0,
-     "cvr": 3.37,
-     "ctr": 1.952217,
-     "cpm": 10.859038,
-     "reach": 22940.0,
-     "frequency": 4.200174,
+     "cpl": 33.2,
+     "impressions": 97776.0,
+     "clicks": 1903.0,
+     "link_clicks": 964.0,
+     "cvr": 3.32,
+     "ctr": 1.946285,
+     "cpm": 10.865959,
+     "reach": 23355.0,
+     "frequency": 4.186513,
      "attiva": true,
      "effective_status": "ACTIVE",
      "daily_budget": 15.0,
      "ads": [
       {
-       "id": "120252294371700263",
-       "name": "Statica - db_quando-pensione",
+       "id": "120252480131440263",
+       "name": "Statica - 26_guida-ai-risparmi-sotto-il-materasso",
        "campaign_id": "120251373326490263",
        "campaign_name": "AI Elite - Campagna Attiva",
-       "spend": 113.72,
-       "leads": 4.0,
-       "cpl": 28.43,
-       "impressions": 19284.0,
-       "clicks": 224.0,
-       "link_clicks": 169.0,
-       "cvr": 2.37,
-       "ctr": 1.161585,
-       "cpm": 5.897117,
-       "reach": 6554.0,
-       "frequency": 2.942325,
+       "spend": 2.57,
+       "leads": 0.0,
+       "cpl": null,
+       "impressions": 80.0,
+       "clicks": 2.0,
+       "link_clicks": 2.0,
+       "cvr": 0.0,
+       "ctr": 2.5,
+       "cpm": 32.125,
+       "reach": 67.0,
+       "frequency": 1.19403,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 33.91,
-        "ultimo_lead": "2026-12-12",
-        "lead_finestra": 4.0
+        "spesa_dopo": 2.57,
+        "ultimo_lead": null,
+        "lead_finestra": 0.0
        },
-       "status": "ok",
-       "reason": "4 lead a CPL €28.43: sotto i 6 lead si lascia girare fino a €35 di CPL",
+       "status": "early",
+       "reason": "2 click al link con €2.57 spesi e 0 lead: sotto i 15 click non si giudica",
        "sprecato": 0.0,
-       "flags": [
-        "frequenza 2.9: pubblico bruciato, cambia audience",
-        "solo 2.4% dei click al link diventa lead: modulo o landing da rivedere"
-       ],
+       "flags": [],
        "recent": {
-        "spend": 49.16,
-        "leads": 2.0,
-        "cpl": 24.58
+        "spend": 2.57,
+        "leads": 0.0,
+        "cpl": null
        },
-       "trend": -3.85
+       "trend": null
       },
       {
        "id": "120251608027880263",
@@ -12913,7 +12988,7 @@
        "attiva": false,
        "effective_status": "PAUSED",
        "dopo_lead": {
-        "spesa_dopo": 20.51,
+        "spesa_dopo": 1.74,
         "ultimo_lead": null,
         "lead_finestra": 0.0
        },
@@ -12955,6 +13030,43 @@
        "flags": [],
        "recent": null,
        "trend": null
+      },
+      {
+       "id": "120252294371700263",
+       "name": "Statica - db_quando-pensione",
+       "campaign_id": "120251373326490263",
+       "campaign_name": "AI Elite - Campagna Attiva",
+       "spend": 127.17,
+       "leads": 4.0,
+       "cpl": 31.79,
+       "impressions": 20620.0,
+       "clicks": 244.0,
+       "link_clicks": 182.0,
+       "cvr": 2.2,
+       "ctr": 1.183317,
+       "cpm": 6.167313,
+       "reach": 7148.0,
+       "frequency": 2.884723,
+       "attiva": false,
+       "effective_status": "PAUSED",
+       "dopo_lead": {
+        "spesa_dopo": 47.36,
+        "ultimo_lead": "2026-12-12",
+        "lead_finestra": 4.0
+       },
+       "status": "ok",
+       "reason": "4 lead a CPL €31.79: sotto i 6 lead si lascia girare fino a €35 di CPL",
+       "sprecato": 0.0,
+       "flags": [
+        "frequenza 2.9: pubblico bruciato, cambia audience",
+        "solo 2.2% dei click al link diventa lead: modulo o landing da rivedere"
+       ],
+       "recent": {
+        "spend": 60.37,
+        "leads": 1.0,
+        "cpl": 60.37
+       },
+       "trend": 28.58
       },
       {
        "id": "120252127481360263",
@@ -13078,11 +13190,11 @@
         "solo 1.8% dei click al link diventa lead: modulo o landing da rivedere"
        ],
        "recent": {
-        "spend": 41.68,
-        "leads": 1.0,
-        "cpl": 41.68
+        "spend": 27.86,
+        "leads": 0.0,
+        "cpl": null
        },
-       "trend": 0.0
+       "trend": null
       },
       {
        "id": "120251844925000263",
@@ -13303,6 +13415,40 @@
        "trend": null
       },
       {
+       "id": "120252479882690263",
+       "name": "Statica - 18_capitale-milione-8-contro-15",
+       "campaign_id": "120251373326490263",
+       "campaign_name": "AI Elite - Campagna Attiva",
+       "spend": 0.12,
+       "leads": 0.0,
+       "cpl": null,
+       "impressions": 8.0,
+       "clicks": 0.0,
+       "link_clicks": 0.0,
+       "cvr": null,
+       "ctr": 0.0,
+       "cpm": 15.0,
+       "reach": 8.0,
+       "frequency": 1.0,
+       "attiva": false,
+       "effective_status": "PAUSED",
+       "dopo_lead": {
+        "spesa_dopo": 0.12,
+        "ultimo_lead": null,
+        "lead_finestra": 0.0
+       },
+       "status": "early",
+       "reason": "0 click al link con €0.12 spesi e 0 lead: sotto i 15 click non si giudica",
+       "sprecato": 0.0,
+       "flags": [],
+       "recent": {
+        "spend": 0.12,
+        "leads": 0.0,
+        "cpl": null
+       },
+       "trend": null
+      },
+      {
        "id": "120252065296290263",
        "name": "Statica - investimenti-in-rosso (18/11)",
        "campaign_id": "120251373326490263",
@@ -13364,33 +13510,33 @@
       }
      ],
      "vivo": {
-      "spend": 113.72,
-      "leads": 4.0,
-      "clicks": 224.0,
-      "link_clicks": 169.0,
-      "impressions": 19284.0,
-      "cpl": 28.43,
-      "cvr": 2.37,
-      "ctr": 1.16,
-      "recent_cpl": 24.58,
-      "recent_spend": 49.16,
-      "recent_leads": 2.0
+      "spend": 2.57,
+      "leads": 0.0,
+      "clicks": 2.0,
+      "link_clicks": 2.0,
+      "impressions": 80.0,
+      "cpl": null,
+      "cvr": 0.0,
+      "ctr": 2.5,
+      "recent_cpl": null,
+      "recent_spend": 2.57,
+      "recent_leads": 0.0
      },
-     "n_ads": 17,
+     "n_ads": 19,
      "n_ads_attivi": 1,
      "sprecato": 0.0,
      "status": "ok",
      "reason": "inserzioni accese dentro i parametri",
      "flags": [
       "frequenza 4.2: pubblico bruciato, cambia audience",
-      "solo 3.4% dei click al link diventa lead: modulo o landing da rivedere"
+      "solo 3.3% dei click al link diventa lead: modulo o landing da rivedere"
      ],
      "recent": {
-      "spend": 108.13,
-      "leads": 3.0,
-      "cpl": 36.04
+      "spend": 108.21,
+      "leads": 1.0,
+      "cpl": 108.21
      },
-     "trend": 3.34
+     "trend": 75.01
     }
    ],
    "hiring": {
@@ -13409,7 +13555,7 @@
      "apt3": 0,
      "chiusi": 0,
      "k100": 0,
-     "spesa": 957.4
+     "spesa": 970.8499999999999
     },
     "senza_creativa": {
      "lead": 0,
@@ -13419,7 +13565,7 @@
      "apt3": 0,
      "chiusi": 0
     },
-    "letto": "2026-12-15T08:06:09"
+    "letto": "2026-12-16T08:04:44"
    },
    "nome_breve": "Davide D.B."
   },
@@ -13429,40 +13575,27 @@
    "dal": "2026-01-01",
    "solo_nostre_dal": null,
    "currency": "EUR",
-   "spend": 1148.64,
+   "spend": 1161.83,
    "leads": 37.0,
-   "cpl": 31.04,
-   "sprecato": 0.0,
+   "cpl": 31.4,
+   "sprecato": 0,
    "quota_sprecata": 0.0,
-   "impressions": 77051.0,
-   "clicks": 1844.0,
-   "link_clicks": 708.0,
-   "cvr": 5.23,
+   "impressions": 77586.0,
+   "clicks": 1868.0,
+   "link_clicks": 713.0,
+   "cvr": 5.19,
    "n_campagne": 1,
    "n_kill": 0,
    "n_kill_ancora_accese": 0,
    "brucia_oggi": 0,
-   "vivo": {
-    "spend": 96.57,
-    "leads": 5.0,
-    "cpl": 19.31,
-    "cvr": 10.87,
-    "link_clicks": 46.0,
-    "recent_cpl": null,
-    "n_creative": 1
-   },
+   "vivo": null,
    "dopo_ultimo_lead": {
-    "spesa_dopo": 140.12,
+    "spesa_dopo": 153.03,
     "ultimo_lead": "2026-12-04",
-    "lead_finestra": 27.0
+    "lead_finestra": 26.0
    },
    "andamento": {
     "serie": [
-     {
-      "g": "2026-11-16",
-      "s": 11.55,
-      "l": 0
-     },
      {
       "g": "2026-11-17",
       "s": 19.84,
@@ -13605,25 +13738,30 @@
      },
      {
       "g": "2026-12-15",
-      "s": 3.14,
+      "s": 13.22,
+      "l": 0
+     },
+     {
+      "g": "2026-12-16",
+      "s": 2.83,
       "l": 0
      }
     ],
     "ultimi7": {
-     "spesa": 80.03,
+     "spesa": 78.27,
      "lead": 0,
      "cpl": null
     },
     "prima7": {
-     "spesa": 102.79,
+     "spesa": 100.66,
      "lead": 3,
-     "cpl": 34.26
+     "cpl": 33.55
     },
     "ultimo_lead": "2026-12-04",
-    "giorni_da_ultimo_lead": 11
+    "giorni_da_ultimo_lead": 12
    },
    "posizionamenti": {
-    "dal": "2023-12-11",
+    "dal": "2023-12-12",
     "periodo": "durata massima",
     "voci": [
      {
@@ -13631,19 +13769,19 @@
       "posto": "FB feed",
       "piatt": "facebook",
       "pos": "feed",
-      "spend_tot": 738.45,
+      "spend_tot": 746.9,
       "leads_tot": 27.0,
       "ritest_dal": null,
       "adset_id": "120252259223910659",
       "adset": "Gruppo Inserzioni Campagna Attiva",
       "campagna": "Moduli - Campagna Attiva",
-      "spend": 738.45,
+      "spend": 746.9,
       "leads": 27.0,
-      "cpl": 27.35,
-      "cvr": 5.82,
-      "spend_7g": 71.93,
+      "cpl": 27.66,
+      "cvr": 5.81,
+      "spend_7g": 66.75,
       "status": "ok",
-      "reason": "27 lead a CPL €27.35: dentro il limite posizionamenti di €45",
+      "reason": "27 lead a CPL €27.66: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -13653,19 +13791,19 @@
       "posto": "FB Reels",
       "piatt": "facebook",
       "pos": "facebook_reels",
-      "spend_tot": 171.82,
+      "spend_tot": 173.41,
       "leads_tot": 5.0,
       "ritest_dal": "2026-12-14",
       "adset_id": "120252259223910659",
       "adset": "Gruppo Inserzioni Campagna Attiva",
       "campagna": "Moduli - Campagna Attiva",
-      "spend": 171.82,
+      "spend": 173.41,
       "leads": 5.0,
-      "cpl": 34.36,
+      "cpl": 34.68,
       "cvr": 5.62,
-      "spend_7g": 6.06,
+      "spend_7g": 4.88,
       "status": "ok",
-      "reason": "5 lead a CPL €34.36: dentro il limite posizionamenti di €45",
+      "reason": "5 lead a CPL €34.68: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -13675,41 +13813,63 @@
       "posto": "FB Storie",
       "piatt": "facebook",
       "pos": "facebook_stories",
-      "spend_tot": 91.77,
+      "spend_tot": 92.66,
       "leads_tot": 3.0,
       "ritest_dal": "2026-12-14",
       "adset_id": "120252259223910659",
       "adset": "Gruppo Inserzioni Campagna Attiva",
       "campagna": "Moduli - Campagna Attiva",
-      "spend": 91.77,
+      "spend": 92.66,
       "leads": 3.0,
-      "cpl": 30.59,
-      "cvr": 3.33,
-      "spend_7g": 3.32,
+      "cpl": 30.89,
+      "cvr": 3.26,
+      "spend_7g": 3.27,
       "status": "ok",
-      "reason": "3 lead a CPL €30.59: dentro il limite posizionamenti di €45",
+      "reason": "3 lead a CPL €30.89: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
+     },
+     {
+      "nome": "Gruppo Inserzioni Campagna Attiva · IG feed",
+      "posto": "IG feed",
+      "piatt": "instagram",
+      "pos": "feed",
+      "spend_tot": 47.95,
+      "leads_tot": 0.0,
+      "ritest_dal": null,
+      "adset_id": "120252259223910659",
+      "adset": "Gruppo Inserzioni Campagna Attiva",
+      "campagna": "Moduli - Campagna Attiva",
+      "spend": 47.95,
+      "leads": 0.0,
+      "cpl": null,
+      "cvr": 0.0,
+      "spend_7g": 12.73,
+      "status": "kill",
+      "reason": "€47.95 spesi e 0 lead: oltre il limite posizionamenti di €45",
+      "escluso": false,
+      "da_staccare": true,
+      "sprecato": 17.95
      },
      {
       "nome": "Gruppo Inserzioni Campagna Attiva · IG Reels",
       "posto": "IG Reels",
       "piatt": "instagram",
       "pos": "instagram_reels",
-      "spend_tot": 47.02,
+      "spend_tot": 47.03,
       "leads_tot": 1.0,
       "ritest_dal": null,
       "adset_id": "120252259223910659",
       "adset": "Gruppo Inserzioni Campagna Attiva",
       "campagna": "Moduli - Campagna Attiva",
-      "spend": 47.02,
+      "spend": 47.03,
       "leads": 1.0,
-      "cpl": 47.02,
+      "cpl": 47.03,
       "cvr": 4.0,
-      "spend_7g": 6.63,
+      "spend_7g": 4.75,
       "status": "kill",
-      "reason": "1 lead a CPL €47.02: oltre il limite posizionamenti di €45",
+      "reason": "1 lead a CPL €47.03: oltre il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
       "sprecato": 0.0
@@ -13719,44 +13879,22 @@
       "posto": "IG Storie",
       "piatt": "instagram",
       "pos": "instagram_stories",
-      "spend_tot": 45.92,
+      "spend_tot": 45.93,
       "leads_tot": 1.0,
       "ritest_dal": null,
       "adset_id": "120252259223910659",
       "adset": "Gruppo Inserzioni Campagna Attiva",
       "campagna": "Moduli - Campagna Attiva",
-      "spend": 45.92,
+      "spend": 45.93,
       "leads": 1.0,
-      "cpl": 45.92,
+      "cpl": 45.93,
       "cvr": 4.76,
       "spend_7g": 0.67,
       "status": "kill",
-      "reason": "1 lead a CPL €45.92: oltre il limite posizionamenti di €45",
+      "reason": "1 lead a CPL €45.93: oltre il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
       "sprecato": 0.0
-     },
-     {
-      "nome": "Gruppo Inserzioni Campagna Attiva · IG feed",
-      "posto": "IG feed",
-      "piatt": "instagram",
-      "pos": "feed",
-      "spend_tot": 45.72,
-      "leads_tot": 0.0,
-      "ritest_dal": null,
-      "adset_id": "120252259223910659",
-      "adset": "Gruppo Inserzioni Campagna Attiva",
-      "campagna": "Moduli - Campagna Attiva",
-      "spend": 45.72,
-      "leads": 0.0,
-      "cpl": null,
-      "cvr": 0.0,
-      "spend_7g": 10.47,
-      "status": "kill",
-      "reason": "€45.72 spesi e 0 lead: oltre il limite posizionamenti di €45",
-      "escluso": false,
-      "da_staccare": true,
-      "sprecato": 15.72
      },
      {
       "nome": "Gruppo Inserzioni Campagna Attiva · FB profilo",
@@ -13833,55 +13971,21 @@
     {
      "id": "120252259223900659",
      "name": "Moduli - Campagna Attiva",
-     "spend": 1148.64,
+     "spend": 1161.83,
      "leads": 37.0,
-     "cpl": 31.04,
-     "impressions": 77051.0,
-     "clicks": 1844.0,
-     "link_clicks": 708.0,
-     "cvr": 5.23,
-     "ctr": 2.39322,
-     "cpm": 14.907529,
-     "reach": 16073.0,
-     "frequency": 4.793816,
+     "cpl": 31.4,
+     "impressions": 77586.0,
+     "clicks": 1868.0,
+     "link_clicks": 713.0,
+     "cvr": 5.19,
+     "ctr": 2.407651,
+     "cpm": 14.974738,
+     "reach": 16121.0,
+     "frequency": 4.812729,
      "attiva": true,
      "effective_status": "ACTIVE",
      "daily_budget": 15.0,
      "ads": [
-      {
-       "id": "120253636783070659",
-       "name": "Statica - capitale-milione-8-contro-15",
-       "campaign_id": "120252259223900659",
-       "campaign_name": "Moduli - Campagna Attiva",
-       "spend": 96.57,
-       "leads": 5.0,
-       "cpl": 19.31,
-       "impressions": 4097.0,
-       "clicks": 167.0,
-       "link_clicks": 46.0,
-       "cvr": 10.87,
-       "ctr": 4.076153,
-       "cpm": 23.570906,
-       "reach": 1896.0,
-       "frequency": 2.160865,
-       "attiva": true,
-       "effective_status": "ACTIVE",
-       "dopo_lead": {
-        "spesa_dopo": 38.36,
-        "ultimo_lead": "2026-12-04",
-        "lead_finestra": 5.0
-       },
-       "status": "ok",
-       "reason": "5 lead a CPL €19.31: sotto i 6 lead si lascia girare fino a €35 di CPL",
-       "sprecato": 0.0,
-       "flags": [],
-       "recent": {
-        "spend": 34.89,
-        "leads": 0.0,
-        "cpl": null
-       },
-       "trend": null
-      },
       {
        "id": "120252570293560659",
        "name": "Statica - Quando potrai andare in pensione?",
@@ -13903,7 +14007,7 @@
        "dopo_lead": {
         "spesa_dopo": 28.55,
         "ultimo_lead": "2026-10-17",
-        "lead_finestra": 2.0
+        "lead_finestra": 1.0
        },
        "status": "ok",
        "reason": "CPL €25.66: dentro i parametri",
@@ -13974,6 +14078,40 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": null,
+       "trend": null
+      },
+      {
+       "id": "120253636783070659",
+       "name": "Statica - capitale-milione-8-contro-15",
+       "campaign_id": "120252259223900659",
+       "campaign_name": "Moduli - Campagna Attiva",
+       "spend": 109.43,
+       "leads": 5.0,
+       "cpl": 21.89,
+       "impressions": 4628.0,
+       "clicks": 191.0,
+       "link_clicks": 51.0,
+       "cvr": 9.8,
+       "ctr": 4.127053,
+       "cpm": 23.645203,
+       "reach": 2058.0,
+       "frequency": 2.248785,
+       "attiva": false,
+       "effective_status": "PAUSED",
+       "dopo_lead": {
+        "spesa_dopo": 51.22,
+        "ultimo_lead": "2026-12-04",
+        "lead_finestra": 5.0
+       },
+       "status": "ok",
+       "reason": "5 lead a CPL €21.89: sotto i 6 lead si lascia girare fino a €35 di CPL",
+       "sprecato": 0.0,
+       "flags": [],
+       "recent": {
+        "spend": 41.47,
+        "leads": 0.0,
+        "cpl": null
+       },
        "trend": null
       },
       {
@@ -14125,11 +14263,7 @@
        "reason": "12 click al link con €39.15 spesi e 0 lead: sotto i 15 click non si giudica",
        "sprecato": 9.15,
        "flags": [],
-       "recent": {
-        "spend": 1.73,
-        "leads": 0.0,
-        "cpl": null
-       },
+       "recent": null,
        "trend": null
       },
       {
@@ -14197,30 +14331,30 @@
        "name": "Statica - 28_guida-alla-pensione-sostenibile",
        "campaign_id": "120252259223900659",
        "campaign_name": "Moduli - Campagna Attiva",
-       "spend": 28.32,
+       "spend": 28.37,
        "leads": 0.0,
        "cpl": null,
-       "impressions": 1176.0,
+       "impressions": 1179.0,
        "clicks": 13.0,
        "link_clicks": 5.0,
        "cvr": 0.0,
-       "ctr": 1.105442,
-       "cpm": 24.081633,
-       "reach": 829.0,
-       "frequency": 1.418577,
+       "ctr": 1.102629,
+       "cpm": 24.062765,
+       "reach": 831.0,
+       "frequency": 1.418773,
        "attiva": false,
        "effective_status": "PAUSED",
        "dopo_lead": {
-        "spesa_dopo": 28.32,
+        "spesa_dopo": 28.37,
         "ultimo_lead": null,
         "lead_finestra": 0.0
        },
        "status": "early",
-       "reason": "5 click al link con €28.32 spesi e 0 lead: sotto i 15 click non si giudica",
+       "reason": "5 click al link con €28.37 spesi e 0 lead: sotto i 15 click non si giudica",
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 28.32,
+        "spend": 28.37,
         "leads": 0.0,
         "cpl": null
        },
@@ -14318,36 +14452,24 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 12.42,
+        "spend": 1.23,
         "leads": 0.0,
         "cpl": null
        },
        "trend": null
       }
      ],
-     "vivo": {
-      "spend": 96.57,
-      "leads": 5.0,
-      "clicks": 167.0,
-      "link_clicks": 46.0,
-      "impressions": 4097.0,
-      "cpl": 19.31,
-      "cvr": 10.87,
-      "ctr": 4.08,
-      "recent_cpl": null,
-      "recent_spend": 34.89,
-      "recent_leads": 0.0
-     },
+     "vivo": null,
      "n_ads": 15,
-     "n_ads_attivi": 1,
-     "sprecato": 0.0,
+     "n_ads_attivi": 0,
+     "sprecato": 0,
      "status": "ok",
-     "reason": "inserzioni accese dentro i parametri",
+     "reason": "tutte le inserzioni … soglia sono gia' state staccate",
      "flags": [
       "frequenza 4.8: pubblico bruciato, cambia audience"
      ],
      "recent": {
-      "spend": 99.23,
+      "spend": 93.22,
       "leads": 0.0,
       "cpl": null
      },
@@ -14370,7 +14492,7 @@
      "apt3": 0,
      "chiusi": 0,
      "k100": 0,
-     "spesa": 1015.35
+     "spesa": 1028.21
     },
     "senza_creativa": {
      "lead": 1,
@@ -14380,7 +14502,7 @@
      "apt3": 0,
      "chiusi": 0
     },
-    "letto": "2026-12-15T08:06:09"
+    "letto": "2026-12-16T08:04:44"
    },
    "nome_breve": "Fabio R."
   },
@@ -14390,40 +14512,35 @@
    "dal": "2026-01-01",
    "solo_nostre_dal": null,
    "currency": "EUR",
-   "spend": 506.02,
-   "leads": 23.0,
-   "cpl": 22.0,
+   "spend": 522.11,
+   "leads": 25.0,
+   "cpl": 20.88,
    "sprecato": 0.0,
    "quota_sprecata": 0.0,
-   "impressions": 30431.0,
-   "clicks": 630.0,
-   "link_clicks": 300.0,
-   "cvr": 7.67,
+   "impressions": 33400.0,
+   "clicks": 686.0,
+   "link_clicks": 336.0,
+   "cvr": 7.44,
    "n_campagne": 1,
    "n_kill": 0,
    "n_kill_ancora_accese": 0,
    "brucia_oggi": 0,
    "vivo": {
-    "spend": 60.6,
-    "leads": 7.0,
-    "cpl": 8.66,
-    "cvr": 7.87,
-    "link_clicks": 89.0,
-    "recent_cpl": 8.66,
+    "spend": 76.69,
+    "leads": 9.0,
+    "cpl": 8.52,
+    "cvr": 7.14,
+    "link_clicks": 126.0,
+    "recent_cpl": 8.52,
     "n_creative": 1
    },
    "dopo_ultimo_lead": {
-    "spesa_dopo": 2.3,
-    "ultimo_lead": "2026-12-14",
-    "lead_finestra": 23.0
+    "spesa_dopo": 3.67,
+    "ultimo_lead": "2026-12-15",
+    "lead_finestra": 25.0
    },
    "andamento": {
     "serie": [
-     {
-      "g": "2026-11-16",
-      "s": 14.33,
-      "l": 1
-     },
      {
       "g": "2026-11-17",
       "s": 19.91,
@@ -14556,7 +14673,7 @@
      },
      {
       "g": "2026-12-13",
-      "s": 19.45,
+      "s": 19.47,
       "l": 1
      },
      {
@@ -14566,25 +14683,30 @@
      },
      {
       "g": "2026-12-15",
-      "s": 2.3,
+      "s": 14.7,
+      "l": 2
+     },
+     {
+      "g": "2026-12-16",
+      "s": 3.67,
       "l": 0
      }
     ],
     "ultimi7": {
-     "spesa": 91.64,
-     "lead": 7,
-     "cpl": 13.09
+     "spesa": 93.49,
+     "lead": 9,
+     "cpl": 10.39
     },
     "prima7": {
-     "spesa": 96.84,
-     "lead": 4,
-     "cpl": 24.21
+     "spesa": 94.64,
+     "lead": 3,
+     "cpl": 31.55
     },
-    "ultimo_lead": "2026-12-14",
+    "ultimo_lead": "2026-12-15",
     "giorni_da_ultimo_lead": 1
    },
    "posizionamenti": {
-    "dal": "2023-12-11",
+    "dal": "2023-12-12",
     "periodo": "durata massima",
     "voci": [
      {
@@ -14592,19 +14714,19 @@
       "posto": "FB feed",
       "piatt": "facebook",
       "pos": "feed",
-      "spend_tot": 284.82,
-      "leads_tot": 12.0,
+      "spend_tot": 294.25,
+      "leads_tot": 14.0,
       "ritest_dal": null,
       "adset_id": "120252811208020431",
       "adset": "… … - Roma Nord CAP",
       "campagna": "… … - Lead CF",
-      "spend": 284.82,
-      "leads": 12.0,
-      "cpl": 23.73,
-      "cvr": 6.74,
-      "spend_7g": 78.11,
+      "spend": 294.25,
+      "leads": 14.0,
+      "cpl": 21.02,
+      "cvr": 6.9,
+      "spend_7g": 72.69,
       "status": "ok",
-      "reason": "12 lead a CPL €23.73: dentro il limite posizionamenti di €45",
+      "reason": "14 lead a CPL €21.02: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -14614,19 +14736,19 @@
       "posto": "FB Reels",
       "piatt": "facebook",
       "pos": "facebook_reels",
-      "spend_tot": 74.93,
+      "spend_tot": 78.71,
       "leads_tot": 3.0,
       "ritest_dal": null,
       "adset_id": "120252811208020431",
       "adset": "… … - Roma Nord CAP",
       "campagna": "… … - Lead CF",
-      "spend": 74.93,
+      "spend": 78.71,
       "leads": 3.0,
-      "cpl": 24.98,
-      "cvr": 10.71,
-      "spend_7g": 13.54,
+      "cpl": 26.24,
+      "cvr": 9.09,
+      "spend_7g": 15.54,
       "status": "ok",
-      "reason": "3 lead a CPL €24.98: dentro il limite posizionamenti di €45",
+      "reason": "3 lead a CPL €26.24: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -14636,19 +14758,19 @@
       "posto": "FB Storie",
       "piatt": "facebook",
       "pos": "facebook_stories",
-      "spend_tot": 45.57,
+      "spend_tot": 45.58,
       "leads_tot": 1.0,
       "ritest_dal": null,
       "adset_id": "120252811208020431",
       "adset": "… … - Roma Nord CAP",
       "campagna": "… … - Lead CF",
-      "spend": 45.57,
+      "spend": 45.58,
       "leads": 1.0,
-      "cpl": 45.57,
+      "cpl": 45.58,
       "cvr": 2.7,
-      "spend_7g": 6.59,
+      "spend_7g": 6.15,
       "status": "kill",
-      "reason": "1 lead a CPL €45.57: oltre il limite posizionamenti di €45",
+      "reason": "1 lead a CPL €45.58: oltre il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
       "sprecato": 0.0
@@ -14658,19 +14780,19 @@
       "posto": "IG feed",
       "piatt": "instagram",
       "pos": "feed",
-      "spend_tot": 45.08,
+      "spend_tot": 45.09,
       "leads_tot": 1.0,
       "ritest_dal": null,
       "adset_id": "120252811208020431",
       "adset": "… … - Roma Nord CAP",
       "campagna": "… … - Lead CF",
-      "spend": 45.08,
+      "spend": 45.09,
       "leads": 1.0,
-      "cpl": 45.08,
+      "cpl": 45.09,
       "cvr": 7.69,
       "spend_7g": 0.0,
       "status": "kill",
-      "reason": "1 lead a CPL €45.08: oltre il limite posizionamenti di €45",
+      "reason": "1 lead a CPL €45.09: oltre il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
       "sprecato": 0.0
@@ -14680,19 +14802,19 @@
       "posto": "IG Reels",
       "piatt": "instagram",
       "pos": "instagram_reels",
-      "spend_tot": 33.67,
+      "spend_tot": 35.88,
       "leads_tot": 6.0,
       "ritest_dal": null,
       "adset_id": "120252811208020431",
       "adset": "… … - Roma Nord CAP",
       "campagna": "… … - Lead CF",
-      "spend": 33.67,
+      "spend": 35.88,
       "leads": 6.0,
-      "cpl": 5.61,
-      "cvr": 15.79,
-      "spend_7g": 8.6,
+      "cpl": 5.98,
+      "cvr": 13.64,
+      "spend_7g": 10.19,
       "status": "ok",
-      "reason": "6 lead a CPL €5.61: dentro il limite posizionamenti di €45",
+      "reason": "6 lead a CPL €5.98: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -14702,19 +14824,19 @@
       "posto": "IG Storie",
       "piatt": "instagram",
       "pos": "instagram_stories",
-      "spend_tot": 16.85,
+      "spend_tot": 17.55,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120252811208020431",
       "adset": "… … - Roma Nord CAP",
       "campagna": "… … - Lead CF",
-      "spend": 16.85,
+      "spend": 17.55,
       "leads": 0.0,
       "cpl": null,
       "cvr": 0.0,
-      "spend_7g": 2.98,
+      "spend_7g": 3.08,
       "status": "watch",
-      "reason": "€16.85 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€17.55 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -14724,19 +14846,19 @@
       "posto": "FB profilo",
       "piatt": "facebook",
       "pos": "facebook_profile_feed",
-      "spend_tot": 2.76,
+      "spend_tot": 2.8,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120252811208020431",
       "adset": "… … - Roma Nord CAP",
       "campagna": "… … - Lead CF",
-      "spend": 2.76,
+      "spend": 2.8,
       "leads": 0.0,
       "cpl": null,
       "cvr": null,
-      "spend_7g": 0.14,
+      "spend_7g": 0.17,
       "status": "watch",
-      "reason": "€2.76 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€2.80 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
       "sprecato": 0.0
@@ -14831,7 +14953,7 @@
    ],
    "riallocazione": {
     "budget_da_spostare": 0,
-    "cpl_vincente": 22.0,
+    "cpl_vincente": 20.88,
     "lead_prudente": 0,
     "lead_ottimistico": 0
    },
@@ -14839,17 +14961,17 @@
     {
      "id": "120252811091960431",
      "name": "… … - Lead CF",
-     "spend": 506.02,
-     "leads": 23.0,
-     "cpl": 22.0,
-     "impressions": 30431.0,
-     "clicks": 630.0,
-     "link_clicks": 300.0,
-     "cvr": 7.67,
-     "ctr": 2.070257,
-     "cpm": 16.628438,
-     "reach": 10304.0,
-     "frequency": 2.953319,
+     "spend": 522.11,
+     "leads": 25.0,
+     "cpl": 20.88,
+     "impressions": 33400.0,
+     "clicks": 686.0,
+     "link_clicks": 336.0,
+     "cvr": 7.44,
+     "ctr": 2.053892,
+     "cpm": 15.632036,
+     "reach": 11158.0,
+     "frequency": 2.993368,
      "attiva": true,
      "effective_status": "ACTIVE",
      "daily_budget": 15.0,
@@ -14859,32 +14981,32 @@
        "name": "Statica - 13_quando-pensione senza domande (11/12)",
        "campaign_id": "120252811091960431",
        "campaign_name": "… … - Lead CF",
-       "spend": 60.6,
-       "leads": 7.0,
-       "cpl": 8.66,
-       "impressions": 8752.0,
-       "clicks": 150.0,
-       "link_clicks": 89.0,
-       "cvr": 7.87,
-       "ctr": 1.713894,
-       "cpm": 6.924132,
-       "reach": 4281.0,
-       "frequency": 2.044382,
+       "spend": 76.69,
+       "leads": 9.0,
+       "cpl": 8.52,
+       "impressions": 11721.0,
+       "clicks": 206.0,
+       "link_clicks": 126.0,
+       "cvr": 7.14,
+       "ctr": 1.757529,
+       "cpm": 6.542957,
+       "reach": 5167.0,
+       "frequency": 2.268434,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 2.3,
-        "ultimo_lead": "2026-12-14",
-        "lead_finestra": 7.0
+        "spesa_dopo": 3.67,
+        "ultimo_lead": "2026-12-15",
+        "lead_finestra": 9.0
        },
        "status": "winner",
-       "reason": "CPL €8.66: sotto €10, ci si mette budget",
+       "reason": "CPL €8.52: sotto €10, ci si mette budget",
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 60.6,
-        "leads": 7.0,
-        "cpl": 8.66
+        "spend": 76.69,
+        "leads": 9.0,
+        "cpl": 8.52
        },
        "trend": 0.0
       },
@@ -14975,11 +15097,7 @@
        "reason": "3 lead a CPL €25.19: sotto i 6 lead si lascia girare fino a €35 di CPL",
        "sprecato": 0.0,
        "flags": [],
-       "recent": {
-        "spend": 2.29,
-        "leads": 0.0,
-        "cpl": null
-       },
+       "recent": null,
        "trend": null
       },
       {
@@ -15040,11 +15158,11 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 47.07,
-        "leads": 1.0,
-        "cpl": 47.07
+        "spend": 31.04,
+        "leads": 0.0,
+        "cpl": null
        },
-       "trend": 0.0
+       "trend": null
       },
       {
        "id": "120252949404590431",
@@ -15138,17 +15256,17 @@
       }
      ],
      "vivo": {
-      "spend": 60.6,
-      "leads": 7.0,
-      "clicks": 150.0,
-      "link_clicks": 89.0,
-      "impressions": 8752.0,
-      "cpl": 8.66,
-      "cvr": 7.87,
-      "ctr": 1.71,
-      "recent_cpl": 8.66,
-      "recent_spend": 60.6,
-      "recent_leads": 7.0
+      "spend": 76.69,
+      "leads": 9.0,
+      "clicks": 206.0,
+      "link_clicks": 126.0,
+      "impressions": 11721.0,
+      "cpl": 8.52,
+      "cvr": 7.14,
+      "ctr": 1.76,
+      "recent_cpl": 8.52,
+      "recent_spend": 76.69,
+      "recent_leads": 9.0
      },
      "n_ads": 9,
      "n_ads_attivi": 1,
@@ -15159,11 +15277,11 @@
       "frequenza 3.0: pubblico bruciato, cambia audience"
      ],
      "recent": {
-      "spend": 109.96,
-      "leads": 8.0,
-      "cpl": 13.74
+      "spend": 107.73,
+      "leads": 9.0,
+      "cpl": 11.97
      },
-     "trend": -8.26
+     "trend": -8.91
     }
    ],
    "hiring": {
@@ -15176,13 +15294,13 @@
     "righe": [],
     "altre_con_esiti": 0,
     "totale_creative": {
-     "lead": 23,
+     "lead": 25,
      "apt1": 3,
      "apt2": 0,
      "apt3": 0,
      "chiusi": 0,
      "k100": 0,
-     "spesa": 458.15999999999997
+     "spesa": 474.25
     },
     "senza_creativa": {
      "lead": 1,
@@ -15192,7 +15310,7 @@
      "apt3": 0,
      "chiusi": 0
     },
-    "letto": "2026-12-15T08:06:09"
+    "letto": "2026-12-16T08:04:44"
    },
    "nome_breve": "Gianluca C."
   },
@@ -15202,40 +15320,35 @@
    "dal": "2026-01-01",
    "solo_nostre_dal": null,
    "currency": "EUR",
-   "spend": 733.92,
+   "spend": 747.54,
    "leads": 27.0,
-   "cpl": 27.18,
+   "cpl": 27.69,
    "sprecato": 0.0,
    "quota_sprecata": 0.0,
-   "impressions": 43186.0,
-   "clicks": 1051.0,
-   "link_clicks": 425.0,
-   "cvr": 6.35,
+   "impressions": 44288.0,
+   "clicks": 1092.0,
+   "link_clicks": 438.0,
+   "cvr": 6.16,
    "n_campagne": 1,
    "n_kill": 0,
    "n_kill_ancora_accese": 0,
    "brucia_oggi": 0,
    "vivo": {
-    "spend": 146.33,
+    "spend": 159.95,
     "leads": 10.0,
-    "cpl": 14.63,
-    "cvr": 9.09,
-    "link_clicks": 110.0,
-    "recent_cpl": 23.13,
+    "cpl": 15.99,
+    "cvr": 8.13,
+    "link_clicks": 123.0,
+    "recent_cpl": 26.84,
     "n_creative": 1
    },
    "dopo_ultimo_lead": {
-    "spesa_dopo": 16.58,
+    "spesa_dopo": 30.2,
     "ultimo_lead": "2026-12-13",
     "lead_finestra": 27.0
    },
    "andamento": {
     "serie": [
-     {
-      "g": "2026-11-16",
-      "s": 12.3,
-      "l": 0
-     },
      {
       "g": "2026-11-17",
       "s": 15.54,
@@ -15373,30 +15486,35 @@
      },
      {
       "g": "2026-12-14",
-      "s": 11.55,
+      "s": 11.66,
       "l": 0
      },
      {
       "g": "2026-12-15",
-      "s": 5.03,
+      "s": 16.29,
+      "l": 0
+     },
+     {
+      "g": "2026-12-16",
+      "s": 2.25,
       "l": 0
      }
     ],
     "ultimi7": {
-     "spesa": 99.39,
-     "lead": 4,
-     "cpl": 24.85
+     "spesa": 99.66,
+     "lead": 3,
+     "cpl": 33.22
     },
     "prima7": {
-     "spesa": 94.4,
-     "lead": 7,
-     "cpl": 13.49
+     "spesa": 98.05,
+     "lead": 8,
+     "cpl": 12.26
     },
     "ultimo_lead": "2026-12-13",
-    "giorni_da_ultimo_lead": 2
+    "giorni_da_ultimo_lead": 3
    },
    "posizionamenti": {
-    "dal": "2023-12-11",
+    "dal": "2023-12-12",
     "periodo": "durata massima",
     "voci": [
      {
@@ -15404,19 +15522,19 @@
       "posto": "FB feed",
       "piatt": "facebook",
       "pos": "feed",
-      "spend_tot": 419.67,
+      "spend_tot": 428.38,
       "leads_tot": 17.0,
       "ritest_dal": null,
       "adset_id": "120253613417640781",
       "adset": "AI Elite Gruppo Inserzioni",
       "campagna": "AI Elite Campagna Attiva",
-      "spend": 419.67,
+      "spend": 428.38,
       "leads": 17.0,
-      "cpl": 24.69,
-      "cvr": 6.88,
-      "spend_7g": 60.27,
+      "cpl": 25.2,
+      "cvr": 6.64,
+      "spend_7g": 60.39,
       "status": "ok",
-      "reason": "17 lead a CPL €24.69: dentro il limite posizionamenti di €45",
+      "reason": "17 lead a CPL €25.20: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -15426,19 +15544,19 @@
       "posto": "FB Reels",
       "piatt": "facebook",
       "pos": "facebook_reels",
-      "spend_tot": 95.68,
+      "spend_tot": 99.44,
       "leads_tot": 7.0,
       "ritest_dal": null,
       "adset_id": "120253613417640781",
       "adset": "AI Elite Gruppo Inserzioni",
       "campagna": "AI Elite Campagna Attiva",
-      "spend": 95.68,
+      "spend": 99.44,
       "leads": 7.0,
-      "cpl": 13.67,
-      "cvr": 15.56,
-      "spend_7g": 18.17,
+      "cpl": 14.21,
+      "cvr": 14.89,
+      "spend_7g": 20.62,
       "status": "ok",
-      "reason": "7 lead a CPL €13.67: dentro il limite posizionamenti di €45",
+      "reason": "7 lead a CPL €14.21: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -15448,22 +15566,22 @@
       "posto": "FB Storie",
       "piatt": "facebook",
       "pos": "facebook_stories",
-      "spend_tot": 62.83,
+      "spend_tot": 62.82,
       "leads_tot": 1.0,
       "ritest_dal": null,
       "adset_id": "120253613417640781",
       "adset": "AI Elite Gruppo Inserzioni",
       "campagna": "AI Elite Campagna Attiva",
-      "spend": 62.83,
+      "spend": 62.82,
       "leads": 1.0,
-      "cpl": 62.83,
+      "cpl": 62.82,
       "cvr": 2.08,
-      "spend_7g": 9.69,
+      "spend_7g": 9.45,
       "status": "kill",
-      "reason": "1 lead a CPL €62.83: oltre il limite posizionamenti di €45",
+      "reason": "1 lead a CPL €62.82: oltre il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
-      "sprecato": 12.83
+      "sprecato": 12.82
      },
      {
       "nome": "AI Elite Gruppo Inserzioni · IG feed",
@@ -15502,7 +15620,7 @@
       "leads": 1.0,
       "cpl": 51.15,
       "cvr": 2.56,
-      "spend_7g": 5.29,
+      "spend_7g": 3.95,
       "status": "kill",
       "reason": "1 lead a CPL €51.15: oltre il limite posizionamenti di €45",
       "escluso": true,
@@ -15514,19 +15632,19 @@
       "posto": "IG Reels",
       "piatt": "instagram",
       "pos": "instagram_reels",
-      "spend_tot": 42.47,
+      "spend_tot": 43.58,
       "leads_tot": 1.0,
       "ritest_dal": "2026-12-14",
       "adset_id": "120253613417640781",
       "adset": "AI Elite Gruppo Inserzioni",
       "campagna": "AI Elite Campagna Attiva",
-      "spend": 42.47,
+      "spend": 43.58,
       "leads": 1.0,
-      "cpl": 42.47,
-      "cvr": 4.17,
-      "spend_7g": 1.03,
+      "cpl": 43.58,
+      "cvr": 3.85,
+      "spend_7g": 2.14,
       "status": "ok",
-      "reason": "1 lead a CPL €42.47: dentro il limite posizionamenti di €45",
+      "reason": "1 lead a CPL €43.58: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -15536,19 +15654,19 @@
       "posto": "FB profilo",
       "piatt": "facebook",
       "pos": "facebook_profile_feed",
-      "spend_tot": 2.83,
+      "spend_tot": 2.88,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120253613417640781",
       "adset": "AI Elite Gruppo Inserzioni",
       "campagna": "AI Elite Campagna Attiva",
-      "spend": 2.83,
+      "spend": 2.88,
       "leads": 0.0,
       "cpl": null,
       "cvr": null,
-      "spend_7g": 0.19,
+      "spend_7g": 0.24,
       "status": "watch",
-      "reason": "€2.83 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€2.88 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
       "sprecato": 0.0
@@ -15585,17 +15703,17 @@
     {
      "id": "120253613417630781",
      "name": "AI Elite Campagna Attiva",
-     "spend": 733.92,
+     "spend": 747.54,
      "leads": 27.0,
-     "cpl": 27.18,
-     "impressions": 43186.0,
-     "clicks": 1051.0,
-     "link_clicks": 425.0,
-     "cvr": 6.35,
-     "ctr": 2.433659,
-     "cpm": 16.994396,
-     "reach": 11727.0,
-     "frequency": 3.682613,
+     "cpl": 27.69,
+     "impressions": 44288.0,
+     "clicks": 1092.0,
+     "link_clicks": 438.0,
+     "cvr": 6.16,
+     "ctr": 2.465679,
+     "cpm": 16.879064,
+     "reach": 11951.0,
+     "frequency": 3.705799,
      "attiva": true,
      "effective_status": "ACTIVE",
      "daily_budget": 15.0,
@@ -15605,34 +15723,34 @@
        "name": "Statica - 09_100k-alle-poste",
        "campaign_id": "120253613417630781",
        "campaign_name": "AI Elite Campagna Attiva",
-       "spend": 146.33,
+       "spend": 159.95,
        "leads": 10.0,
-       "cpl": 14.63,
-       "impressions": 8410.0,
-       "clicks": 293.0,
-       "link_clicks": 110.0,
-       "cvr": 9.09,
-       "ctr": 3.483948,
-       "cpm": 17.399524,
-       "reach": 3569.0,
-       "frequency": 2.356402,
+       "cpl": 15.99,
+       "impressions": 9512.0,
+       "clicks": 334.0,
+       "link_clicks": 123.0,
+       "cvr": 8.13,
+       "ctr": 3.511354,
+       "cpm": 16.815601,
+       "reach": 3865.0,
+       "frequency": 2.461061,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 16.58,
+        "spesa_dopo": 30.2,
         "ultimo_lead": "2026-12-13",
         "lead_finestra": 10.0
        },
        "status": "ok",
-       "reason": "CPL €14.63: dentro i parametri",
+       "reason": "CPL €15.99: dentro i parametri",
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 69.39,
+        "spend": 80.51,
         "leads": 3.0,
-        "cpl": 23.13
+        "cpl": 26.84
        },
-       "trend": 8.5
+       "trend": 10.85
       },
       {
        "id": "120253613417650781",
@@ -15782,11 +15900,11 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 41.47,
+        "spend": 32.5,
         "leads": 1.0,
-        "cpl": 41.47
+        "cpl": 32.5
        },
-       "trend": 0.0
+       "trend": -8.97
       },
       {
        "id": "120253911723870781",
@@ -16060,16 +16178,16 @@
       }
      ],
      "vivo": {
-      "spend": 146.33,
+      "spend": 159.95,
       "leads": 10.0,
-      "clicks": 293.0,
-      "link_clicks": 110.0,
-      "impressions": 8410.0,
-      "cpl": 14.63,
-      "cvr": 9.09,
-      "ctr": 3.48,
-      "recent_cpl": 23.13,
-      "recent_spend": 69.39,
+      "clicks": 334.0,
+      "link_clicks": 123.0,
+      "impressions": 9512.0,
+      "cpl": 15.99,
+      "cvr": 8.13,
+      "ctr": 3.51,
+      "recent_cpl": 26.84,
+      "recent_spend": 80.51,
       "recent_leads": 3.0
      },
      "n_ads": 15,
@@ -16081,11 +16199,11 @@
       "frequenza 3.7: pubblico bruciato, cambia audience"
      ],
      "recent": {
-      "spend": 110.86,
+      "spend": 113.01,
       "leads": 4.0,
-      "cpl": 27.71
+      "cpl": 28.25
      },
-     "trend": 0.53
+     "trend": 0.56
     }
    ],
    "hiring": {
@@ -16106,13 +16224,13 @@
       "apt3": 0,
       "chiusi": 0,
       "k100": 0,
-      "spesa": 146.33,
+      "spesa": 159.95,
       "fonti_clienti": [],
       "apt_piattaforme": {
        "fb": 1
       },
       "attiva": true,
-      "costo_apt": 146.33,
+      "costo_apt": 159.95,
       "costo_cliente": null,
       "diffusione": {
        "lead": 10,
@@ -16200,7 +16318,7 @@
      "apt3": 0,
      "chiusi": 0,
      "k100": 0,
-     "spesa": 653.73
+     "spesa": 667.3499999999999
     },
     "senza_creativa": {
      "lead": 0,
@@ -16210,7 +16328,7 @@
      "apt3": 0,
      "chiusi": 0
     },
-    "letto": "2026-12-15T08:06:09"
+    "letto": "2026-12-16T08:04:44"
    },
    "nome_breve": "Elisa M."
   },
@@ -16220,40 +16338,35 @@
    "dal": "2026-01-01",
    "solo_nostre_dal": null,
    "currency": "EUR",
-   "spend": 311.36,
+   "spend": 328.25,
    "leads": 8.0,
-   "cpl": 38.92,
+   "cpl": 41.03,
    "sprecato": 0.0,
    "quota_sprecata": 0.0,
-   "impressions": 22413.0,
-   "clicks": 352.0,
-   "link_clicks": 270.0,
-   "cvr": 2.96,
+   "impressions": 23812.0,
+   "clicks": 369.0,
+   "link_clicks": 285.0,
+   "cvr": 2.81,
    "n_campagne": 1,
    "n_kill": 0,
    "n_kill_ancora_accese": 0,
    "brucia_oggi": 0,
    "vivo": {
-    "spend": 122.07,
+    "spend": 138.94,
     "leads": 6.0,
-    "cpl": 20.34,
-    "cvr": 5.77,
-    "link_clicks": 104.0,
-    "recent_cpl": 28.24,
+    "cpl": 23.16,
+    "cvr": 5.04,
+    "link_clicks": 119.0,
+    "recent_cpl": 32.53,
     "n_creative": 1
    },
    "dopo_ultimo_lead": {
-    "spesa_dopo": 0,
+    "spesa_dopo": 1.61,
     "ultimo_lead": "2026-12-15",
     "lead_finestra": 8.0
    },
    "andamento": {
     "serie": [
-     {
-      "g": "2026-11-16",
-      "s": 0.0,
-      "l": 0
-     },
      {
       "g": "2026-11-17",
       "s": 0.0,
@@ -16386,35 +16499,40 @@
      },
      {
       "g": "2026-12-13",
-      "s": 18.37,
+      "s": 18.55,
       "l": 0
      },
      {
       "g": "2026-12-14",
-      "s": 11.53,
+      "s": 11.65,
       "l": 0
      },
      {
       "g": "2026-12-15",
-      "s": 3.21,
+      "s": 18.19,
       "l": 1
+     },
+     {
+      "g": "2026-12-16",
+      "s": 1.61,
+      "l": 0
      }
     ],
     "ultimi7": {
-     "spesa": 82.01,
+     "spesa": 83.71,
      "lead": 3,
-     "cpl": 27.34
+     "cpl": 27.9
     },
     "prima7": {
-     "spesa": 103.12,
+     "spesa": 101.38,
      "lead": 4,
-     "cpl": 25.78
+     "cpl": 25.34
     },
     "ultimo_lead": "2026-12-15",
-    "giorni_da_ultimo_lead": 0
+    "giorni_da_ultimo_lead": 1
    },
    "posizionamenti": {
-    "dal": "2023-12-11",
+    "dal": "2023-12-12",
     "periodo": "durata massima",
     "voci": [
      {
@@ -16422,19 +16540,19 @@
       "posto": "FB Reels",
       "piatt": "facebook",
       "pos": "facebook_reels",
-      "spend_tot": 75.45,
+      "spend_tot": 85.0,
       "leads_tot": 4.0,
       "ritest_dal": null,
       "adset_id": "120254093657740414",
       "adset": "… … - Brindisi 14km, San Vito dei Normanni 16km, Ostuni 15km, Torre Canne 9km",
       "campagna": "… … - Lead CF",
-      "spend": 75.45,
+      "spend": 85.0,
       "leads": 4.0,
-      "cpl": 18.86,
-      "cvr": 8.33,
-      "spend_7g": 29.78,
+      "cpl": 21.25,
+      "cvr": 7.02,
+      "spend_7g": 39.34,
       "status": "ok",
-      "reason": "4 lead a CPL €18.86: dentro il limite posizionamenti di €45",
+      "reason": "4 lead a CPL €21.25: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -16444,19 +16562,19 @@
       "posto": "IG feed",
       "piatt": "instagram",
       "pos": "feed",
-      "spend_tot": 64.55,
+      "spend_tot": 68.03,
       "leads_tot": 2.0,
       "ritest_dal": null,
       "adset_id": "120254093657740414",
       "adset": "… … - Brindisi 14km, San Vito dei Normanni 16km, Ostuni 15km, Torre Canne 9km",
       "campagna": "… … - Lead CF",
-      "spend": 64.55,
+      "spend": 68.03,
       "leads": 2.0,
-      "cpl": 32.27,
-      "cvr": 5.56,
-      "spend_7g": 36.22,
+      "cpl": 34.02,
+      "cvr": 5.0,
+      "spend_7g": 32.34,
       "status": "ok",
-      "reason": "2 lead a CPL €32.27: dentro il limite posizionamenti di €45",
+      "reason": "2 lead a CPL €34.02: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -16466,19 +16584,19 @@
       "posto": "FB Storie",
       "piatt": "facebook",
       "pos": "facebook_stories",
-      "spend_tot": 49.27,
+      "spend_tot": 49.26,
       "leads_tot": 1.0,
       "ritest_dal": null,
       "adset_id": "120254093657740414",
       "adset": "… … - Brindisi 14km, San Vito dei Normanni 16km, Ostuni 15km, Torre Canne 9km",
       "campagna": "… … - Lead CF",
-      "spend": 49.27,
+      "spend": 49.26,
       "leads": 1.0,
-      "cpl": 49.27,
+      "cpl": 49.26,
       "cvr": 1.22,
-      "spend_7g": 4.23,
+      "spend_7g": 0.42,
       "status": "kill",
-      "reason": "1 lead a CPL €49.27: oltre il limite posizionamenti di €45",
+      "reason": "1 lead a CPL €49.26: oltre il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
       "sprecato": 0.0
@@ -16488,63 +16606,63 @@
       "posto": "FB feed",
       "piatt": "facebook",
       "pos": "feed",
-      "spend_tot": 47.03,
+      "spend_tot": 47.02,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120254093657740414",
       "adset": "… … - Brindisi 14km, San Vito dei Normanni 16km, Ostuni 15km, Torre Canne 9km",
       "campagna": "… … - Lead CF",
-      "spend": 47.03,
+      "spend": 47.02,
       "leads": 0.0,
       "cpl": null,
       "cvr": 0.0,
       "spend_7g": 0.0,
       "status": "kill",
-      "reason": "€47.03 spesi e 0 lead: oltre il limite posizionamenti di €45",
+      "reason": "€47.02 spesi e 0 lead: oltre il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
-      "sprecato": 17.03
+      "sprecato": 17.02
      },
      {
       "nome": "… … - Brindisi 14km, San Vito dei Normanni 16km, Ostuni 15km, Torre Canne 9km · IG Reels",
       "posto": "IG Reels",
       "piatt": "instagram",
       "pos": "instagram_reels",
-      "spend_tot": 42.19,
+      "spend_tot": 44.47,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120254093657740414",
       "adset": "… … - Brindisi 14km, San Vito dei Normanni 16km, Ostuni 15km, Torre Canne 9km",
       "campagna": "… … - Lead CF",
-      "spend": 42.19,
+      "spend": 44.47,
       "leads": 0.0,
       "cpl": null,
       "cvr": 0.0,
-      "spend_7g": 17.31,
+      "spend_7g": 15.7,
       "status": "watch",
-      "reason": "€42.19 spesi e 0 lead: dentro il limite posizionamenti di €45",
-      "escluso": false,
+      "reason": "€44.47 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "escluso": true,
       "da_staccare": false,
-      "sprecato": 12.19
+      "sprecato": 14.47
      },
      {
       "nome": "… … - Brindisi 14km, San Vito dei Normanni 16km, Ostuni 15km, Torre Canne 9km · IG Storie",
       "posto": "IG Storie",
       "piatt": "instagram",
       "pos": "instagram_stories",
-      "spend_tot": 21.41,
+      "spend_tot": 23.01,
       "leads_tot": 1.0,
       "ritest_dal": null,
       "adset_id": "120254093657740414",
       "adset": "… … - Brindisi 14km, San Vito dei Normanni 16km, Ostuni 15km, Torre Canne 9km",
       "campagna": "… … - Lead CF",
-      "spend": 21.41,
+      "spend": 23.01,
       "leads": 1.0,
-      "cpl": 21.41,
-      "cvr": 5.26,
-      "spend_7g": 11.71,
+      "cpl": 23.01,
+      "cvr": 5.0,
+      "spend_7g": 11.1,
       "status": "ok",
-      "reason": "1 lead a CPL €21.41: dentro il limite posizionamenti di €45",
+      "reason": "1 lead a CPL €23.01: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -16654,7 +16772,6 @@
      "automatici": false,
      "audience_network": false,
      "reels": [
-      "reels",
       "profile_reels",
       "facebook_reels",
       "facebook_reels_overlay"
@@ -16671,17 +16788,17 @@
     {
      "id": "120254093657340414",
      "name": "… … - Lead CF",
-     "spend": 311.36,
+     "spend": 328.25,
      "leads": 8.0,
-     "cpl": 38.92,
-     "impressions": 22413.0,
-     "clicks": 352.0,
-     "link_clicks": 270.0,
-     "cvr": 2.96,
-     "ctr": 1.570517,
-     "cpm": 13.891938,
-     "reach": 9207.0,
-     "frequency": 2.434343,
+     "cpl": 41.03,
+     "impressions": 23812.0,
+     "clicks": 369.0,
+     "link_clicks": 285.0,
+     "cvr": 2.81,
+     "ctr": 1.549639,
+     "cpm": 13.785066,
+     "reach": 9631.0,
+     "frequency": 2.472433,
      "attiva": true,
      "effective_status": "ACTIVE",
      "daily_budget": 15.0,
@@ -16691,34 +16808,34 @@
        "name": "Statica - dispongo-100k-yacht",
        "campaign_id": "120254093657340414",
        "campaign_name": "… … - Lead CF",
-       "spend": 122.07,
+       "spend": 138.94,
        "leads": 6.0,
-       "cpl": 20.34,
-       "impressions": 8719.0,
-       "clicks": 128.0,
-       "link_clicks": 104.0,
-       "cvr": 5.77,
-       "ctr": 1.468058,
-       "cpm": 14.000459,
-       "reach": 4206.0,
-       "frequency": 2.072991,
+       "cpl": 23.16,
+       "impressions": 10113.0,
+       "clicks": 145.0,
+       "link_clicks": 119.0,
+       "cvr": 5.04,
+       "ctr": 1.433798,
+       "cpm": 13.738752,
+       "reach": 4741.0,
+       "frequency": 2.133094,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 0,
+        "spesa_dopo": 1.61,
         "ultimo_lead": "2026-12-15",
         "lead_finestra": 6.0
        },
        "status": "ok",
-       "reason": "CPL €20.34: dentro i parametri",
+       "reason": "CPL €23.16: dentro i parametri",
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 84.72,
+        "spend": 97.58,
         "leads": 3.0,
-        "cpl": 28.24
+        "cpl": 32.53
        },
-       "trend": 7.9
+       "trend": 9.37
       },
       {
        "id": "120254105906550414",
@@ -16902,7 +17019,7 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 14.55,
+        "spend": 1.32,
         "leads": 0.0,
         "cpl": null
        },
@@ -16970,16 +17087,16 @@
       }
      ],
      "vivo": {
-      "spend": 122.07,
+      "spend": 138.94,
       "leads": 6.0,
-      "clicks": 128.0,
-      "link_clicks": 104.0,
-      "impressions": 8719.0,
-      "cpl": 20.34,
-      "cvr": 5.77,
-      "ctr": 1.47,
-      "recent_cpl": 28.24,
-      "recent_spend": 84.72,
+      "clicks": 145.0,
+      "link_clicks": 119.0,
+      "impressions": 10113.0,
+      "cpl": 23.16,
+      "cvr": 5.04,
+      "ctr": 1.43,
+      "recent_cpl": 32.53,
+      "recent_spend": 97.58,
       "recent_leads": 3.0
      },
      "n_ads": 9,
@@ -16988,14 +17105,14 @@
      "status": "ok",
      "reason": "inserzioni accese dentro i parametri",
      "flags": [
-      "solo 3.0% dei click al link diventa lead: modulo o landing da rivedere"
+      "solo 2.8% dei click al link diventa lead: modulo o landing da rivedere"
      ],
      "recent": {
-      "spend": 99.25,
+      "spend": 98.9,
       "leads": 3.0,
-      "cpl": 33.08
+      "cpl": 32.97
      },
-     "trend": -5.84
+     "trend": -8.06
     }
    ],
    "hiring": {
@@ -17014,7 +17131,7 @@
      "apt3": 0,
      "chiusi": 0,
      "k100": 0,
-     "spesa": 182.25
+     "spesa": 199.12
     },
     "senza_creativa": {
      "lead": 0,
@@ -17024,7 +17141,7 @@
      "apt3": 0,
      "chiusi": 0
     },
-    "letto": "2026-12-15T08:06:09"
+    "letto": "2026-12-16T08:04:44"
    },
    "nome_breve": "Riccardo P."
   },
@@ -17034,40 +17151,35 @@
    "dal": "2026-01-01",
    "solo_nostre_dal": null,
    "currency": "EUR",
-   "spend": 321.64,
+   "spend": 336.96,
    "leads": 16.0,
-   "cpl": 20.1,
+   "cpl": 21.06,
    "sprecato": 0.0,
    "quota_sprecata": 0.0,
-   "impressions": 23737.0,
-   "clicks": 464.0,
-   "link_clicks": 213.0,
-   "cvr": 7.51,
+   "impressions": 26135.0,
+   "clicks": 494.0,
+   "link_clicks": 228.0,
+   "cvr": 7.02,
    "n_campagne": 1,
    "n_kill": 0,
    "n_kill_ancora_accese": 0,
    "brucia_oggi": 0,
    "vivo": {
-    "spend": 96.24,
+    "spend": 111.56,
     "leads": 9.0,
-    "cpl": 10.69,
-    "cvr": 7.5,
-    "link_clicks": 120.0,
-    "recent_cpl": 10.69,
+    "cpl": 12.4,
+    "cvr": 6.67,
+    "link_clicks": 135.0,
+    "recent_cpl": 16.41,
     "n_creative": 1
    },
    "dopo_ultimo_lead": {
-    "spesa_dopo": 2.62,
+    "spesa_dopo": 17.84,
     "ultimo_lead": "2026-12-14",
     "lead_finestra": 16.0
    },
    "andamento": {
     "serie": [
-     {
-      "g": "2026-11-16",
-      "s": 0.0,
-      "l": 0
-     },
      {
       "g": "2026-11-17",
       "s": 0.0,
@@ -17205,30 +17317,35 @@
      },
      {
       "g": "2026-12-14",
-      "s": 14.11,
+      "s": 14.21,
       "l": 2
      },
      {
       "g": "2026-12-15",
-      "s": 2.62,
+      "s": 15.32,
+      "l": 0
+     },
+     {
+      "g": "2026-12-16",
+      "s": 2.52,
       "l": 0
      }
     ],
     "ultimi7": {
-     "spesa": 83.11,
-     "lead": 6,
-     "cpl": 13.85
+     "spesa": 85.2,
+     "lead": 5,
+     "cpl": 17.04
     },
     "prima7": {
-     "spesa": 100.02,
-     "lead": 6,
-     "cpl": 16.67
+     "spesa": 102.28,
+     "lead": 7,
+     "cpl": 14.61
     },
     "ultimo_lead": "2026-12-14",
-    "giorni_da_ultimo_lead": 1
+    "giorni_da_ultimo_lead": 2
    },
    "posizionamenti": {
-    "dal": "2023-12-11",
+    "dal": "2023-12-12",
     "periodo": "durata massima",
     "voci": [
      {
@@ -17236,19 +17353,19 @@
       "posto": "FB feed",
       "piatt": "facebook",
       "pos": "feed",
-      "spend_tot": 218.53,
+      "spend_tot": 227.72,
       "leads_tot": 11.0,
       "ritest_dal": null,
       "adset_id": "120254111847650486",
       "adset": "… … - Vicenza 25km",
       "campagna": "… … - Lead CF",
-      "spend": 218.53,
+      "spend": 227.72,
       "leads": 11.0,
-      "cpl": 19.87,
-      "cvr": 7.28,
-      "spend_7g": 60.0,
+      "cpl": 20.7,
+      "cvr": 6.83,
+      "spend_7g": 56.55,
       "status": "ok",
-      "reason": "11 lead a CPL €19.87: dentro il limite posizionamenti di €45",
+      "reason": "11 lead a CPL €20.70: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -17258,19 +17375,19 @@
       "posto": "FB Reels",
       "piatt": "facebook",
       "pos": "facebook_reels",
-      "spend_tot": 49.75,
+      "spend_tot": 51.22,
       "leads_tot": 2.0,
       "ritest_dal": null,
       "adset_id": "120254111847650486",
       "adset": "… … - Vicenza 25km",
       "campagna": "… … - Lead CF",
-      "spend": 49.75,
+      "spend": 51.22,
       "leads": 2.0,
-      "cpl": 24.88,
-      "cvr": 14.29,
-      "spend_7g": 10.63,
+      "cpl": 25.61,
+      "cvr": 12.5,
+      "spend_7g": 9.74,
       "status": "ok",
-      "reason": "2 lead a CPL €24.88: dentro il limite posizionamenti di €45",
+      "reason": "2 lead a CPL €25.61: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -17280,19 +17397,19 @@
       "posto": "FB Storie",
       "piatt": "facebook",
       "pos": "facebook_stories",
-      "spend_tot": 24.86,
+      "spend_tot": 25.07,
       "leads_tot": 1.0,
       "ritest_dal": null,
       "adset_id": "120254111847650486",
       "adset": "… … - Vicenza 25km",
       "campagna": "… … - Lead CF",
-      "spend": 24.86,
+      "spend": 25.07,
       "leads": 1.0,
-      "cpl": 24.86,
+      "cpl": 25.07,
       "cvr": 5.26,
-      "spend_7g": 2.85,
+      "spend_7g": 2.41,
       "status": "ok",
-      "reason": "1 lead a CPL €24.86: dentro il limite posizionamenti di €45",
+      "reason": "1 lead a CPL €25.07: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -17302,19 +17419,19 @@
       "posto": "IG feed",
       "piatt": "instagram",
       "pos": "feed",
-      "spend_tot": 20.6,
+      "spend_tot": 24.62,
       "leads_tot": 2.0,
       "ritest_dal": null,
       "adset_id": "120254111847650486",
       "adset": "… … - Vicenza 25km",
       "campagna": "… … - Lead CF",
-      "spend": 20.6,
+      "spend": 24.62,
       "leads": 2.0,
-      "cpl": 10.3,
-      "cvr": 9.52,
-      "spend_7g": 20.66,
+      "cpl": 12.31,
+      "cvr": 8.7,
+      "spend_7g": 24.68,
       "status": "ok",
-      "reason": "2 lead a CPL €10.30: dentro il limite posizionamenti di €45",
+      "reason": "2 lead a CPL €12.31: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -17324,19 +17441,19 @@
       "posto": "IG Reels",
       "piatt": "instagram",
       "pos": "instagram_reels",
-      "spend_tot": 2.78,
+      "spend_tot": 3.11,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120254111847650486",
       "adset": "… … - Vicenza 25km",
       "campagna": "… … - Lead CF",
-      "spend": 2.78,
+      "spend": 3.11,
       "leads": 0.0,
       "cpl": null,
       "cvr": 0.0,
-      "spend_7g": 2.79,
+      "spend_7g": 3.12,
       "status": "watch",
-      "reason": "€2.78 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€3.11 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -17346,19 +17463,19 @@
       "posto": "FB profilo",
       "piatt": "facebook",
       "pos": "facebook_profile_feed",
-      "spend_tot": 2.08,
+      "spend_tot": 2.1,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120254111847650486",
       "adset": "… … - Vicenza 25km",
       "campagna": "… … - Lead CF",
-      "spend": 2.08,
+      "spend": 2.1,
       "leads": 0.0,
       "cpl": null,
       "cvr": null,
-      "spend_7g": 0.21,
+      "spend_7g": 0.19,
       "status": "watch",
-      "reason": "€2.08 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€2.10 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -17368,19 +17485,19 @@
       "posto": "IG Storie",
       "piatt": "instagram",
       "pos": "instagram_stories",
-      "spend_tot": 1.01,
+      "spend_tot": 1.08,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120254111847650486",
       "adset": "… … - Vicenza 25km",
       "campagna": "… … - Lead CF",
-      "spend": 1.01,
+      "spend": 1.08,
       "leads": 0.0,
       "cpl": null,
       "cvr": 0.0,
-      "spend_7g": 1.01,
+      "spend_7g": 1.08,
       "status": "watch",
-      "reason": "€1.01 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€1.08 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -17390,19 +17507,19 @@
       "posto": "FB facebook notification",
       "piatt": "facebook",
       "pos": "facebook_notification",
-      "spend_tot": 0.63,
+      "spend_tot": 0.64,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120254111847650486",
       "adset": "… … - Vicenza 25km",
       "campagna": "… … - Lead CF",
-      "spend": 0.63,
+      "spend": 0.64,
       "leads": 0.0,
       "cpl": null,
       "cvr": 0.0,
-      "spend_7g": 0.63,
+      "spend_7g": 0.52,
       "status": "watch",
-      "reason": "€0.63 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€0.64 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -17422,7 +17539,7 @@
       "leads": 0.0,
       "cpl": null,
       "cvr": null,
-      "spend_7g": 0.05,
+      "spend_7g": 0.03,
       "status": "watch",
       "reason": "€0.63 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": false,
@@ -17478,19 +17595,19 @@
       "posto": "FB Marketplace",
       "piatt": "facebook",
       "pos": "marketplace",
-      "spend_tot": 0.11,
+      "spend_tot": 0.12,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120254111847650486",
       "adset": "… … - Vicenza 25km",
       "campagna": "… … - Lead CF",
-      "spend": 0.11,
+      "spend": 0.12,
       "leads": 0.0,
       "cpl": null,
       "cvr": null,
-      "spend_7g": 0.11,
+      "spend_7g": 0.09,
       "status": "watch",
-      "reason": "€0.11 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€0.12 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -17548,17 +17665,17 @@
     {
      "id": "120254111618740486",
      "name": "… … - Lead CF",
-     "spend": 321.64,
+     "spend": 336.96,
      "leads": 16.0,
-     "cpl": 20.1,
-     "impressions": 23737.0,
-     "clicks": 464.0,
-     "link_clicks": 213.0,
-     "cvr": 7.51,
-     "ctr": 1.954754,
-     "cpm": 13.550154,
-     "reach": 9821.0,
-     "frequency": 2.416964,
+     "cpl": 21.06,
+     "impressions": 26135.0,
+     "clicks": 494.0,
+     "link_clicks": 228.0,
+     "cvr": 7.02,
+     "ctr": 1.890186,
+     "cpm": 12.893055,
+     "reach": 10801.0,
+     "frequency": 2.419683,
      "attiva": true,
      "effective_status": "ACTIVE",
      "daily_budget": 15.0,
@@ -17568,34 +17685,34 @@
        "name": "Statica - 13_quando-pensione",
        "campaign_id": "120254111618740486",
        "campaign_name": "… … - Lead CF",
-       "spend": 96.24,
+       "spend": 111.56,
        "leads": 9.0,
-       "cpl": 10.69,
-       "impressions": 12631.0,
-       "clicks": 222.0,
-       "link_clicks": 120.0,
-       "cvr": 7.5,
-       "ctr": 1.757581,
-       "cpm": 7.619349,
-       "reach": 6745.0,
-       "frequency": 1.872646,
+       "cpl": 12.4,
+       "impressions": 15029.0,
+       "clicks": 252.0,
+       "link_clicks": 135.0,
+       "cvr": 6.67,
+       "ctr": 1.676758,
+       "cpm": 7.422982,
+       "reach": 7715.0,
+       "frequency": 1.948023,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 2.62,
+        "spesa_dopo": 17.84,
         "ultimo_lead": "2026-12-14",
         "lead_finestra": 9.0
        },
        "status": "ok",
-       "reason": "CPL €10.69: dentro i parametri",
+       "reason": "CPL €12.40: dentro i parametri",
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 96.24,
-        "leads": 9.0,
-        "cpl": 10.69
+        "spend": 98.43,
+        "leads": 6.0,
+        "cpl": 16.41
        },
-       "trend": 0.0
+       "trend": 4.01
       },
       {
        "id": "120254177608600486",
@@ -17684,11 +17801,7 @@
        "reason": "2 lead a CPL €21.59: sotto i 6 lead si lascia girare fino a €35 di CPL",
        "sprecato": 0.0,
        "flags": [],
-       "recent": {
-        "spend": 2.72,
-        "leads": 0.0,
-        "cpl": null
-       },
+       "recent": null,
        "trend": null
       },
       {
@@ -17757,17 +17870,17 @@
       }
      ],
      "vivo": {
-      "spend": 96.24,
+      "spend": 111.56,
       "leads": 9.0,
-      "clicks": 222.0,
-      "link_clicks": 120.0,
-      "impressions": 12631.0,
-      "cpl": 10.69,
-      "cvr": 7.5,
-      "ctr": 1.76,
-      "recent_cpl": 10.69,
-      "recent_spend": 96.24,
-      "recent_leads": 9.0
+      "clicks": 252.0,
+      "link_clicks": 135.0,
+      "impressions": 15029.0,
+      "cpl": 12.4,
+      "cvr": 6.67,
+      "ctr": 1.68,
+      "recent_cpl": 16.41,
+      "recent_spend": 98.43,
+      "recent_leads": 6.0
      },
      "n_ads": 6,
      "n_ads_attivi": 1,
@@ -17776,11 +17889,11 @@
      "reason": "inserzioni accese dentro i parametri",
      "flags": [],
      "recent": {
-      "spend": 98.96,
-      "leads": 9.0,
-      "cpl": 11.0
+      "spend": 98.43,
+      "leads": 6.0,
+      "cpl": 16.41
      },
-     "trend": -9.1
+     "trend": -4.65
     }
    ],
    "hiring": {
@@ -17799,7 +17912,7 @@
      "apt3": 0,
      "chiusi": 0,
      "k100": 0,
-     "spesa": 321.63
+     "spesa": 336.95
     },
     "senza_creativa": {
      "lead": 1,
@@ -17809,7 +17922,7 @@
      "apt3": 0,
      "chiusi": 0
     },
-    "letto": "2026-12-15T08:06:09"
+    "letto": "2026-12-16T08:04:44"
    },
    "nome_breve": "Giulio D."
   },
@@ -17819,40 +17932,35 @@
    "dal": "2026-01-01",
    "solo_nostre_dal": null,
    "currency": "EUR",
-   "spend": 58.23,
+   "spend": 72.51,
    "leads": 2.0,
-   "cpl": 29.11,
+   "cpl": 36.26,
    "sprecato": 0.0,
    "quota_sprecata": 0.0,
-   "impressions": 2234.0,
-   "clicks": 57.0,
-   "link_clicks": 30.0,
-   "cvr": 6.67,
+   "impressions": 2760.0,
+   "clicks": 78.0,
+   "link_clicks": 40.0,
+   "cvr": 5.0,
    "n_campagne": 1,
    "n_kill": 0,
    "n_kill_ancora_accese": 0,
    "brucia_oggi": 0,
    "vivo": {
-    "spend": 11.31,
+    "spend": 25.59,
     "leads": 1.0,
-    "cpl": 11.31,
-    "cvr": 20.0,
-    "link_clicks": 5.0,
-    "recent_cpl": 11.31,
+    "cpl": 25.59,
+    "cvr": 6.67,
+    "link_clicks": 15.0,
+    "recent_cpl": 25.59,
     "n_creative": 1
    },
    "dopo_ultimo_lead": {
-    "spesa_dopo": 3.96,
+    "spesa_dopo": 17.54,
     "ultimo_lead": "2026-12-14",
     "lead_finestra": 2.0
    },
    "andamento": {
     "serie": [
-     {
-      "g": "2026-11-16",
-      "s": 0.0,
-      "l": 0
-     },
      {
       "g": "2026-11-17",
       "s": 0.0,
@@ -17990,19 +18098,24 @@
      },
      {
       "g": "2026-12-14",
-      "s": 10.39,
+      "s": 11.09,
       "l": 1
      },
      {
       "g": "2026-12-15",
-      "s": 3.96,
+      "s": 13.28,
+      "l": 0
+     },
+     {
+      "g": "2026-12-16",
+      "s": 4.26,
       "l": 0
      }
     ],
     "ultimi7": {
-     "spesa": 58.23,
+     "spesa": 72.51,
      "lead": 2,
-     "cpl": 29.12
+     "cpl": 36.26
     },
     "prima7": {
      "spesa": 0.0,
@@ -18010,10 +18123,10 @@
      "cpl": null
     },
     "ultimo_lead": "2026-12-14",
-    "giorni_da_ultimo_lead": 1
+    "giorni_da_ultimo_lead": 2
    },
    "posizionamenti": {
-    "dal": "2023-12-11",
+    "dal": "2023-12-12",
     "periodo": "durata massima",
     "voci": [
      {
@@ -18021,19 +18134,19 @@
       "posto": "FB feed",
       "piatt": "facebook",
       "pos": "feed",
-      "spend_tot": 38.01,
+      "spend_tot": 43.51,
       "leads_tot": 1.0,
       "ritest_dal": null,
       "adset_id": "120256215386870038",
       "adset": "… … - Como 14km",
       "campagna": "… … - Lead CF",
-      "spend": 38.01,
+      "spend": 43.51,
       "leads": 1.0,
-      "cpl": 38.01,
-      "cvr": 5.26,
-      "spend_7g": 38.01,
+      "cpl": 43.51,
+      "cvr": 4.17,
+      "spend_7g": 43.51,
       "status": "ok",
-      "reason": "1 lead a CPL €38.01: dentro il limite posizionamenti di €45",
+      "reason": "1 lead a CPL €43.51: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -18043,41 +18156,19 @@
       "posto": "FB Reels",
       "piatt": "facebook",
       "pos": "facebook_reels",
-      "spend_tot": 9.85,
+      "spend_tot": 11.75,
       "leads_tot": 1.0,
       "ritest_dal": null,
       "adset_id": "120256215386870038",
       "adset": "… … - Como 14km",
       "campagna": "… … - Lead CF",
-      "spend": 9.85,
+      "spend": 11.75,
       "leads": 1.0,
-      "cpl": 9.85,
+      "cpl": 11.75,
       "cvr": 14.29,
-      "spend_7g": 9.85,
+      "spend_7g": 11.75,
       "status": "ok",
-      "reason": "1 lead a CPL €9.85: dentro il limite posizionamenti di €45",
-      "escluso": false,
-      "da_staccare": false,
-      "sprecato": 0.0
-     },
-     {
-      "nome": "… … - Como 14km · FB Storie",
-      "posto": "FB Storie",
-      "piatt": "facebook",
-      "pos": "facebook_stories",
-      "spend_tot": 4.0,
-      "leads_tot": 0.0,
-      "ritest_dal": null,
-      "adset_id": "120256215386870038",
-      "adset": "… … - Como 14km",
-      "campagna": "… … - Lead CF",
-      "spend": 4.0,
-      "leads": 0.0,
-      "cpl": null,
-      "cvr": null,
-      "spend_7g": 4.0,
-      "status": "watch",
-      "reason": "€4.00 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "1 lead a CPL €11.75: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -18087,19 +18178,63 @@
       "posto": "IG feed",
       "piatt": "instagram",
       "pos": "feed",
-      "spend_tot": 3.39,
+      "spend_tot": 7.91,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120256215386870038",
       "adset": "… … - Como 14km",
       "campagna": "… … - Lead CF",
-      "spend": 3.39,
+      "spend": 7.91,
       "leads": 0.0,
       "cpl": null,
       "cvr": 0.0,
-      "spend_7g": 3.39,
+      "spend_7g": 7.91,
       "status": "watch",
-      "reason": "€3.39 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€7.91 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "escluso": false,
+      "da_staccare": false,
+      "sprecato": 0.0
+     },
+     {
+      "nome": "… … - Como 14km · FB Storie",
+      "posto": "FB Storie",
+      "piatt": "facebook",
+      "pos": "facebook_stories",
+      "spend_tot": 4.96,
+      "leads_tot": 0.0,
+      "ritest_dal": null,
+      "adset_id": "120256215386870038",
+      "adset": "… … - Como 14km",
+      "campagna": "… … - Lead CF",
+      "spend": 4.96,
+      "leads": 0.0,
+      "cpl": null,
+      "cvr": 0.0,
+      "spend_7g": 4.96,
+      "status": "watch",
+      "reason": "€4.96 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "escluso": false,
+      "da_staccare": false,
+      "sprecato": 0.0
+     },
+     {
+      "nome": "… … - Como 14km · IG Reels",
+      "posto": "IG Reels",
+      "piatt": "instagram",
+      "pos": "instagram_reels",
+      "spend_tot": 1.64,
+      "leads_tot": 0.0,
+      "ritest_dal": null,
+      "adset_id": "120256215386870038",
+      "adset": "… … - Como 14km",
+      "campagna": "… … - Lead CF",
+      "spend": 1.64,
+      "leads": 0.0,
+      "cpl": null,
+      "cvr": 0.0,
+      "spend_7g": 1.64,
+      "status": "watch",
+      "reason": "€1.64 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -18109,19 +18244,19 @@
       "posto": "IG Storie",
       "piatt": "instagram",
       "pos": "instagram_stories",
-      "spend_tot": 1.02,
+      "spend_tot": 1.14,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120256215386870038",
       "adset": "… … - Como 14km",
       "campagna": "… … - Lead CF",
-      "spend": 1.02,
+      "spend": 1.14,
       "leads": 0.0,
       "cpl": null,
       "cvr": 0.0,
-      "spend_7g": 1.02,
+      "spend_7g": 1.14,
       "status": "watch",
-      "reason": "€1.02 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€1.14 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -18171,45 +18306,23 @@
       "sprecato": 0.0
      },
      {
-      "nome": "… … - Como 14km · IG Reels",
-      "posto": "IG Reels",
-      "piatt": "instagram",
-      "pos": "instagram_reels",
-      "spend_tot": 0.39,
-      "leads_tot": 0.0,
-      "ritest_dal": null,
-      "adset_id": "120256215386870038",
-      "adset": "… … - Como 14km",
-      "campagna": "… … - Lead CF",
-      "spend": 0.39,
-      "leads": 0.0,
-      "cpl": null,
-      "cvr": null,
-      "spend_7g": 0.39,
-      "status": "watch",
-      "reason": "€0.39 spesi e 0 lead: dentro il limite posizionamenti di €45",
-      "escluso": false,
-      "da_staccare": false,
-      "sprecato": 0.0
-     },
-     {
       "nome": "… … - Como 14km · FB Marketplace",
       "posto": "FB Marketplace",
       "piatt": "facebook",
       "pos": "marketplace",
-      "spend_tot": 0.08,
+      "spend_tot": 0.09,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120256215386870038",
       "adset": "… … - Como 14km",
       "campagna": "… … - Lead CF",
-      "spend": 0.08,
+      "spend": 0.09,
       "leads": 0.0,
       "cpl": null,
       "cvr": null,
-      "spend_7g": 0.08,
+      "spend_7g": 0.09,
       "status": "watch",
-      "reason": "€0.08 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€0.09 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -18314,17 +18427,17 @@
     {
      "id": "120256184112660038",
      "name": "… … - Lead CF",
-     "spend": 58.23,
+     "spend": 72.51,
      "leads": 2.0,
-     "cpl": 29.11,
-     "impressions": 2234.0,
-     "clicks": 57.0,
-     "link_clicks": 30.0,
-     "cvr": 6.67,
-     "ctr": 2.551477,
-     "cpm": 26.065354,
-     "reach": 1205.0,
-     "frequency": 1.853942,
+     "cpl": 36.26,
+     "impressions": 2760.0,
+     "clicks": 78.0,
+     "link_clicks": 40.0,
+     "cvr": 5.0,
+     "ctr": 2.826087,
+     "cpm": 26.271739,
+     "reach": 1434.0,
+     "frequency": 1.924686,
      "attiva": true,
      "effective_status": "ACTIVE",
      "daily_budget": 15.0,
@@ -18334,32 +18447,32 @@
        "name": "Statica - 07_dispongo-100k-yacht",
        "campaign_id": "120256184112660038",
        "campaign_name": "… … - Lead CF",
-       "spend": 11.31,
+       "spend": 25.59,
        "leads": 1.0,
-       "cpl": 11.31,
-       "impressions": 347.0,
-       "clicks": 7.0,
-       "link_clicks": 5.0,
-       "cvr": 20.0,
-       "ctr": 2.017291,
-       "cpm": 32.59366,
-       "reach": 277.0,
-       "frequency": 1.252708,
+       "cpl": 25.59,
+       "impressions": 873.0,
+       "clicks": 28.0,
+       "link_clicks": 15.0,
+       "cvr": 6.67,
+       "ctr": 3.207331,
+       "cpm": 29.312715,
+       "reach": 599.0,
+       "frequency": 1.457429,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 3.96,
+        "spesa_dopo": 17.54,
         "ultimo_lead": "2026-12-14",
         "lead_finestra": 1.0
        },
        "status": "early",
-       "reason": "5 click al link con €11.31 spesi e 1 lead: sotto i 15 click non si giudica",
+       "reason": "1 lead a €25.59: si lascia girare, ma entro €50 (mancano €24.41) deve arrivare il 2° lead, cioe' CPL sotto €25",
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 11.31,
+        "spend": 25.59,
         "leads": 1.0,
-        "cpl": 11.31
+        "cpl": 25.59
        },
        "trend": 0.0
       },
@@ -18433,16 +18546,16 @@
       }
      ],
      "vivo": {
-      "spend": 11.31,
+      "spend": 25.59,
       "leads": 1.0,
-      "clicks": 7.0,
-      "link_clicks": 5.0,
-      "impressions": 347.0,
-      "cpl": 11.31,
-      "cvr": 20.0,
-      "ctr": 2.02,
-      "recent_cpl": 11.31,
-      "recent_spend": 11.31,
+      "clicks": 28.0,
+      "link_clicks": 15.0,
+      "impressions": 873.0,
+      "cpl": 25.59,
+      "cvr": 6.67,
+      "ctr": 3.21,
+      "recent_cpl": 25.59,
+      "recent_spend": 25.59,
       "recent_leads": 1.0
      },
      "n_ads": 3,
@@ -18452,9 +18565,9 @@
      "reason": "inserzioni accese dentro i parametri",
      "flags": [],
      "recent": {
-      "spend": 58.23,
+      "spend": 72.51,
       "leads": 2.0,
-      "cpl": 29.11
+      "cpl": 36.26
      },
      "trend": 0.0
     }
@@ -18530,11 +18643,9 @@
    "nome_breve": "URO"
   }
  ],
- "nuovi": [
-  "FTC"
- ],
+ "nuovi": [],
  "errori": [],
- "ruolo_html": "<style>\n.nr{display:grid;grid-template-columns:1.25fr 1fr;gap:12px;margin:18px 0 6px}\n.nr-card{background:linear-gradient(160deg,rgba(52,98,196,.45),rgba(30,64,140,.42));border:1px solid rgba(150,190,255,.22);border-radius:16px;padding:16px 18px;color:#F3F6FD;box-shadow:0 10px 30px rgba(0,0,0,.3)}\n.nr-card.num{border-top:3px solid #FFD21F}\n.nr-card.sf{border-top:3px solid #D4A537}\n.nr-k{font-size:11.5px;font-weight:700;color:#A9BBE0;text-transform:uppercase;letter-spacing:.06em}\n.nr-v{font-size:44px;font-weight:800;letter-spacing:-.03em;line-height:1.05;margin:6px 0 2px;font-variant-numeric:tabular-nums}\n.nr-v small{font-size:20px;color:#A9BBE0;font-weight:700}\n.nr-v .nr-ok{color:#FFD21F}\n.nr-bar{position:relative;height:9px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden;margin:10px 0 6px}\n.nr-bar i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#FFD21F,#D4A537);border-radius:99px}\n.nr-bar b{position:absolute;top:-2px;bottom:-2px;width:2px;background:#fff;opacity:.85}\n.nr-s{font-size:12.5px;color:#C4CDE0;line-height:1.5}\n.nr-s b{color:#F3F6FD}\n.nr-due{display:grid;grid-template-columns:1fr 1fr;gap:14px}\n.nr-col{display:flex;flex-direction:column;gap:16px}\n.nr-col>div+div{border-top:1px solid rgba(255,255,255,.12);padding-top:14px}\n.nr-t{font-size:15px;font-weight:600;line-height:1.45;margin:8px 0 6px}\n.nr-tag{display:inline-block;font-size:11px;font-weight:800;border-radius:99px;padding:2px 9px;background:rgba(212,165,55,.2);color:#E6C068;border:1px solid rgba(212,165,55,.45)}\n.nr-tag.old{background:rgba(255,255,255,.08);color:#C4CDE0;border-color:rgba(255,255,255,.2)}\n@media (max-width:760px){.nr,.nr-due{grid-template-columns:1fr}}\n</style><div class=\"nr\"><div class=\"nr-card num\"><div><div class=\"nr-k\">Il tuo numero · clienti col CPL sotto 15 euro</div><div class=\"nr-v\">4<small> / obiettivo da chiedere a Francesco</small></div><div class=\"nr-s\"><b>Cosimo C. 11,22, Giulio D. 11,41, Marcello D.G. 12,92, Elisa M. 13,07 · a un passo: Marco L.C. 16,68</b> · su 11 clienti con un annuncio vivo · CPL dell'annuncio vivo, mai la media della campagna</div></div></div><div class=\"nr-card sf\"><div class=\"nr-k\">Sfida della settimana</div><div class=\"nr-t\">Organizzare vendita gennaio + incassare rate + nuovi</div><span class=\"nr-tag\">settimana 14-21</span><div class=\"nr-s\" style=\"margin-top:10px\">numeri del 2026-12-15 07:15</div></div></div>",
+ "ruolo_html": "<style>\n.nr{display:grid;grid-template-columns:1.25fr 1fr;gap:12px;margin:18px 0 6px}\n.nr-card{background:linear-gradient(160deg,rgba(52,98,196,.45),rgba(30,64,140,.42));border:1px solid rgba(150,190,255,.22);border-radius:16px;padding:16px 18px;color:#F3F6FD;box-shadow:0 10px 30px rgba(0,0,0,.3)}\n.nr-card.num{border-top:3px solid #FFD21F}\n.nr-card.sf{border-top:3px solid #D4A537}\n.nr-k{font-size:11.5px;font-weight:700;color:#A9BBE0;text-transform:uppercase;letter-spacing:.06em}\n.nr-v{font-size:44px;font-weight:800;letter-spacing:-.03em;line-height:1.05;margin:6px 0 2px;font-variant-numeric:tabular-nums}\n.nr-v small{font-size:20px;color:#A9BBE0;font-weight:700}\n.nr-v .nr-ok{color:#FFD21F}\n.nr-bar{position:relative;height:9px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden;margin:10px 0 6px}\n.nr-bar i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#FFD21F,#D4A537);border-radius:99px}\n.nr-bar b{position:absolute;top:-2px;bottom:-2px;width:2px;background:#fff;opacity:.85}\n.nr-s{font-size:12.5px;color:#C4CDE0;line-height:1.5}\n.nr-s b{color:#F3F6FD}\n.nr-due{display:grid;grid-template-columns:1fr 1fr;gap:14px}\n.nr-col{display:flex;flex-direction:column;gap:16px}\n.nr-col>div+div{border-top:1px solid rgba(255,255,255,.12);padding-top:14px}\n.nr-t{font-size:15px;font-weight:600;line-height:1.45;margin:8px 0 6px}\n.nr-tag{display:inline-block;font-size:11px;font-weight:800;border-radius:99px;padding:2px 9px;background:rgba(212,165,55,.2);color:#E6C068;border:1px solid rgba(212,165,55,.45)}\n.nr-tag.old{background:rgba(255,255,255,.08);color:#C4CDE0;border-color:rgba(255,255,255,.2)}\n@media (max-width:760px){.nr,.nr-due{grid-template-columns:1fr}}\n</style><div class=\"nr\"><div class=\"nr-card num\"><div><div class=\"nr-k\">Il tuo numero · clienti col CPL sotto 15 euro</div><div class=\"nr-v\">6<small> / obiettivo da chiedere a Francesco</small></div><div class=\"nr-s\"><b>Gianluca C. 8,66, Cosimo C. 9,34, Giulio D. 10,69, Luca B. 11,31, Marcello D.G. 13,13, Elisa M. 14,63</b> · su 15 clienti con un annuncio vivo · CPL dell'annuncio vivo, mai la media della campagna</div></div></div><div class=\"nr-card sf\"><div class=\"nr-k\">Sfida della settimana</div><div class=\"nr-t\">Organizzare vendita gennaio + incassare rate + nuovi</div><span class=\"nr-tag\">settimana 14-21</span><div class=\"nr-s\" style=\"margin-top:10px\">numeri del 2026-12-16 07:02</div></div></div>",
  "monitorare": [
   {
    "id": "CF-FB|mon|diagnosi",
@@ -18547,8 +18658,8 @@
   {
    "id": "CF-MDG|mon|diagnosi",
    "alias": "CF-MDG",
-   "cosa": "Il guasto e' il modulo: CVR 3,9% sotto 4%. Cambiare modulo. A valle: i lead non diventano appuntamenti. Questo pezzo va al CSM",
-   "perche": "7 giorni: 89,39 euro, 9 lead, CPL 9,93 · annuncio acceso: CPM 7,85 (parco 11,72), CTR link 1,53%, CPC link 0,51 (parco 0,94), CVR 3,9% su 460 click · moduli: 1 appuntamenti su 69 lead (1%, garanzia 20%) · gruppo Gruppo Inserzioni Campagna AI Elite: eta 30-63, Advantage+ OFF, raggio 17 km, Reels 1",
+   "cosa": "Il guasto e' il modulo: CVR 3,5% sotto 4%. Cambiare modulo. A valle: i lead non diventano appuntamenti. Questo pezzo va al CSM",
+   "perche": "7 giorni: 88,94 euro, 8 lead, CPL 11,12 · annuncio acceso: CPM 7,78 (parco 12,26), CTR link 1,56%, CPC link 0,50 (parco 0,97), CVR 3,5% su 502 click · moduli: 1 appuntamenti su 69 lead (1%, garanzia 20%) · gruppo Gruppo Inserzioni Campagna AI Elite: eta 30-63, Advantage+ OFF, raggio 17 km, Reels 1",
    "dal": "2026-10-23",
    "tipo": "giornaliero"
   },
@@ -18651,24 +18762,24 @@
   {
    "id": "CF-MP|mon|diagnosi",
    "alias": "CF-MP",
-   "cosa": "Il guasto e' il modulo: CVR 3,4% sotto 4%. Cambiare modulo. A valle: i lead non diventano appuntamenti. Questo pezzo va al CSM",
-   "perche": "7 giorni: 85,62 euro, 3 lead, CPL 28,54 · annuncio acceso: CPM 6,56 (parco 11,72), CTR link 0,97%, CPC link 0,68 (parco 0,94), CVR 3,4% su 146 click · CTR link 0,97% sotto 1%: segnalato, da solo non fa cambiare creativa · moduli: 0 appuntamenti su 30 lead (0%, garanzia 20%) · gruppo AI Elite - Gruppo Inserzioni Campagna Attiva: eta 30-63, Advantage+ OFF, raggio 19 km, Reels 1",
+   "cosa": "Il guasto e' il modulo: CVR 3,2% sotto 4%. Cambiare modulo. A valle: i lead non diventano appuntamenti. Questo pezzo va al CSM",
+   "perche": "7 giorni: 83,10 euro, 3 lead, CPL 27,70 · annuncio acceso: CPM 6,81 (parco 12,26), CTR link 0,93%, CPC link 0,73 (parco 0,97), CVR 3,2% su 152 click · CTR link 0,93% sotto 1%: segnalato, da solo non fa cambiare creativa · moduli: 0 appuntamenti su 30 lead (0%, garanzia 20%) · gruppo AI Elite - Gruppo Inserzioni Campagna Attiva: eta 30-63, Advantage+ OFF, raggio 19 km, Reels 1",
    "dal": "2026-11-16",
    "tipo": "giornaliero"
   },
   {
    "id": "CF-MLC|mon|diagnosi",
    "alias": "CF-MLC",
-   "cosa": "Il guasto e' il modulo: CVR 3,6% sotto 4%. Cambiare modulo. A valle: i lead non diventano appuntamenti. Questo pezzo va al CSM",
-   "perche": "7 giorni: 80,16 euro, 4 lead, CPL 20,04 · annuncio acceso: CPM 11,72 (parco 11,72), CTR link 1,63%, CPC link 0,72 (parco 0,94), CVR 3,6% su 136 click · moduli: 4 appuntamenti su 67 lead (6%, garanzia 20%) · gruppo Gruppo Inserzioni Campagna Attiva (rilancio 7/11): eta 30-63, Advantage+ OFF, raggio 25 km, Reels 2",
+   "cosa": "Il guasto e' il modulo: CVR 3,8% sotto 4%. Cambiare modulo. A valle: i lead non diventano appuntamenti. Questo pezzo va al CSM",
+   "perche": "7 giorni: 85,66 euro, 3 lead, CPL 28,55 · annuncio acceso: CPM 12,15 (parco 12,26), CTR link 1,65%, CPC link 0,74 (parco 0,97), CVR 3,8% su 158 click · moduli: 4 appuntamenti su 68 lead (6%, garanzia 20%) · gruppo Gruppo Inserzioni Campagna Attiva (rilancio 7/11): eta 30-63, Advantage+ OFF, raggio 25 km, Reels 2",
    "dal": "2026-11-16",
    "tipo": "giornaliero"
   },
   {
    "id": "CF-DDB|mon|diagnosi",
    "alias": "CF-DDB",
-   "cosa": "Il guasto e' il modulo: CVR 2,3% sotto 4%. Cambiare modulo. A valle: i lead non diventano appuntamenti. Questo pezzo va al CSM. Il guasto e' il targeting del gruppo AI Elite - Gruppo Inserzioni Campagna Attiva: raggio 40 km oltre 25",
-   "perche": "7 giorni: 92,07 euro, 1 lead, CPL 92,07 · annuncio acceso: CPM 5,90 (parco 11,72), CTR link 0,88%, CPC link 0,67 (parco 0,94), CVR 2,3% su 169 click · CTR link 0,88% sotto 1%: segnalato, da solo non fa cambiare creativa · moduli: 0 appuntamenti su 33 lead (0%, garanzia 20%) · gruppo AI Elite - Gruppo Inserzioni Campagna Attiva: eta 30-63, Advantage+ OFF, raggio 40 km, Reels 1",
+   "cosa": "Annuncio acceso con 2 click: troppo presto per giudicare modulo e creativa. A valle: i lead non diventano appuntamenti. Le ads non si toccano per questo, va al CSM. Il guasto e' il targeting del gruppo AI Elite - Gruppo Inserzioni Campagna Attiva: zona larga (regions) senza raggio",
+   "perche": "7 giorni: 96,75 euro, 1 lead, CPL 96,75 · annuncio acceso: CPM 32,12 (parco 12,26), CTR link 2,50%, CPC link 1,28 (parco 0,97), CVR 0,0% su 2 click · moduli: 0 appuntamenti su 33 lead (0%, garanzia 20%) · gruppo AI Elite - Gruppo Inserzioni Campagna Attiva: eta 30-63, Advantage+ OFF, Reels 1",
    "dal": "2026-11-16",
    "tipo": "giornaliero"
   },
@@ -18676,15 +18787,15 @@
    "id": "CF-EM|mon|diagnosi",
    "alias": "CF-EM",
    "cosa": "A valle: i lead non diventano appuntamenti. Le ads non si toccano per questo, va al CSM. Il guasto e' il targeting del gruppo AI Elite Gruppo Inserzioni: raggio 35 km oltre 25",
-   "perche": "7 giorni: 99,39 euro, 4 lead, CPL 24,85 · annuncio acceso: CPM 17,40 (parco 11,72), CTR link 1,31%, CPC link 1,33 (parco 0,94), CVR 9,0% su 110 click · moduli: 2 appuntamenti su 27 lead (7%, garanzia 20%) · gruppo AI Elite Gruppo Inserzioni: eta 30-63, Advantage+ OFF, raggio 35 km, Reels 2",
+   "perche": "7 giorni: 99,66 euro, 3 lead, CPL 33,22 · annuncio acceso: CPM 16,82 (parco 12,26), CTR link 1,29%, CPC link 1,30 (parco 0,97), CVR 8,1% su 123 click · moduli: 2 appuntamenti su 27 lead (7%, garanzia 20%) · gruppo AI Elite Gruppo Inserzioni: eta 30-63, Advantage+ OFF, raggio 35 km, Reels 2",
    "dal": "2026-11-16",
    "tipo": "giornaliero"
   },
   {
    "id": "CF-LM|mon|diagnosi",
    "alias": "CF-LM",
-   "cosa": "Annuncio acceso con 3 click: troppo presto per giudicare modulo e creativa. A valle: i lead non diventano appuntamenti. Le ads non si toccano per questo, va al CSM",
-   "perche": "7 giorni: 80,09 euro, 1 lead, CPL 80,09 · annuncio acceso: CPM 17,72 (parco 11,72), CTR link 0,41%, CPC link 4,32 (parco 0,94), CVR 0,0% su 3 click · CTR link 0,41% sotto 1%: segnalato, da solo non fa cambiare creativa · moduli: 3 appuntamenti su 65 lead (5%, garanzia 20%) · gruppo Gruppo Inserzioni Campagna Attiva: eta 30-63, Advantage+ OFF, raggio 24 km, Reels 1",
+   "cosa": "Annuncio acceso con 16 click: troppo presto per giudicare modulo e creativa. A valle: i lead non diventano appuntamenti. Le ads non si toccano per questo, va al CSM",
+   "perche": "7 giorni: 87,37 euro, 3 lead, CPL 29,12 · annuncio acceso: CPM 19,41 (parco 12,26), CTR link 1,48%, CPC link 1,31 (parco 0,97), CVR 12,5% su 16 click · moduli: 3 appuntamenti su 67 lead (4%, garanzia 20%) · gruppo Gruppo Inserzioni Campagna Attiva: eta 30-63, Advantage+ OFF, raggio 24 km, Reels 1",
    "dal": "2026-11-16",
    "tipo": "giornaliero"
   },
@@ -18692,23 +18803,23 @@
    "id": "CF-FR|mon|diagnosi",
    "alias": "CF-FR",
    "cosa": "A valle: i lead non diventano appuntamenti. Le ads non si toccano per questo, va al CSM. Il guasto e' il targeting del gruppo Gruppo Inserzioni Campagna Attiva: raggio 35 km oltre 25",
-   "perche": "7 giorni: 80,03 euro, 0 lead · annuncio acceso: CPM 23,57 (parco 11,72), CTR link 1,12%, CPC link 2,10 (parco 0,94), CVR 10,8% su 46 click · moduli: 0 appuntamenti su 38 lead (0%, garanzia 20%) · gruppo Gruppo Inserzioni Campagna Attiva: eta 30-63, Advantage+ OFF, raggio 35 km, Reels 1",
+   "perche": "7 giorni: 78,27 euro, 0 lead · moduli: 0 appuntamenti su 38 lead (0%, garanzia 20%) · gruppo Gruppo Inserzioni Campagna Attiva: eta 30-63, Advantage+ OFF, raggio 35 km, Reels 1",
    "dal": "2026-11-16",
    "tipo": "giornaliero"
   },
   {
    "id": "CF-RD|mon|diagnosi",
    "alias": "CF-RD",
-   "cosa": "Il guasto e' il modulo: CVR 2,9% sotto 4%. Cambiare modulo. A valle: i lead non diventano appuntamenti. Questo pezzo va al CSM. Il guasto e' il targeting del gruppo Gruppo Inserzioni Campagna: eta 29-60 invece di 30-63, raggio 50 km oltre 25",
-   "perche": "7 giorni: 84,67 euro, 2 lead, CPL 42,34 · annuncio acceso: CPM 7,69 (parco 11,72), CTR link 0,76%, CPC link 1,02 (parco 0,94), CVR 2,9% su 68 click · CTR link 0,76% sotto 1%: segnalato, da solo non fa cambiare creativa · moduli: 1 appuntamenti su 68 lead (1%, garanzia 20%) · gruppo Gruppo Inserzioni Campagna: eta 29-60, Advantage+ OFF, raggio 50 km, Reels 1",
+   "cosa": "Annuncio acceso con 20 click: troppo presto per giudicare modulo e creativa. A valle: i lead non diventano appuntamenti. Le ads non si toccano per questo, va al CSM. Il guasto e' il targeting del gruppo Gruppo Inserzioni Campagna: eta 29-60 invece di 30-63, raggio 50 km oltre 25",
+   "perche": "7 giorni: 90,43 euro, 4 lead, CPL 22,61 · annuncio acceso: CPM 9,71 (parco 12,26), CTR link 1,00%, CPC link 0,97 (parco 0,97), CVR 10,0% su 20 click · moduli: 1 appuntamenti su 70 lead (1%, garanzia 20%) · gruppo Gruppo Inserzioni Campagna: eta 29-60, Advantage+ OFF, raggio 50 km, Reels 1",
    "dal": "2026-11-16",
    "tipo": "giornaliero"
   },
   {
    "id": "ORO-AZ|mon|diagnosi",
    "alias": "ORO-AZ",
-   "cosa": "Il guasto e' il modulo: CVR 3,5% sotto 4%. Cambiare modulo. A valle: i lead non diventano appuntamenti. Questo pezzo va al CSM. Il guasto e' il targeting del gruppo Gruppo Inserzioni AI ELITE - Campagna Attiva: raggio 32 km oltre 25",
-   "perche": "7 giorni: 84,25 euro, 2 lead, CPL 42,12 · annuncio acceso: CPM 9,33 (parco 11,72), CTR link 1,00%, CPC link 0,94 (parco 0,94), CVR 3,5% su 57 click · CTR link 1,00% sotto 1%: segnalato, da solo non fa cambiare creativa · moduli: 3 appuntamenti su 40 lead (8%, garanzia 20%) · gruppo Gruppo Inserzioni AI ELITE - Campagna Attiva: eta 30-63, Advantage+ OFF, raggio 32 km, Reels 1",
+   "cosa": "A valle: i lead non diventano appuntamenti. Le ads non si toccano per questo, va al CSM. Il guasto e' il targeting del gruppo Gruppo Inserzioni AI ELITE - Campagna Attiva: raggio 32 km oltre 25",
+   "perche": "7 giorni: 86,86 euro, 2 lead, CPL 43,43 · annuncio acceso: CPM 9,44 (parco 12,26), nessun click al link · moduli: 3 appuntamenti su 40 lead (8%, garanzia 20%) · gruppo Gruppo Inserzioni AI ELITE - Campagna Attiva: eta 30-63, Advantage+ OFF, raggio 32 km, Reels 1",
    "dal": "2026-11-16",
    "tipo": "giornaliero"
   },
@@ -19085,6 +19196,38 @@
    "alias": "CF-CC",
    "cosa": "Buco nella zona: pin 45.514,9.347 (MI) escluso ma dentro la provincia dell esclusiva",
    "perche": "Collaudo ads 15/12: l esclusione tocca l area inclusa, va tolta o confermata. Chirico: verifica Meta rifiutata, niente modifiche alla campagna",
+   "dal": "2026-12-15",
+   "tipo": "una_volta"
+  },
+  {
+   "id": "CF-GC|mon|modulo-ko",
+   "alias": "CF-GC",
+   "cosa": "Modulo lead non arriva fino al WA",
+   "perche": "2187850828613214: lead 1169533345565913 non e' entrato in GHL",
+   "dal": "2026-12-15",
+   "tipo": "una_volta"
+  },
+  {
+   "id": "CF-DDB|mon|frequenza-alta-120252294371700263",
+   "alias": "CF-DDB",
+   "cosa": "Frequenza 2,94 su «Statica - db_quando-pensione»: prepara la statica dopo",
+   "perche": "Sopra 2,70 ma 4 lead a CPL €28.44: sotto i 6 lead si lascia girare fino a €35 di CPL: non si stacca, si cambia solo quando i numeri escono dalle regole",
+   "dal": "2026-12-15",
+   "tipo": "una_volta"
+  },
+  {
+   "id": "CF-FR|mon|rotazione-ko-120253636783070659",
+   "alias": "CF-FR",
+   "cosa": "Rotazione non riuscita su «Statica - capitale-milione-8-contro-15»: falla a mano",
+   "perche": "a rischio 30/11, a rischio: 0 lead in 7 giorni su 19 click al link e 34,60 spesi: si cambia subito. L'annuncio vecchio resta acceso. FUNZIONA, NON SI TOCCA: annuncio 120253636783070659 «Statica - capitale-milione-8-contro-15» negli ultimi 14 giorni 5 lead a CPL 19.26 entro 28. Scambio annulla",
+   "dal": "2026-12-15",
+   "tipo": "una_volta"
+  },
+  {
+   "id": "CF-DDB|mon|rotazione-ko-120252294371700263",
+   "alias": "CF-DDB",
+   "cosa": "Rotazione non riuscita su «Statica - db_quando-pensione»: falla a mano",
+   "perche": "frequenza 2,95 sopra 2,70. L'annuncio vecchio resta acceso. FUNZIONA, NON SI TOCCA: annuncio 120252294371700263 «Statica - db_quando-pensione» negli ultimi 7 giorni 2 lead a CPL 23.68 entro 28. Scambio annullato; serve o",
    "dal": "2026-12-15",
    "tipo": "una_volta"
   }

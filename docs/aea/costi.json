@@ -1,16 +1,24 @@
 {
- "generato": "15/12/2026 08:14",
- "quota_mese": 48,
- "totale_corrente": 4148,
+ "generato": "16/12/2026 08:13",
+ "quota_mese": 52,
+ "totale_corrente": 4548,
  "totale_m1": 6188,
  "totale_m2": 17828,
  "voci": [
   {
+   "voce": "Francesco Labriola",
+   "mese_corrente": 2220,
+   "media_precedenti": 3095,
+   "atteso_a_oggi": 1597,
+   "variazione": 39,
+   "stato": "scappato"
+  },
+  {
    "voce": "Claude",
    "mese_corrente": 200,
    "media_precedenti": 204,
-   "atteso_a_oggi": 99,
-   "variazione": 103,
+   "atteso_a_oggi": 105,
+   "variazione": 90,
    "stato": "scappato"
   },
   {
@@ -30,10 +38,10 @@
    "stato": "nuovo"
   },
   {
-   "voce": "Cursor",
+   "voce": "Go High Level",
    "mese_corrente": 0,
-   "media_precedenti": 20,
-   "atteso_a_oggi": 10,
+   "media_precedenti": 385,
+   "atteso_a_oggi": 199,
    "variazione": -100,
    "stato": "sparito"
   },
@@ -49,55 +57,7 @@
    "voce": "Pagamento Spesa Francesco",
    "mese_corrente": 0,
    "media_precedenti": 480,
-   "atteso_a_oggi": 232,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Cost Of Goods Sold",
-   "mese_corrente": 0,
-   "media_precedenti": 1960,
-   "atteso_a_oggi": 948,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Go High Level",
-   "mese_corrente": 0,
-   "media_precedenti": 385,
-   "atteso_a_oggi": 186,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Alessandro Cugini",
-   "mese_corrente": 0,
-   "media_precedenti": 1815,
-   "atteso_a_oggi": 878,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Stripe",
-   "mese_corrente": 0,
-   "media_precedenti": 50,
-   "atteso_a_oggi": 24,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Mytrip",
-   "mese_corrente": 0,
-   "media_precedenti": 319,
-   "atteso_a_oggi": 154,
-   "variazione": -100,
-   "stato": "sparito"
-  },
-  {
-   "voce": "Facebook",
-   "mese_corrente": 0,
-   "media_precedenti": 2308,
-   "atteso_a_oggi": 1117,
+   "atteso_a_oggi": 248,
    "variazione": -100,
    "stato": "sparito"
   },
@@ -105,37 +65,77 @@
    "voce": "Chat Gpt",
    "mese_corrente": 0,
    "media_precedenti": 40,
-   "atteso_a_oggi": 19,
+   "atteso_a_oggi": 21,
    "variazione": -100,
    "stato": "sparito"
   },
   {
-   "voce": "Francesco Labriola",
-   "mese_corrente": 1820,
-   "media_precedenti": 3095,
-   "atteso_a_oggi": 1498,
-   "variazione": 22,
-   "stato": "stabile"
+   "voce": "Facebook",
+   "mese_corrente": 0,
+   "media_precedenti": 2308,
+   "atteso_a_oggi": 1191,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Stripe",
+   "mese_corrente": 0,
+   "media_precedenti": 50,
+   "atteso_a_oggi": 26,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Cost Of Goods Sold",
+   "mese_corrente": 0,
+   "media_precedenti": 1960,
+   "atteso_a_oggi": 1012,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Mytrip",
+   "mese_corrente": 0,
+   "media_precedenti": 319,
+   "atteso_a_oggi": 165,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Alessandro Cugini",
+   "mese_corrente": 0,
+   "media_precedenti": 1815,
+   "atteso_a_oggi": 937,
+   "variazione": -100,
+   "stato": "sparito"
+  },
+  {
+   "voce": "Cursor",
+   "mese_corrente": 0,
+   "media_precedenti": 20,
+   "atteso_a_oggi": 10,
+   "variazione": -100,
+   "stato": "sparito"
   },
   {
    "voce": "Michele De Sena",
    "mese_corrente": 595,
    "media_precedenti": 2140,
-   "atteso_a_oggi": 1035,
-   "variazione": -43,
+   "atteso_a_oggi": 1105,
+   "variazione": -46,
    "stato": "stabile"
   },
   {
    "voce": "Carlo Parodi",
    "mese_corrente": 595,
    "media_precedenti": 2755,
-   "atteso_a_oggi": 1333,
-   "variazione": -55,
+   "atteso_a_oggi": 1422,
+   "variazione": -58,
    "stato": "stabile"
   }
  ],
- "extra_del_mese": 101,
- "n_scappati": 1,
+ "extra_del_mese": 718,
+ "n_scappati": 2,
  "n_nuovi": 2,
  "n_spariti": 10
 }
