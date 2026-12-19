@@ -1,8 +1,9 @@
 {
- "generato": "18/12 04:04",
- "n_account_rossi": 8,
- "n_puliti": 8,
+ "generato": "19/12 04:06",
+ "n_account_rossi": 7,
+ "n_puliti": 9,
  "puliti": [
+  "AEA-HOUSE",
   "CF-DDB",
   "CF-EM",
   "CF-GC",
@@ -13,6 +14,12 @@
   "ORO-AZ"
  ],
  "voci": [
+  {
+   "cliente": "CF-LM",
+   "tipo": "NON CONSEGNA",
+   "dettaglio": "Moduli - Campagna Attiva · ieri 0.00 €",
+   "gravita": 3
+  },
   {
    "cliente": "CF-LM",
    "tipo": "PAGAMENTO BLOCCATO",
@@ -42,12 +49,6 @@
    "tipo": "BUCO NELLA ZONA",
    "dettaglio": "esclusa Monopoli (BA), dentro la provincia del cliente · Gruppo Inserzioni Campagna",
    "gravita": 2
-  },
-  {
-   "cliente": "AEA-HOUSE",
-   "tipo": "FUORI REGOLA",
-   "dettaglio": "CF - Modulo 1 / Video - 15 milioni (originale Drago/Gatto) riacceso 6/11 (copy 12-12) (mod mandante 13-12) · 2 lead a CPL 35.41 € (tetto 35 € da 2 a 5 lead)",
-   "gravita": 1
   },
   {
    "cliente": "B",
