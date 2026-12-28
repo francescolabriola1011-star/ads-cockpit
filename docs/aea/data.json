@@ -1,11 +1,11 @@
 {
  "titolo": "AI Elite Advisory",
  "sottotitolo": "casa nostra",
- "generato": "2026-12-27T08:04:58+01:00",
+ "generato": "2026-12-28T08:04:43+01:00",
  "periodo": {
   "da": "2026-01-01",
-  "a": "2026-12-27",
-  "giorni": 360,
+  "a": "2026-12-28",
+  "giorni": 361,
   "finestra_recente_giorni": 7
  },
  "regole": {
@@ -29,17 +29,17 @@
   "cvr_min_clicks": 30
  },
  "totali": {
-  "spesa": 12530.18,
-  "lead": 598.0,
+  "spesa": 12614.88,
+  "lead": 602.0,
   "cpl": 20.95,
   "sprecato": 0.0,
   "quota_sprecata": 0.0,
   "sprecato_al_mese": 0.0,
   "brucia_oggi": 0,
   "da_staccare_ora": 0,
-  "clicks": 16174.0,
-  "link_clicks": 8503.0,
-  "cvr": 7.03,
+  "clicks": 16262.0,
+  "link_clicks": 8554.0,
+  "cvr": 7.04,
   "clienti": 1,
   "campagne": 136
  },
@@ -50,40 +50,35 @@
    "dal": "2026-01-01",
    "solo_nostre_dal": null,
    "currency": "EUR",
-   "spend": 12530.18,
-   "leads": 598.0,
+   "spend": 12614.88,
+   "leads": 602.0,
    "cpl": 20.95,
    "sprecato": 0.0,
    "quota_sprecata": 0.0,
-   "impressions": 1030251.0,
-   "clicks": 16174.0,
-   "link_clicks": 8503.0,
-   "cvr": 7.03,
+   "impressions": 1035292.0,
+   "clicks": 16262.0,
+   "link_clicks": 8554.0,
+   "cvr": 7.04,
    "n_campagne": 136,
    "n_kill": 0,
    "n_kill_ancora_accese": 0,
    "brucia_oggi": 0,
    "vivo": {
-    "spend": 51.07,
-    "leads": 3.0,
-    "cpl": 17.02,
-    "cvr": 15.0,
-    "link_clicks": 20.0,
-    "recent_cpl": 17.02,
+    "spend": 135.69,
+    "leads": 7.0,
+    "cpl": 19.38,
+    "cvr": 9.86,
+    "link_clicks": 71.0,
+    "recent_cpl": 19.38,
     "n_creative": 11
    },
    "dopo_ultimo_lead": {
-    "spesa_dopo": 12.65,
-    "ultimo_lead": "2026-12-26",
+    "spesa_dopo": 0,
+    "ultimo_lead": "2026-12-28",
     "lead_finestra": 170.0
    },
    "andamento": {
     "serie": [
-     {
-      "g": "2026-11-28",
-      "s": 86.08,
-      "l": 2
-     },
      {
       "g": "2026-11-29",
       "s": 98.84,
@@ -226,25 +221,30 @@
      },
      {
       "g": "2026-12-27",
-      "s": 12.65,
-      "l": 0
+      "s": 82.88,
+      "l": 2
+     },
+     {
+      "g": "2026-12-28",
+      "s": 14.47,
+      "l": 2
      }
     ],
     "ultimi7": {
-     "spesa": 470.05,
-     "lead": 17,
-     "cpl": 27.65
+     "spesa": 463.16,
+     "lead": 18,
+     "cpl": 25.73
     },
     "prima7": {
-     "spesa": 550.97,
-     "lead": 12,
-     "cpl": 45.91
+     "spesa": 570.63,
+     "lead": 13,
+     "cpl": 43.89
     },
-    "ultimo_lead": "2026-12-26",
-    "giorni_da_ultimo_lead": 1
+    "ultimo_lead": "2026-12-28",
+    "giorni_da_ultimo_lead": 0
    },
    "posizionamenti": {
-    "dal": "2023-12-23",
+    "dal": "2023-12-24",
     "periodo": "durata massima",
     "voci": [
      {
@@ -252,19 +252,19 @@
       "posto": "IG feed",
       "piatt": "instagram",
       "pos": "feed",
-      "spend_tot": 3193.74,
-      "leads_tot": 113.0,
+      "spend_tot": 3227.78,
+      "leads_tot": 116.0,
       "ritest_dal": null,
       "adset_id": "120249800005120629",
       "adset": "Nuovo gruppo di inserzioni Contatti - Copia",
       "campagna": "CF - Modulo 1",
-      "spend": 3193.74,
-      "leads": 113.0,
-      "cpl": 28.26,
-      "cvr": 8.19,
-      "spend_7g": 199.83,
+      "spend": 3227.78,
+      "leads": 116.0,
+      "cpl": 27.83,
+      "cvr": 8.34,
+      "spend_7g": 199.13,
       "status": "ok",
-      "reason": "113 lead a CPL €28.26: dentro il limite posizionamenti di €45",
+      "reason": "116 lead a CPL €27.83: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -274,19 +274,19 @@
       "posto": "FB feed",
       "piatt": "facebook",
       "pos": "feed",
-      "spend_tot": 1693.37,
+      "spend_tot": 1719.24,
       "leads_tot": 64.0,
       "ritest_dal": null,
       "adset_id": "120249800005120629",
       "adset": "Nuovo gruppo di inserzioni Contatti - Copia",
       "campagna": "CF - Modulo 1",
-      "spend": 1693.37,
+      "spend": 1719.24,
       "leads": 64.0,
-      "cpl": 26.46,
-      "cvr": 6.93,
-      "spend_7g": 174.75,
+      "cpl": 26.86,
+      "cvr": 6.84,
+      "spend_7g": 174.9,
       "status": "ok",
-      "reason": "64 lead a CPL €26.46: dentro il limite posizionamenti di €45",
+      "reason": "64 lead a CPL €26.86: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -296,19 +296,19 @@
       "posto": "IG Storie",
       "piatt": "instagram",
       "pos": "instagram_stories",
-      "spend_tot": 878.36,
+      "spend_tot": 882.89,
       "leads_tot": 32.0,
       "ritest_dal": null,
       "adset_id": "120249800005120629",
       "adset": "Nuovo gruppo di inserzioni Contatti - Copia",
       "campagna": "CF - Modulo 1",
-      "spend": 878.36,
+      "spend": 882.89,
       "leads": 32.0,
-      "cpl": 27.45,
-      "cvr": 5.43,
-      "spend_7g": 27.89,
+      "cpl": 27.59,
+      "cvr": 5.38,
+      "spend_7g": 27.1,
       "status": "ok",
-      "reason": "32 lead a CPL €27.45: dentro il limite posizionamenti di €45",
+      "reason": "32 lead a CPL €27.59: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -318,19 +318,19 @@
       "posto": "FB Storie",
       "piatt": "facebook",
       "pos": "facebook_stories",
-      "spend_tot": 184.54,
+      "spend_tot": 188.15,
       "leads_tot": 13.0,
       "ritest_dal": null,
       "adset_id": "120249800005120629",
       "adset": "Nuovo gruppo di inserzioni Contatti - Copia",
       "campagna": "CF - Modulo 1",
-      "spend": 184.54,
+      "spend": 188.15,
       "leads": 13.0,
-      "cpl": 14.2,
-      "cvr": 8.39,
-      "spend_7g": 15.08,
+      "cpl": 14.47,
+      "cvr": 8.23,
+      "spend_7g": 16.5,
       "status": "ok",
-      "reason": "13 lead a CPL €14.20: dentro il limite posizionamenti di €45",
+      "reason": "13 lead a CPL €14.47: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -362,19 +362,19 @@
       "posto": "FB feed",
       "piatt": "facebook",
       "pos": "feed",
-      "spend_tot": 54.33,
-      "leads_tot": 2.0,
+      "spend_tot": 60.22,
+      "leads_tot": 3.0,
       "ritest_dal": null,
       "adset_id": "120251719376700629",
       "adset": "Retargeting - aperto non inviato 90gg",
       "campagna": "RETARGETING - Modulo aperto non inviato (12/12)",
-      "spend": 54.33,
-      "leads": 2.0,
-      "cpl": 27.16,
-      "cvr": 10.0,
-      "spend_7g": 29.06,
+      "spend": 60.22,
+      "leads": 3.0,
+      "cpl": 20.07,
+      "cvr": 13.04,
+      "spend_7g": 30.13,
       "status": "ok",
-      "reason": "2 lead a CPL €27.16: dentro il limite posizionamenti di €45",
+      "reason": "3 lead a CPL €20.07: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -406,19 +406,19 @@
       "posto": "FB feed",
       "piatt": "facebook",
       "pos": "feed",
-      "spend_tot": 37.79,
+      "spend_tot": 42.03,
       "leads_tot": 1.0,
       "ritest_dal": null,
       "adset_id": "120251760800390629",
       "adset": "ABO test - CF video sei-mai-chiesto-dove-si",
       "campagna": "Test ABO - CF",
-      "spend": 37.79,
+      "spend": 42.03,
       "leads": 1.0,
-      "cpl": 37.79,
-      "cvr": 9.09,
-      "spend_7g": 25.15,
+      "cpl": 42.03,
+      "cvr": 5.56,
+      "spend_7g": 26.97,
       "status": "ok",
-      "reason": "1 lead a CPL €37.79: dentro il limite posizionamenti di €45",
+      "reason": "1 lead a CPL €42.03: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -428,19 +428,19 @@
       "posto": "IG feed",
       "piatt": "instagram",
       "pos": "feed",
-      "spend_tot": 23.34,
+      "spend_tot": 25.23,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120251760800390629",
       "adset": "ABO test - CF video sei-mai-chiesto-dove-si",
       "campagna": "Test ABO - CF",
-      "spend": 23.34,
+      "spend": 25.23,
       "leads": 0.0,
       "cpl": null,
       "cvr": 0.0,
-      "spend_7g": 15.11,
+      "spend_7g": 14.92,
       "status": "watch",
-      "reason": "€23.34 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€25.23 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -472,19 +472,19 @@
       "posto": "IG feed",
       "piatt": "instagram",
       "pos": "feed",
-      "spend_tot": 18.94,
+      "spend_tot": 20.3,
       "leads_tot": 1.0,
       "ritest_dal": null,
       "adset_id": "120251719376700629",
       "adset": "Retargeting - aperto non inviato 90gg",
       "campagna": "RETARGETING - Modulo aperto non inviato (12/12)",
-      "spend": 18.94,
+      "spend": 20.3,
       "leads": 1.0,
-      "cpl": 18.94,
+      "cpl": 20.3,
       "cvr": 14.29,
-      "spend_7g": 8.71,
+      "spend_7g": 8.41,
       "status": "ok",
-      "reason": "1 lead a CPL €18.94: dentro il limite posizionamenti di €45",
+      "reason": "1 lead a CPL €20.30: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -494,19 +494,19 @@
       "posto": "IG Storie",
       "piatt": "instagram",
       "pos": "instagram_stories",
-      "spend_tot": 13.24,
+      "spend_tot": 14.15,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120251760800390629",
       "adset": "ABO test - CF video sei-mai-chiesto-dove-si",
       "campagna": "Test ABO - CF",
-      "spend": 13.24,
+      "spend": 14.15,
       "leads": 0.0,
       "cpl": null,
       "cvr": 0.0,
-      "spend_7g": 7.06,
+      "spend_7g": 7.02,
       "status": "watch",
-      "reason": "€13.24 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€14.15 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -516,19 +516,19 @@
       "posto": "IG Storie",
       "piatt": "instagram",
       "pos": "instagram_stories",
-      "spend_tot": 8.51,
+      "spend_tot": 9.13,
       "leads_tot": 1.0,
       "ritest_dal": null,
       "adset_id": "120251719376700629",
       "adset": "Retargeting - aperto non inviato 90gg",
       "campagna": "RETARGETING - Modulo aperto non inviato (12/12)",
-      "spend": 8.51,
+      "spend": 9.13,
       "leads": 1.0,
-      "cpl": 8.51,
-      "cvr": 33.33,
-      "spend_7g": 4.17,
+      "cpl": 9.13,
+      "cvr": 20.0,
+      "spend_7g": 4.32,
       "status": "ok",
-      "reason": "1 lead a CPL €8.51: dentro il limite posizionamenti di €45",
+      "reason": "1 lead a CPL €9.13: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -538,19 +538,19 @@
       "posto": "FB In-stream",
       "piatt": "facebook",
       "pos": "instream_video",
-      "spend_tot": 8.21,
+      "spend_tot": 8.22,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120251760800390629",
       "adset": "ABO test - CF video sei-mai-chiesto-dove-si",
       "campagna": "Test ABO - CF",
-      "spend": 8.21,
+      "spend": 8.22,
       "leads": 0.0,
       "cpl": null,
       "cvr": 0.0,
-      "spend_7g": 6.39,
+      "spend_7g": 5.3,
       "status": "watch",
-      "reason": "€8.21 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€8.22 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": true,
       "da_staccare": false,
       "sprecato": 0.0
@@ -582,19 +582,19 @@
       "posto": "FB Storie",
       "piatt": "facebook",
       "pos": "facebook_stories",
-      "spend_tot": 4.2,
+      "spend_tot": 5.17,
       "leads_tot": 0.0,
       "ritest_dal": null,
       "adset_id": "120251719376700629",
       "adset": "Retargeting - aperto non inviato 90gg",
       "campagna": "RETARGETING - Modulo aperto non inviato (12/12)",
-      "spend": 4.2,
+      "spend": 5.17,
       "leads": 0.0,
       "cpl": null,
       "cvr": 0.0,
-      "spend_7g": 2.23,
+      "spend_7g": 2.79,
       "status": "watch",
-      "reason": "€4.20 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "reason": "€5.17 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
@@ -614,7 +614,7 @@
       "leads": 0.0,
       "cpl": null,
       "cvr": 0.0,
-      "spend_7g": 2.33,
+      "spend_7g": 1.92,
       "status": "watch",
       "reason": "€3.47 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": true,
@@ -644,6 +644,28 @@
       "sprecato": 0.0
      },
      {
+      "nome": "ABO test - CF video sei-mai-chiesto-dove-si · FB Storie",
+      "posto": "FB Storie",
+      "piatt": "facebook",
+      "pos": "facebook_stories",
+      "spend_tot": 2.72,
+      "leads_tot": 0.0,
+      "ritest_dal": null,
+      "adset_id": "120251760800390629",
+      "adset": "ABO test - CF video sei-mai-chiesto-dove-si",
+      "campagna": "Test ABO - CF",
+      "spend": 2.72,
+      "leads": 0.0,
+      "cpl": null,
+      "cvr": 0.0,
+      "spend_7g": 2.72,
+      "status": "watch",
+      "reason": "€2.72 spesi e 0 lead: dentro il limite posizionamenti di €45",
+      "escluso": false,
+      "da_staccare": false,
+      "sprecato": 0.0
+     },
+     {
       "nome": "Nuovo gruppo di inserzioni Contatti - Copia · FB Marketplace",
       "posto": "FB Marketplace",
       "piatt": "facebook",
@@ -662,28 +684,6 @@
       "status": "watch",
       "reason": "€2.51 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": true,
-      "da_staccare": false,
-      "sprecato": 0.0
-     },
-     {
-      "nome": "ABO test - CF video sei-mai-chiesto-dove-si · FB Storie",
-      "posto": "FB Storie",
-      "piatt": "facebook",
-      "pos": "facebook_stories",
-      "spend_tot": 1.96,
-      "leads_tot": 0.0,
-      "ritest_dal": null,
-      "adset_id": "120251760800390629",
-      "adset": "ABO test - CF video sei-mai-chiesto-dove-si",
-      "campagna": "Test ABO - CF",
-      "spend": 1.96,
-      "leads": 0.0,
-      "cpl": null,
-      "cvr": 0.0,
-      "spend_7g": 1.96,
-      "status": "watch",
-      "reason": "€1.96 spesi e 0 lead: dentro il limite posizionamenti di €45",
-      "escluso": false,
       "da_staccare": false,
       "sprecato": 0.0
      },
@@ -790,7 +790,7 @@
       "leads": 0.0,
       "cpl": null,
       "cvr": null,
-      "spend_7g": 0.03,
+      "spend_7g": 0.0,
       "status": "watch",
       "reason": "€0.07 spesi e 0 lead: dentro il limite posizionamenti di €45",
       "escluso": true,
@@ -882,17 +882,17 @@
     {
      "id": "120249502985680629",
      "name": "CF - Modulo 1",
-     "spend": 6410.92,
-     "leads": 232.0,
-     "cpl": 27.63,
-     "impressions": 484973.0,
-     "clicks": 6858.0,
-     "link_clicks": 3365.0,
-     "cvr": 6.89,
-     "ctr": 1.414099,
-     "cpm": 13.219128,
-     "reach": 43567.0,
-     "frequency": 11.131659,
+     "spend": 6478.97,
+     "leads": 235.0,
+     "cpl": 27.57,
+     "impressions": 488915.0,
+     "clicks": 6915.0,
+     "link_clicks": 3398.0,
+     "cvr": 6.92,
+     "ctr": 1.414356,
+     "cpm": 13.251731,
+     "reach": 43983.0,
+     "frequency": 11.115999,
      "attiva": true,
      "effective_status": "ACTIVE",
      "daily_budget": 55.0,
@@ -902,32 +902,32 @@
        "name": "ABO test - CF statica vieni-dalla-banca (da ABO) (mod 26-12)",
        "campaign_id": "120249502985680629",
        "campaign_name": "CF - Modulo 1",
-       "spend": 33.67,
-       "leads": 3.0,
-       "cpl": 11.22,
-       "impressions": 2488.0,
-       "clicks": 25.0,
-       "link_clicks": 11.0,
-       "cvr": 27.27,
-       "ctr": 1.004823,
-       "cpm": 13.532958,
-       "reach": 1921.0,
-       "frequency": 1.295159,
+       "spend": 78.21,
+       "leads": 6.0,
+       "cpl": 13.03,
+       "impressions": 5260.0,
+       "clicks": 62.0,
+       "link_clicks": 31.0,
+       "cvr": 19.35,
+       "ctr": 1.178707,
+       "cpm": 14.868821,
+       "reach": 3503.0,
+       "frequency": 1.50157,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 7.13,
-        "ultimo_lead": "2026-12-26",
-        "lead_finestra": 3.0
+        "spesa_dopo": 0,
+        "ultimo_lead": "2026-12-28",
+        "lead_finestra": 6.0
        },
        "status": "ok",
-       "reason": "3 lead a CPL €11.22: sotto i 6 lead si lascia girare fino a €30 di CPL",
+       "reason": "CPL €13.03: dentro i parametri",
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 33.67,
-        "leads": 3.0,
-        "cpl": 11.22
+        "spend": 78.21,
+        "leads": 6.0,
+        "cpl": 13.03
        },
        "trend": 0.0
       },
@@ -936,30 +936,30 @@
        "name": "CF statica 100K … (ripresa 23/10) (mod 26-12)",
        "campaign_id": "120249502985680629",
        "campaign_name": "CF - Modulo 1",
-       "spend": 2.67,
+       "spend": 14.12,
        "leads": 0.0,
        "cpl": null,
-       "impressions": 95.0,
-       "clicks": 3.0,
-       "link_clicks": 2.0,
+       "impressions": 518.0,
+       "clicks": 8.0,
+       "link_clicks": 6.0,
        "cvr": 0.0,
-       "ctr": 3.157895,
-       "cpm": 28.105263,
-       "reach": 74.0,
-       "frequency": 1.283784,
+       "ctr": 1.544402,
+       "cpm": 27.258687,
+       "reach": 384.0,
+       "frequency": 1.348958,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 2.67,
+        "spesa_dopo": 14.12,
         "ultimo_lead": null,
         "lead_finestra": 0.0
        },
-       "status": "early",
-       "reason": "solo 95 impression: troppo presto per giudicare",
+       "status": "watch",
+       "reason": "€14.12 spesi e 0 lead: mancano €15.88 allo stacco",
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 2.67,
+        "spend": 14.12,
         "leads": 0.0,
         "cpl": null
        },
@@ -970,30 +970,30 @@
        "name": "Video - 15 milioni (originale …/Gatto) riacceso 6/11 (copy vecchio 20-12) (mod 26-12)",
        "campaign_id": "120249502985680629",
        "campaign_name": "CF - Modulo 1",
-       "spend": 2.18,
+       "spend": 8.89,
        "leads": 0.0,
        "cpl": null,
-       "impressions": 134.0,
-       "clicks": 4.0,
-       "link_clicks": 2.0,
+       "impressions": 628.0,
+       "clicks": 15.0,
+       "link_clicks": 8.0,
        "cvr": 0.0,
-       "ctr": 2.985075,
-       "cpm": 16.268657,
-       "reach": 120.0,
-       "frequency": 1.116667,
+       "ctr": 2.388535,
+       "cpm": 14.156051,
+       "reach": 537.0,
+       "frequency": 1.16946,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 2.18,
+        "spesa_dopo": 8.89,
         "ultimo_lead": null,
         "lead_finestra": 0.0
        },
-       "status": "early",
-       "reason": "solo 134 impression: troppo presto per giudicare",
+       "status": "watch",
+       "reason": "€8.89 spesi e 0 lead: mancano €21.11 allo stacco",
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 2.18,
+        "spend": 8.89,
         "leads": 0.0,
         "cpl": null
        },
@@ -1004,30 +1004,30 @@
        "name": "Video - testimonianza-… (gruppo unico) (copy vecchio 20-12) (mod 26-12)",
        "campaign_id": "120249502985680629",
        "campaign_name": "CF - Modulo 1",
-       "spend": 1.58,
+       "spend": 5.81,
        "leads": 0.0,
        "cpl": null,
-       "impressions": 119.0,
-       "clicks": 1.0,
-       "link_clicks": 1.0,
+       "impressions": 283.0,
+       "clicks": 4.0,
+       "link_clicks": 3.0,
        "cvr": 0.0,
-       "ctr": 0.840336,
-       "cpm": 13.277311,
-       "reach": 109.0,
-       "frequency": 1.091743,
+       "ctr": 1.413428,
+       "cpm": 20.530035,
+       "reach": 245.0,
+       "frequency": 1.155102,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 1.58,
+        "spesa_dopo": 5.81,
         "ultimo_lead": null,
         "lead_finestra": 0.0
        },
        "status": "early",
-       "reason": "solo 119 impression: troppo presto per giudicare",
+       "reason": "solo 283 impression: troppo presto per giudicare",
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 1.58,
+        "spend": 5.81,
         "leads": 0.0,
         "cpl": null
        },
@@ -1038,30 +1038,30 @@
        "name": "Statica - moduli-immagine-copia (validata, ripresa 24/11) (mod 26-12)",
        "campaign_id": "120249502985680629",
        "campaign_name": "CF - Modulo 1",
-       "spend": 1.48,
+       "spend": 1.95,
        "leads": 0.0,
        "cpl": null,
-       "impressions": 85.0,
-       "clicks": 0.0,
-       "link_clicks": 0.0,
-       "cvr": null,
-       "ctr": 0.0,
-       "cpm": 17.411765,
-       "reach": 71.0,
-       "frequency": 1.197183,
+       "impressions": 126.0,
+       "clicks": 1.0,
+       "link_clicks": 1.0,
+       "cvr": 0.0,
+       "ctr": 0.793651,
+       "cpm": 15.47619,
+       "reach": 99.0,
+       "frequency": 1.272727,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 1.48,
+        "spesa_dopo": 1.95,
         "ultimo_lead": null,
         "lead_finestra": 0.0
        },
        "status": "early",
-       "reason": "solo 85 impression: troppo presto per giudicare",
+       "reason": "solo 126 impression: troppo presto per giudicare",
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 1.48,
+        "spend": 1.95,
         "leads": 0.0,
         "cpl": null
        },
@@ -1072,30 +1072,30 @@
        "name": "ABO test - CF video pesci-piccoli (mod 26-12) (da ABO)",
        "campaign_id": "120249502985680629",
        "campaign_name": "CF - Modulo 1",
-       "spend": 0.22,
+       "spend": 0.52,
        "leads": 0.0,
        "cpl": null,
-       "impressions": 24.0,
+       "impressions": 48.0,
        "clicks": 0.0,
        "link_clicks": 0.0,
        "cvr": null,
        "ctr": 0.0,
-       "cpm": 9.166667,
-       "reach": 24.0,
-       "frequency": 1.0,
+       "cpm": 10.833333,
+       "reach": 47.0,
+       "frequency": 1.021277,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 0.22,
+        "spesa_dopo": 0.52,
         "ultimo_lead": null,
         "lead_finestra": 0.0
        },
        "status": "early",
-       "reason": "solo 24 impression: troppo presto per giudicare",
+       "reason": "solo 48 impression: troppo presto per giudicare",
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 0.22,
+        "spend": 0.52,
         "leads": 0.0,
         "cpl": null
        },
@@ -1106,64 +1106,30 @@
        "name": "CF statica passaparola-non-ti-basta (… Dal …) riaccesa 19-12 (mod 26-12)",
        "campaign_id": "120249502985680629",
        "campaign_name": "CF - Modulo 1",
-       "spend": 0.15,
+       "spend": 0.42,
        "leads": 0.0,
        "cpl": null,
-       "impressions": 18.0,
+       "impressions": 37.0,
        "clicks": 0.0,
        "link_clicks": 0.0,
        "cvr": null,
        "ctr": 0.0,
-       "cpm": 8.333333,
-       "reach": 17.0,
-       "frequency": 1.058824,
+       "cpm": 11.351351,
+       "reach": 27.0,
+       "frequency": 1.37037,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 0.15,
+        "spesa_dopo": 0.42,
         "ultimo_lead": null,
         "lead_finestra": 0.0
        },
        "status": "early",
-       "reason": "solo 18 impression: troppo presto per giudicare",
+       "reason": "solo 37 impression: troppo presto per giudicare",
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 0.15,
-        "leads": 0.0,
-        "cpl": null
-       },
-       "trend": null
-      },
-      {
-       "id": "120251923638560629",
-       "name": "ABO test - CF video opinione-impopolare-fare-contenuti-strategia (da ABO) (mod 26-12)",
-       "campaign_id": "120249502985680629",
-       "campaign_name": "CF - Modulo 1",
-       "spend": 0.08,
-       "leads": 0.0,
-       "cpl": null,
-       "impressions": 7.0,
-       "clicks": 0.0,
-       "link_clicks": 0.0,
-       "cvr": null,
-       "ctr": 0.0,
-       "cpm": 11.428571,
-       "reach": 6.0,
-       "frequency": 1.166667,
-       "attiva": true,
-       "effective_status": "ACTIVE",
-       "dopo_lead": {
-        "spesa_dopo": 0.08,
-        "ultimo_lead": null,
-        "lead_finestra": 0.0
-       },
-       "status": "early",
-       "reason": "solo 7 impression: troppo presto per giudicare",
-       "sprecato": 0.0,
-       "flags": [],
-       "recent": {
-        "spend": 0.08,
+        "spend": 0.42,
         "leads": 0.0,
         "cpl": null
        },
@@ -1174,16 +1140,50 @@
        "name": "Video - testimonianza-… (CBO, protetto) (copy vecchio 20-12) (mod 26-12)",
        "campaign_id": "120249502985680629",
        "campaign_name": "CF - Modulo 1",
-       "spend": 0.01,
+       "spend": 0.08,
        "leads": 0.0,
        "cpl": null,
-       "impressions": 5.0,
+       "impressions": 8.0,
        "clicks": 0.0,
        "link_clicks": 0.0,
        "cvr": null,
        "ctr": 0.0,
-       "cpm": 2.0,
-       "reach": 5.0,
+       "cpm": 10.0,
+       "reach": 8.0,
+       "frequency": 1.0,
+       "attiva": true,
+       "effective_status": "ACTIVE",
+       "dopo_lead": {
+        "spesa_dopo": 0.08,
+        "ultimo_lead": null,
+        "lead_finestra": 0.0
+       },
+       "status": "early",
+       "reason": "solo 8 impression: troppo presto per giudicare",
+       "sprecato": 0.0,
+       "flags": [],
+       "recent": {
+        "spend": 0.08,
+        "leads": 0.0,
+        "cpl": null
+       },
+       "trend": null
+      },
+      {
+       "id": "120251923639600629",
+       "name": "ABO test - CF video costo-organico-o-automatizzato (da ABO) (mod 26-12)",
+       "campaign_id": "120249502985680629",
+       "campaign_name": "CF - Modulo 1",
+       "spend": 0.01,
+       "leads": 0.0,
+       "cpl": null,
+       "impressions": 2.0,
+       "clicks": 0.0,
+       "link_clicks": 0.0,
+       "cvr": null,
+       "ctr": 0.0,
+       "cpm": 5.0,
+       "reach": 2.0,
        "frequency": 1.0,
        "attiva": true,
        "effective_status": "ACTIVE",
@@ -1193,7 +1193,7 @@
         "lead_finestra": 0.0
        },
        "status": "early",
-       "reason": "solo 5 impression: troppo presto per giudicare",
+       "reason": "solo 2 impression: troppo presto per giudicare",
        "sprecato": 0.0,
        "flags": [],
        "recent": {
@@ -1289,11 +1289,11 @@
         "frequenza 2.9: pubblico bruciato, cambia audience"
        ],
        "recent": {
-        "spend": 192.01,
-        "leads": 10.0,
-        "cpl": 19.2
+        "spend": 157.6,
+        "leads": 7.0,
+        "cpl": 22.51
        },
-       "trend": -3.64
+       "trend": -0.33
       },
       {
        "id": "120251078253820629",
@@ -1665,7 +1665,7 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 5.3,
+        "spend": 0.0,
         "leads": 0.0,
         "cpl": null
        },
@@ -1780,7 +1780,7 @@
        "attiva": false,
        "effective_status": "UNKNOWN",
        "dopo_lead": {
-        "spesa_dopo": 21.54,
+        "spesa_dopo": 8.59,
         "ultimo_lead": null,
         "lead_finestra": 0.0
        },
@@ -1868,7 +1868,7 @@
        "dopo_lead": {
         "spesa_dopo": 3.35,
         "ultimo_lead": "2026-11-22",
-        "lead_finestra": 4.0
+        "lead_finestra": 3.0
        },
        "status": "ok",
        "reason": "4 lead a CPL €11.94: sotto i 6 lead si lascia girare fino a €30 di CPL",
@@ -1968,11 +1968,7 @@
        "reason": "2 lead a CPL €20.34: sotto i 6 lead si lascia girare fino a €30 di CPL",
        "sprecato": 0.0,
        "flags": [],
-       "recent": {
-        "spend": 1.27,
-        "leads": 0.0,
-        "cpl": null
-       },
+       "recent": null,
        "trend": null
       },
       {
@@ -2054,7 +2050,7 @@
        "attiva": false,
        "effective_status": "UNKNOWN",
        "dopo_lead": {
-        "spesa_dopo": 24.01,
+        "spesa_dopo": 14.81,
         "ultimo_lead": null,
         "lead_finestra": 0.0
        },
@@ -2095,11 +2091,11 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 35.62,
+        "spend": 25.51,
         "leads": 1.0,
-        "cpl": 35.62
+        "cpl": 25.51
        },
-       "trend": 0.0
+       "trend": -10.11
       },
       {
        "id": "120250897787120629",
@@ -2149,11 +2145,7 @@
        "frequency": 1.351039,
        "attiva": false,
        "effective_status": "UNKNOWN",
-       "dopo_lead": {
-        "spesa_dopo": 6.81,
-        "ultimo_lead": null,
-        "lead_finestra": 0.0
-       },
+       "dopo_lead": null,
        "status": "kill",
        "reason": "€33.84 spesi e 0 lead: oltre il limite di €30",
        "sprecato": 3.84,
@@ -2180,7 +2172,7 @@
        "attiva": false,
        "effective_status": "PAUSED",
        "dopo_lead": {
-        "spesa_dopo": 33.19,
+        "spesa_dopo": 25.06,
         "ultimo_lead": null,
         "lead_finestra": 0.0
        },
@@ -2411,11 +2403,11 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 25.05,
+        "spend": 24.17,
         "leads": 1.0,
-        "cpl": 25.05
+        "cpl": 24.17
        },
-       "trend": -2.04
+       "trend": -2.92
       },
       {
        "id": "120250356505480629",
@@ -2688,7 +2680,7 @@
        "attiva": false,
        "effective_status": "UNKNOWN",
        "dopo_lead": {
-        "spesa_dopo": 12.98,
+        "spesa_dopo": 11.02,
         "ultimo_lead": null,
         "lead_finestra": 0.0
        },
@@ -2749,11 +2741,7 @@
        "frequency": 1.662244,
        "attiva": false,
        "effective_status": "UNKNOWN",
-       "dopo_lead": {
-        "spesa_dopo": 1.47,
-        "ultimo_lead": null,
-        "lead_finestra": 0.0
-       },
+       "dopo_lead": null,
        "status": "watch",
        "reason": "€18.95 spesi e 0 lead: mancano €11.05 allo stacco",
        "sprecato": 0.0,
@@ -2934,7 +2922,7 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 16.79,
+        "spend": 10.38,
         "leads": 0.0,
         "cpl": null
        },
@@ -3027,11 +3015,7 @@
        "flags": [
         "CTR 0,60% sotto 1%: segnalato, da solo non fa cambiare creativa"
        ],
-       "recent": {
-        "spend": 2.04,
-        "leads": 0.0,
-        "cpl": null
-       },
+       "recent": null,
        "trend": null
       },
       {
@@ -3458,7 +3442,7 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 5.98,
+        "spend": 0.62,
         "leads": 0.0,
         "cpl": null
        },
@@ -3825,11 +3809,7 @@
        "reason": "solo 126 impression: troppo presto per giudicare",
        "sprecato": 0.0,
        "flags": [],
-       "recent": {
-        "spend": 0.0,
-        "leads": 0.0,
-        "cpl": null
-       },
+       "recent": null,
        "trend": null
       },
       {
@@ -3949,11 +3929,7 @@
        "reason": "solo 161 impression: troppo presto per giudicare",
        "sprecato": 0.0,
        "flags": [],
-       "recent": {
-        "spend": 0.03,
-        "leads": 0.0,
-        "cpl": null
-       },
+       "recent": null,
        "trend": null
       },
       {
@@ -4044,7 +4020,7 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 1.99,
+        "spend": 0.59,
         "leads": 0.0,
         "cpl": null
        },
@@ -4107,11 +4083,7 @@
        "reason": "solo 47 impression: troppo presto per giudicare",
        "sprecato": 0.0,
        "flags": [],
-       "recent": {
-        "spend": 0.06,
-        "leads": 0.0,
-        "cpl": null
-       },
+       "recent": null,
        "trend": null
       },
       {
@@ -4172,7 +4144,7 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 1.08,
+        "spend": 1.06,
         "leads": 0.0,
         "cpl": null
        },
@@ -4235,11 +4207,7 @@
        "reason": "solo 63 impression: troppo presto per giudicare",
        "sprecato": 0.0,
        "flags": [],
-       "recent": {
-        "spend": 0.02,
-        "leads": 0.0,
-        "cpl": null
-       },
+       "recent": null,
        "trend": null
       },
       {
@@ -4356,7 +4324,7 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 0.67,
+        "spend": 0.5,
         "leads": 0.0,
         "cpl": null
        },
@@ -4390,7 +4358,7 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 0.57,
+        "spend": 0.32,
         "leads": 0.0,
         "cpl": null
        },
@@ -4634,7 +4602,7 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 0.21,
+        "spend": 0.06,
         "leads": 0.0,
         "cpl": null
        },
@@ -4728,7 +4696,41 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 0.13,
+        "spend": 0.04,
+        "leads": 0.0,
+        "cpl": null
+       },
+       "trend": null
+      },
+      {
+       "id": "120251923638560629",
+       "name": "ABO test - CF video opinione-impopolare-fare-contenuti-strategia (da ABO) (mod 26-12)",
+       "campaign_id": "120249502985680629",
+       "campaign_name": "CF - Modulo 1",
+       "spend": 0.08,
+       "leads": 0.0,
+       "cpl": null,
+       "impressions": 7.0,
+       "clicks": 0.0,
+       "link_clicks": 0.0,
+       "cvr": null,
+       "ctr": 0.0,
+       "cpm": 11.428571,
+       "reach": 6.0,
+       "frequency": 1.166667,
+       "attiva": false,
+       "effective_status": "PAUSED",
+       "dopo_lead": {
+        "spesa_dopo": 0.08,
+        "ultimo_lead": null,
+        "lead_finestra": 0.0
+       },
+       "status": "early",
+       "reason": "solo 7 impression: troppo presto per giudicare",
+       "sprecato": 0.0,
+       "flags": [],
+       "recent": {
+        "spend": 0.08,
         "leads": 0.0,
         "cpl": null
        },
@@ -4766,47 +4768,47 @@
       }
      ],
      "vivo": {
-      "spend": 42.04,
-      "leads": 3.0,
-      "clicks": 33.0,
-      "link_clicks": 16.0,
-      "impressions": 2975.0,
-      "cpl": 14.01,
-      "cvr": 18.75,
-      "ctr": 1.11,
-      "recent_cpl": 14.01,
-      "recent_spend": 42.04,
-      "recent_leads": 3.0
+      "spend": 110.01,
+      "leads": 6.0,
+      "clicks": 90.0,
+      "link_clicks": 49.0,
+      "impressions": 6910.0,
+      "cpl": 18.33,
+      "cvr": 12.24,
+      "ctr": 1.3,
+      "recent_cpl": 18.33,
+      "recent_spend": 110.01,
+      "recent_leads": 6.0
      },
-     "n_ads": 126,
+     "n_ads": 127,
      "n_ads_attivi": 9,
      "sprecato": 0.0,
-     "status": "ok",
-     "reason": "inserzioni accese dentro i parametri",
+     "status": "watch",
+     "reason": "2 inserzione/i ancora accesa/e da sorvegliare",
      "flags": [
       "frequenza 11.1: pubblico bruciato, cambia audience"
      ],
      "recent": {
-      "spend": 417.54,
+      "spend": 417.62,
       "leads": 16.0,
       "cpl": 26.1
      },
-     "trend": -1.53
+     "trend": -1.47
     },
     {
      "id": "120251295495220629",
      "name": "Test ABO - CF",
-     "spend": 904.09,
+     "spend": 911.9,
      "leads": 23.0,
-     "cpl": 39.31,
-     "impressions": 52559.0,
-     "clicks": 818.0,
-     "link_clicks": 382.0,
-     "cvr": 6.02,
-     "ctr": 1.556346,
-     "cpm": 17.201431,
-     "reach": 9579.0,
-     "frequency": 5.486898,
+     "cpl": 39.65,
+     "impressions": 53303.0,
+     "clicks": 837.0,
+     "link_clicks": 395.0,
+     "cvr": 5.82,
+     "ctr": 1.570268,
+     "cpm": 17.107855,
+     "reach": 9628.0,
+     "frequency": 5.536248,
      "attiva": true,
      "effective_status": "ACTIVE",
      "daily_budget": null,
@@ -4816,30 +4818,30 @@
        "name": "ABO test - CF video sei-mai-chiesto-dove-si",
        "campaign_id": "120251295495220629",
        "campaign_name": "Test ABO - CF",
-       "spend": 3.95,
+       "spend": 11.76,
        "leads": 0.0,
        "cpl": null,
-       "impressions": 320.0,
-       "clicks": 6.0,
-       "link_clicks": 3.0,
+       "impressions": 1064.0,
+       "clicks": 25.0,
+       "link_clicks": 16.0,
        "cvr": 0.0,
-       "ctr": 1.875,
-       "cpm": 12.34375,
-       "reach": 246.0,
-       "frequency": 1.300813,
+       "ctr": 2.349624,
+       "cpm": 11.052632,
+       "reach": 672.0,
+       "frequency": 1.583333,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 3.95,
+        "spesa_dopo": 11.76,
         "ultimo_lead": null,
         "lead_finestra": 0.0
        },
        "status": "watch",
-       "reason": "€3.95 spesi e 0 lead: mancano €26.05 allo stacco",
+       "reason": "€11.76 spesi e 0 lead: mancano €18.24 allo stacco",
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 3.95,
+        "spend": 11.76,
         "leads": 0.0,
         "cpl": null
        },
@@ -5425,7 +5427,7 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 19.42,
+        "spend": 11.41,
         "leads": 0.0,
         "cpl": null
        },
@@ -5459,7 +5461,7 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 18.93,
+        "spend": 11.94,
         "leads": 0.0,
         "cpl": null
        },
@@ -6409,16 +6411,16 @@
       }
      ],
      "vivo": {
-      "spend": 3.95,
+      "spend": 11.76,
       "leads": 0.0,
-      "clicks": 6.0,
-      "link_clicks": 3.0,
-      "impressions": 320.0,
+      "clicks": 25.0,
+      "link_clicks": 16.0,
+      "impressions": 1064.0,
       "cpl": null,
       "cvr": 0.0,
-      "ctr": 1.88,
+      "ctr": 2.35,
       "recent_cpl": null,
-      "recent_spend": 3.95,
+      "recent_spend": 11.76,
       "recent_leads": 0.0
      },
      "n_ads": 52,
@@ -6430,11 +6432,11 @@
       "frequenza 5.5: pubblico bruciato, cambia audience"
      ],
      "recent": {
-      "spend": 98.67,
+      "spend": 91.48,
       "leads": 2.0,
-      "cpl": 49.34
+      "cpl": 45.74
      },
-     "trend": 10.03
+     "trend": 6.09
     },
     {
      "id": "120249368205620629",
@@ -6839,7 +6841,7 @@
        "dopo_lead": {
         "spesa_dopo": 7.64,
         "ultimo_lead": "2026-11-10",
-        "lead_finestra": 15.0
+        "lead_finestra": 12.0
        },
        "status": "winner",
        "reason": "CPL €8.94: sotto €10, ci si mette budget",
@@ -7129,17 +7131,17 @@
     {
      "id": "120251719376110629",
      "name": "RETARGETING - Modulo aperto non inviato (12/12)",
-     "spend": 85.98,
-     "leads": 4.0,
-     "cpl": 21.5,
-     "impressions": 4157.0,
-     "clicks": 65.0,
-     "link_clicks": 32.0,
-     "cvr": 12.5,
-     "ctr": 1.563628,
-     "cpm": 20.683185,
-     "reach": 1852.0,
-     "frequency": 2.2446,
+     "spend": 94.82,
+     "leads": 5.0,
+     "cpl": 18.96,
+     "impressions": 4512.0,
+     "clicks": 77.0,
+     "link_clicks": 37.0,
+     "cvr": 13.51,
+     "ctr": 1.70656,
+     "cpm": 21.015071,
+     "reach": 1951.0,
+     "frequency": 2.31266,
      "attiva": true,
      "effective_status": "ACTIVE",
      "daily_budget": null,
@@ -7149,34 +7151,34 @@
        "name": "RT - Statica moduli-garanzie (copy 12-12) (mod 26-12)",
        "campaign_id": "120251719376110629",
        "campaign_name": "RETARGETING - Modulo aperto non inviato (12/12)",
-       "spend": 5.08,
-       "leads": 0.0,
-       "cpl": null,
-       "impressions": 276.0,
-       "clicks": 2.0,
-       "link_clicks": 1.0,
-       "cvr": 0.0,
-       "ctr": 0.724638,
-       "cpm": 18.405797,
-       "reach": 223.0,
-       "frequency": 1.237668,
+       "spend": 13.92,
+       "leads": 1.0,
+       "cpl": 13.92,
+       "impressions": 631.0,
+       "clicks": 14.0,
+       "link_clicks": 6.0,
+       "cvr": 16.67,
+       "ctr": 2.2187,
+       "cpm": 22.060222,
+       "reach": 449.0,
+       "frequency": 1.405345,
        "attiva": true,
        "effective_status": "ACTIVE",
        "dopo_lead": {
-        "spesa_dopo": 5.08,
-        "ultimo_lead": null,
-        "lead_finestra": 0.0
+        "spesa_dopo": 2.28,
+        "ultimo_lead": "2026-12-27",
+        "lead_finestra": 1.0
        },
        "status": "early",
-       "reason": "solo 276 impression: troppo presto per giudicare",
+       "reason": "1 lead a €13.92: si lascia girare, ma entro €45 (mancano €31.08) deve arrivare il 2° lead, cioe' CPL sotto €22",
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 5.08,
-        "leads": 0.0,
-        "cpl": null
+        "spend": 13.92,
+        "leads": 1.0,
+        "cpl": 13.92
        },
-       "trend": null
+       "trend": 0.0
       },
       {
        "id": "120251719610220629",
@@ -7206,11 +7208,11 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 22.24,
+        "spend": 19.67,
         "leads": 1.0,
-        "cpl": 22.24
+        "cpl": 19.67
        },
-       "trend": 1.94
+       "trend": -0.63
       },
       {
        "id": "120251838562210629",
@@ -7240,11 +7242,11 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 14.65,
+        "spend": 11.5,
         "leads": 1.0,
-        "cpl": 14.65
+        "cpl": 11.5
        },
-       "trend": 0.0
+       "trend": -3.15
       },
       {
        "id": "120251828703950629",
@@ -7274,7 +7276,7 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 1.84,
+        "spend": 0.41,
         "leads": 0.0,
         "cpl": null
        },
@@ -7338,7 +7340,7 @@
        "sprecato": 0.0,
        "flags": [],
        "recent": {
-        "spend": 0.36,
+        "spend": 0.15,
         "leads": 0.0,
         "cpl": null
        },
@@ -7346,17 +7348,17 @@
       }
      ],
      "vivo": {
-      "spend": 5.08,
-      "leads": 0.0,
-      "clicks": 2.0,
-      "link_clicks": 1.0,
-      "impressions": 276.0,
-      "cpl": null,
-      "cvr": 0.0,
-      "ctr": 0.72,
-      "recent_cpl": null,
-      "recent_spend": 5.08,
-      "recent_leads": 0.0
+      "spend": 13.92,
+      "leads": 1.0,
+      "clicks": 14.0,
+      "link_clicks": 6.0,
+      "impressions": 631.0,
+      "cpl": 13.92,
+      "cvr": 16.67,
+      "ctr": 2.22,
+      "recent_cpl": 13.92,
+      "recent_spend": 13.92,
+      "recent_leads": 1.0
      },
      "n_ads": 6,
      "n_ads_attivi": 1,
@@ -7365,11 +7367,11 @@
      "reason": "inserzioni accese dentro i parametri",
      "flags": [],
      "recent": {
-      "spend": 44.17,
-      "leads": 2.0,
-      "cpl": 22.09
+      "spend": 45.65,
+      "leads": 3.0,
+      "cpl": 15.22
      },
-     "trend": 0.59
+     "trend": -3.74
     },
     {
      "id": "120249076162600629",
@@ -16014,13 +16016,13 @@
     ],
     "altre_con_esiti": 0,
     "totale_creative": {
-     "lead": 502,
+     "lead": 506,
      "apt1": 229,
      "apt2": 130,
      "apt3": 70,
      "chiusi": 15,
      "k100": 0,
-     "spesa": 9119.860000000004
+     "spesa": 9178.320000000005
     },
     "senza_creativa": {
      "lead": 42,
@@ -16030,7 +16032,7 @@
      "apt3": 13,
      "chiusi": 4
     },
-    "letto": "2026-12-27T08:04:26"
+    "letto": "2026-12-28T08:04:12"
    },
    "nome_breve": "AI Elite Advisory"
   }
@@ -16038,22 +16040,14 @@
  "fermi": [],
  "nuovi": [],
  "errori": [],
- "ruolo_html": "<style>\n.nr{display:grid;grid-template-columns:1.25fr 1fr;gap:12px;margin:18px 0 6px}\n.nr-card{background:linear-gradient(160deg,rgba(52,98,196,.45),rgba(30,64,140,.42));border:1px solid rgba(150,190,255,.22);border-radius:16px;padding:16px 18px;color:#F3F6FD;box-shadow:0 10px 30px rgba(0,0,0,.3)}\n.nr-card.num{border-top:3px solid #FFD21F}\n.nr-card.sf{border-top:3px solid #D4A537}\n.nr-k{font-size:11.5px;font-weight:700;color:#A9BBE0;text-transform:uppercase;letter-spacing:.06em}\n.nr-v{font-size:44px;font-weight:800;letter-spacing:-.03em;line-height:1.05;margin:6px 0 2px;font-variant-numeric:tabular-nums}\n.nr-v small{font-size:20px;color:#A9BBE0;font-weight:700}\n.nr-v .nr-ok{color:#FFD21F}\n.nr-bar{position:relative;height:9px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden;margin:10px 0 6px}\n.nr-bar i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#FFD21F,#D4A537);border-radius:99px}\n.nr-bar b{position:absolute;top:-2px;bottom:-2px;width:2px;background:#fff;opacity:.85}\n.nr-s{font-size:12.5px;color:#C4CDE0;line-height:1.5}\n.nr-s b{color:#F3F6FD}\n.nr-due{display:grid;grid-template-columns:1fr 1fr;gap:14px}\n.nr-col{display:flex;flex-direction:column;gap:16px}\n.nr-col>div+div{border-top:1px solid rgba(255,255,255,.12);padding-top:14px}\n.nr-t{font-size:15px;font-weight:600;line-height:1.45;margin:8px 0 6px}\n.nr-tag{display:inline-block;font-size:11px;font-weight:800;border-radius:99px;padding:2px 9px;background:rgba(212,165,55,.2);color:#E6C068;border:1px solid rgba(212,165,55,.45)}\n.nr-tag.old{background:rgba(255,255,255,.08);color:#C4CDE0;border-color:rgba(255,255,255,.2)}\n@media (max-width:760px){.nr,.nr-due{grid-template-columns:1fr}}\n\n.semv.v{color:#4ADE80 !important}.semv.g{color:#FFD21F !important}.semv.r{color:#FF5C5C !important}\n.semd{display:inline-block;width:11px;height:11px;border-radius:50%;margin-left:7px;vertical-align:middle}\n.semd.v{background:#4ADE80}.semd.g{background:#FFD21F}.semd.r{background:#FF5C5C}\n</style><div class=\"nr\"><div class=\"nr-card num\"><div><div class=\"nr-k\">Il tuo numero · clienti col CPL sotto 15 euro</div><div class=\"nr-v\">10<small> / obiettivo da chiedere a Francesco</small></div><div class=\"nr-s\"><b>Elisa M. 4,09, Giulio D. 7,64, Marco P. 7,67, Marcello D.G. 7,90, Luca B. 8,88, Cosimo C. 9,75, Alessandro Z. (oro) 10,95, Raffaele D.L. 11,62, Luigi M. 13,34, Gianluca C. 13,96 · a un passo: Davide D.B. 16,00</b> · su 16 clienti con un annuncio vivo · CPL dell'annuncio vivo, mai la media della campagna</div></div></div><div class=\"nr-card sf\"><div class=\"nr-k\">Sfida della settimana</div><div class=\"nr-t\">Trovare sistema per evitare martedi, alzare ticket a annuale, zone libere</div><span class=\"nr-tag\">settimana 21-28</span><div class=\"nr-s\" style=\"margin-top:10px\">numeri del 2026-12-27 07:13</div></div></div>",
+ "ruolo_html": "<style>\n.nr{display:grid;grid-template-columns:1.25fr 1fr;gap:12px;margin:18px 0 6px}\n.nr-card{background:linear-gradient(160deg,rgba(52,98,196,.45),rgba(30,64,140,.42));border:1px solid rgba(150,190,255,.22);border-radius:16px;padding:16px 18px;color:#F3F6FD;box-shadow:0 10px 30px rgba(0,0,0,.3)}\n.nr-card.num{border-top:3px solid #FFD21F}\n.nr-card.sf{border-top:3px solid #D4A537}\n.nr-k{font-size:11.5px;font-weight:700;color:#A9BBE0;text-transform:uppercase;letter-spacing:.06em}\n.nr-v{font-size:44px;font-weight:800;letter-spacing:-.03em;line-height:1.05;margin:6px 0 2px;font-variant-numeric:tabular-nums}\n.nr-v small{font-size:20px;color:#A9BBE0;font-weight:700}\n.nr-v .nr-ok{color:#FFD21F}\n.nr-bar{position:relative;height:9px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden;margin:10px 0 6px}\n.nr-bar i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#FFD21F,#D4A537);border-radius:99px}\n.nr-bar b{position:absolute;top:-2px;bottom:-2px;width:2px;background:#fff;opacity:.85}\n.nr-s{font-size:12.5px;color:#C4CDE0;line-height:1.5}\n.nr-s b{color:#F3F6FD}\n.nr-due{display:grid;grid-template-columns:1fr 1fr;gap:14px}\n.nr-col{display:flex;flex-direction:column;gap:16px}\n.nr-col>div+div{border-top:1px solid rgba(255,255,255,.12);padding-top:14px}\n.nr-t{font-size:15px;font-weight:600;line-height:1.45;margin:8px 0 6px}\n.nr-tag{display:inline-block;font-size:11px;font-weight:800;border-radius:99px;padding:2px 9px;background:rgba(212,165,55,.2);color:#E6C068;border:1px solid rgba(212,165,55,.45)}\n.nr-tag.old{background:rgba(255,255,255,.08);color:#C4CDE0;border-color:rgba(255,255,255,.2)}\n@media (max-width:760px){.nr,.nr-due{grid-template-columns:1fr}}\n\n.semv.v{color:#4ADE80 !important}.semv.g{color:#FFD21F !important}.semv.r{color:#FF5C5C !important}\n.semd{display:inline-block;width:11px;height:11px;border-radius:50%;margin-left:7px;vertical-align:middle}\n.semd.v{background:#4ADE80}.semd.g{background:#FFD21F}.semd.r{background:#FF5C5C}\n</style><div class=\"nr\"><div class=\"nr-card num\"><div><div class=\"nr-k\">Il tuo numero · clienti col CPL sotto 15 euro</div><div class=\"nr-v\">9<small> / obiettivo da chiedere a Francesco</small></div><div class=\"nr-s\"><b>Elisa M. 3,78, Luca B. 5,92, Raffaele D.L. 6,71, Marcello D.G. 8,18, Giulio D. 8,41, Marco P. 10,10, Cosimo C. 11,23, Alessandro Z. (oro) 11,36, Luigi M. 13,56 · a un passo: Gianluca C. 15,16, Davide D.B. 16,30</b> · su 16 clienti con un annuncio vivo · CPL dell'annuncio vivo, mai la media della campagna</div></div></div><div class=\"nr-card sf\"><div class=\"nr-k\">Sfida della settimana</div><div class=\"nr-t\">Trovare sistema per evitare martedi, alzare ticket a annuale, zone libere</div><span class=\"nr-tag\">settimana 21-28</span><div class=\"nr-s\" style=\"margin-top:10px\">numeri del 2026-12-28 07:13</div></div></div>",
  "monitorare": [
-  {
-   "id": "AEA-HOUSE|mon|annuncio-muto-120251923639600629",
-   "alias": "AEA-HOUSE",
-   "cosa": "«ABO test - CF video costo-organico-o-automatizzato (da ABO) (mod 26-12)» acceso ma non consegna",
-   "perche": "ACTIVE da oltre 12 ore e 0 impression da ieri: controlla posizionamenti e revisione",
-   "dal": "2026-12-27",
-   "tipo": "giornaliero"
-  },
   {
    "id": "AEA-HOUSE|mon|diagnosi-targeting",
    "alias": "AEA-HOUSE",
-   "cosa": "Annuncio acceso con 20 click: troppo presto per giudicare modulo e creativa. Il guasto e' il targeting del gruppo ABO test - CF video sei-mai-chiesto-dove-si: zona larga (countries) senza raggio. Il guasto e' il targeting del gruppo Retargeting - aperto non inviato 90gg: eta 29-65 invece di 30-63, zona larga (countries) senza raggio. Il guasto e' il targeting del gruppo Nuovo gruppo di inserzioni Contatti - Copia: zona larga (countries) senza raggio",
-   "perche": "7 giorni: 470,05 euro, 17 lead, CPL 27,65 · annuncio acceso: CPM 14,30 (parco 13,28), CTR link 0,56%, CPC link 2,55 (parco 1,46), CVR 15,0% su 20 click · CTR link 0,56% sotto 1%: segnalato, da solo non fa cambiare creativa · moduli: 150 appuntamenti su 544 lead (28%, garanzia 20%) · gruppo ABO test - CF video sei-mai-chiesto-dove-si: eta 30-63, Advantage+ OFF, niente Reels · gruppo Retargeting - aperto non inviato 90gg: eta 29-65, Advantage+ OFF, niente Reels · gruppo Nuovo gruppo di inserzioni Contatti - Copia: eta 30-63, Advantage+ OFF, niente Reels",
-   "dal": "2026-12-27",
+   "cosa": "Il guasto e' il targeting del gruppo ABO test - CF video sei-mai-chiesto-dove-si: zona larga (countries) senza raggio. Il guasto e' il targeting del gruppo Retargeting - aperto non inviato 90gg: eta 29-65 invece di 30-63, zona larga (countries) senza raggio. Il guasto e' il targeting del gruppo Nuovo gruppo di inserzioni Contatti - Copia: zona larga (countries) senza raggio",
+   "perche": "7 giorni: 463,16 euro, 18 lead, CPL 25,73 · annuncio acceso: CPM 15,77 (parco 14,16), CTR link 0,83%, CPC link 1,91 (parco 1,95), CVR 9,8% su 71 click · CTR link 0,83% sotto 1%: segnalato, da solo non fa cambiare creativa · moduli: 150 appuntamenti su 548 lead (27%, garanzia 20%) · gruppo ABO test - CF video sei-mai-chiesto-dove-si: eta 30-63, Advantage+ OFF, niente Reels · gruppo Retargeting - aperto non inviato 90gg: eta 29-65, Advantage+ OFF, niente Reels · gruppo Nuovo gruppo di inserzioni Contatti - Copia: eta 30-63, Advantage+ OFF, niente Reels",
+   "dal": "2026-12-28",
    "tipo": "giornaliero"
   }
  ],
