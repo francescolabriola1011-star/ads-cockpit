@@ -1,21 +1,27 @@
 {
- "generato": "28/12 04:05",
+ "generato": "29/12 04:05",
  "n_account_rossi": 6,
  "n_puliti": 11,
  "puliti": [
   "AEA-HOUSE",
   "CF-CC",
-  "CF-DDB",
   "CF-EM",
   "CF-GC",
   "CF-GCA",
   "CF-GD",
   "CF-LM",
   "CF-MDG",
+  "ER3",
   "LB",
   "ORO-AZ"
  ],
  "voci": [
+  {
+   "cliente": "CF-DDB",
+   "tipo": "PIU' DI UN MODULO VIVO",
+   "dettaglio": "Lead Dal Bosco Davide, Lead Gen - Davide Dal Bosco",
+   "gravita": 2
+  },
   {
    "cliente": "CF-FR",
    "tipo": "BUCO NELLA ZONA",
@@ -77,12 +83,6 @@
    "gravita": 1
   },
   {
-   "cliente": "CF-FR",
-   "tipo": "FUORI REGOLA",
-   "dettaglio": "Moduli - Campagna Attiva / Statica - 30_quanto-prenderai-davvero-ogni-mese AF1 (16/12) Telefono (26/12) · €30.09 spesi e 0 lead (limite €30) · solo segnalato, ultimo annuncio acceso",
-   "gravita": 1
-  },
-  {
    "cliente": "CF-MLC",
    "tipo": "POSSIBILE SCONFINO",
    "dettaglio": "pin 40.291,17.833 sta in provincia LE, l'esclusiva e' TA · Gruppo Inserzioni Campagna Attiva (rilancio 7/11)",
@@ -92,12 +92,6 @@
    "cliente": "CF-MLC",
    "tipo": "POSSIBILE SCONFINO",
    "dettaglio": "pin 40.291,17.833 sta in provincia LE, l'esclusiva e' TA · Test pubblico nuovo: esclusi interazioni 90gg (16/11)",
-   "gravita": 1
-  },
-  {
-   "cliente": "ER3",
-   "tipo": "FUORI REGOLA",
-   "dettaglio": "Eugenio Reina - Lead CF / Statica - 07_dispongo-100k-yacht · 2 lead a CPL €36.56: oltre il tetto di allarme di €35 · solo segnalato, ultimo annuncio acceso",
    "gravita": 1
   }
  ]
